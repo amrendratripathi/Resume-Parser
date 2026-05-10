@@ -1,0 +1,68 @@
+{
+  "full_name": "Ad Hoc / Canned",
+  "email": "shaker.0516@gmail.com",
+  "phone": "714-200-9052",
+  "location": "Tableau",
+  "skills": [
+    "Excel",
+    "HTML",
+    "CSS",
+    "SOA",
+    "SQL",
+    "Java",
+    "Windows",
+    "Tableau",
+    "Scrum",
+    "Oracle",
+    "ETL",
+    "BI",
+    "Agile",
+    "JIRA",
+    "Node.js",
+    "CRM"
+  ],
+  "experiences": [
+    {
+      "title": "Good Exposure in Mortgage domain and the acts like CFPB (Consumer Financial Protection Bureau), TILA (Trust in Lending), RESPA (Real-Estate Settlement Procedure Act), and TRID (TILA-RESPA Integrated Disclosure).",
+      "company": "Strong experience in all the phases of SDLC Life Cycle such as Analysis, Design, Development and Testing and UAT.",
+      "start": "Sep 2016",
+      "end": "Present",
+      "duration_months": 113,
+      "description": "Knowledge on UI development languages such as HTML5, CSS3, AJAX and Java Scripting languages.\nComprehensive knowledge of SOA related concept such as APIs, SOAP and RESTful Web Services, web methods, XML, JSON, XSD, WSDL, URI and web architecture, business engines and web orchestration.\nExtensive implementation knowledge of Databases, Data table structures, Data warehousing, Schemas, Data Marts, OLAP operations like drill Through, slicing/dicing using BI tools.\nExtensively interacted with the designers, developers to ensure functional implementation of business requirements and the QA team in executing Test Plans, Test Case scenarios, Test Logs, Test Objectives and Test Automation.\nHands on experience in Master Data Management (MDM), managing Data and ETL processes to support solution needs. \nProficient in writing user stories (INVEST format) and handling the requirement churn. Efficient at facilitating Estimation techniques such as Planning Poker, T-shirt sizing, Relative Mass Valuation and Prioritization techniques such as MoSCoW and WSJF methods. \nExperience in maintaining Scrum Artifacts like Product Backlog, Sprint Backlog, Burn down and Burn up charts.\nHands on various tools such as MS Word, MS Excel, MS PowerPoint MS Visio, Atlassian  Jira, Rally, Team Foundation Server (TFS) and MS Project Professional for planning, tracking and managing projects.\nExperience in creating SQL queries/ SQL scripts for data analysis including triggers procedures.\nTechnical Skill Stack:\nFarm Credit bank of Texas                                                                                             \nBusiness Systems Analyst/Scrum Master                                                                                    Sep 2016 – Present\nAustin, TX\nProject: Mortgage Loan Origination System\nProject Description: Scope of the project was to provide business users with a unified and integrated web based application for Mortgage Loan Origination and Processing. The application will be used from the initial contact with customer through the final closing documents. The system performs all the Business functions of the loan process such as set-up Accounting formation, New Loan set-up, the Appraisal, credit, and income. This is built to maximize loan efficiency, maintain current staffing levels and double production volume within the current fiscal year.\n My Roles & Responsibilities:\nUsed various Elicitation techniques like Document analysis, Group Discussion, requirement workshop, JAR session.\nCreated Sequence and Activity diagrams for better understanding of the process using UML tools.\nWorked with SMEs and Developers to develop and design the GUI of the system by using MS Visio.\nSupported multiple Scrum teams by tracking inter-team dependencies and ensuring those were being mitigated by working with the Product Owner by maintaining a risk log and creating a plan.\nUsed SharePoint to store the all the artifacts such as BRD, SRS, Communication plan and Traceability matrix (RTM) etc.\nAssisted UI and UX team in creating Mockups and Wireframes.\nAssisted in creating WebPages with the help of HTML5, CSS 3, AJAX and Java Script.\nUsed UDDI to identify relevant web services. Created Stub data for web service testing.\nSuccessfully transitioned Agile scrum team from Waterfall to Scrum and implemented Scaled Agile Framework (SAFe).\nInvolved in the Train Planning Event(PI) and team breakout sessions to groom features for each increment.\nFacilitated Scrum Daily Stand-ups, Sprint Planning, Sprint Review, Backlog Grooming and Sprint Retrospectives and efficiently time-boxed the events.\nLed story writing sessions with an aim of decomposing the scope into epics and user stories with product owners. Also, worked on the acceptance criteria for the above developed user stories.\nEnsured that every task is tracked and updated in JIRA tool by the team and regularly monitored the progress.\nAssisted the Product Owner and the Scrum team in prioritizing product backlogs using MoSCoW technique and in estimating effort through Planning Poker. \nUtilized Rally for metrics/reports, user stories and defect tracking.\nClosely worked with upstream and downstream dependency scrum teams to resolve the dependency issues. \nWorked on Mulesoft ESB in terms of mapping the web serives and APIs\nInvolved in the development of APIs and web services along with Middle tier developers also involved in developing the web orchestration for loan underwriting process.\nWorked on designing the request and response of web methods and test those in SOUP UI.\nAssisted the Web service team in defining the business rules in Business Rule Engine as per the Mortgage programs and rates.\nworked with end to end SOA teams and tested SOAP and RESTful web services using SOUP UI.\nCreated Requirement Traceability Matrix (RTM) to make sure all the requirements are covered with test cases.\nFacilitated UAT sessions for end users and collaborated with business team to get UAT sign offs.\nClosely worked with database developers and ETL developers in terms of data modeling and data mapping while migrating the data from source systems to target systems.\nExpertise in writing the SQL quires like Update, Create, Select, joins.\nFacilitated triage calls between development team and QA team for resolving issues.\nEnvironment: SAFe, Scrum, HTML5, CSS3, AJAX, node.js, MS Office suite 2013, MS Visio 2013, Sharepoint, Mulesoft ESB, Informatica Power Center 9.6, Cognos BI 10.4, SQL, Oracle 11g, Sharepoint2013, Jira, HP Quality Center, Teradata."
+    },
+    {
+      "title": "Good Exposure in Mortgage domain and the acts like CFPB (Consumer Financial Protection Bureau), TILA (Trust in Lending), RESPA (Real-Estate Settlement Procedure Act), and TRID (TILA-RESPA Integrated Disclosure).",
+      "company": "Strong experience in all the phases of SDLC Life Cycle such as Analysis, Design, Development and Testing and UAT.",
+      "start": "Sep 2016",
+      "end": "Present",
+      "duration_months": 113,
+      "description": "Knowledge on UI development languages such as HTML5, CSS3, AJAX and Java Scripting languages.\nComprehensive knowledge of SOA related concept such as APIs, SOAP and RESTful Web Services, web methods, XML, JSON, XSD, WSDL, URI and web architecture, business engines and web orchestration.\nExtensive implementation knowledge of Databases, Data table structures, Data warehousing, Schemas, Data Marts, OLAP operations like drill Through, slicing/dicing using BI tools.\nExtensively interacted with the designers, developers to ensure functional implementation of business requirements and the QA team in executing Test Plans, Test Case scenarios, Test Logs, Test Objectives and Test Automation.\nHands on experience in Master Data Management (MDM), managing Data and ETL processes to support solution needs. \nProficient in writing user stories (INVEST format) and handling the requirement churn. Efficient at facilitating Estimation techniques such as Planning Poker, T-shirt sizing, Relative Mass Valuation and Prioritization techniques such as MoSCoW and WSJF methods. \nExperience in maintaining Scrum Artifacts like Product Backlog, Sprint Backlog, Burn down and Burn up charts.\nHands on various tools such as MS Word, MS Excel, MS PowerPoint MS Visio, Atlassian  Jira, Rally, Team Foundation Server (TFS) and MS Project Professional for planning, tracking and managing projects.\nExperience in creating SQL queries/ SQL scripts for data analysis including triggers procedures.\nTechnical Skill Stack:\nFarm Credit bank of Texas                                                                                             \nBusiness Systems Analyst/Scrum Master                                                                                    Sep 2016 – Present\nAustin, TX\nProject: Mortgage Loan Origination System\nProject Description: Scope of the project was to provide business users with a unified and integrated web based application for Mortgage Loan Origination and Processing. The application will be used from the initial contact with customer through the final closing documents. The system performs all the Business functions of the loan process such as set-up Accounting formation, New Loan set-up, the Appraisal, credit, and income. This is built to maximize loan efficiency, maintain current staffing levels and double production volume within the current fiscal year.\n My Roles & Responsibilities:\nUsed various Elicitation techniques like Document analysis, Group Discussion, requirement workshop, JAR session.\nCreated Sequence and Activity diagrams for better understanding of the process using UML tools.\nWorked with SMEs and Developers to develop and design the GUI of the system by using MS Visio.\nSupported multiple Scrum teams by tracking inter-team dependencies and ensuring those were being mitigated by working with the Product Owner by maintaining a risk log and creating a plan.\nUsed SharePoint to store the all the artifacts such as BRD, SRS, Communication plan and Traceability matrix (RTM) etc.\nAssisted UI and UX team in creating Mockups and Wireframes.\nAssisted in creating WebPages with the help of HTML5, CSS 3, AJAX and Java Script.\nUsed UDDI to identify relevant web services. Created Stub data for web service testing.\nSuccessfully transitioned Agile scrum team from Waterfall to Scrum and implemented Scaled Agile Framework (SAFe).\nInvolved in the Train Planning Event(PI) and team breakout sessions to groom features for each increment.\nFacilitated Scrum Daily Stand-ups, Sprint Planning, Sprint Review, Backlog Grooming and Sprint Retrospectives and efficiently time-boxed the events.\nLed story writing sessions with an aim of decomposing the scope into epics and user stories with product owners. Also, worked on the acceptance criteria for the above developed user stories.\nEnsured that every task is tracked and updated in JIRA tool by the team and regularly monitored the progress.\nAssisted the Product Owner and the Scrum team in prioritizing product backlogs using MoSCoW technique and in estimating effort through Planning Poker. \nUtilized Rally for metrics/reports, user stories and defect tracking.\nClosely worked with upstream and downstream dependency scrum teams to resolve the dependency issues. \nWorked on Mulesoft ESB in terms of mapping the web serives and APIs\nInvolved in the development of APIs and web services along with Middle tier developers also involved in developing the web orchestration for loan underwriting process.\nWorked on designing the request and response of web methods and test those in SOUP UI.\nAssisted the Web service team in defining the business rules in Business Rule Engine as per the Mortgage programs and rates.\nworked with end to end SOA teams and tested SOAP and RESTful web services using SOUP UI.\nCreated Requirement Traceability Matrix (RTM) to make sure all the requirements are covered with test cases.\nFacilitated UAT sessions for end users and collaborated with business team to get UAT sign offs.\nClosely worked with database developers and ETL developers in terms of data modeling and data mapping while migrating the data from source systems to target systems.\nExpertise in writing the SQL quires like Update, Create, Select, joins.\nFacilitated triage calls between development team and QA team for resolving issues.\nEnvironment: SAFe, Scrum, HTML5, CSS3, AJAX, node.js, MS Office suite 2013, MS Visio 2013, Sharepoint, Mulesoft ESB, Informatica Power Center 9.6, Cognos BI 10.4, SQL, Oracle 11g, Sharepoint2013, Jira, HP Quality Center, Teradata."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelors in Mathematics from Osmania University, Hyderabad, India.\nMasters in Computers Information Systems"
+    },
+    {
+      "degree": "ba",
+      "context": "Bachelors in Mathematics from Osmania University, Hyderabad, India.\nMasters in Computers Information Systems from California University of management and Scie"
+    },
+    {
+      "degree": "Ma",
+      "context": "Bachelors in Mathematics from Osmania University, Hyderabad, India.\nMasters in Computers Information Systems from C"
+    },
+    {
+      "degree": "ma",
+      "context": "Bachelors in Mathematics from Osmania University, Hyderabad, India.\nMasters in Computers Information Systems from Califo"
+    },
+    {
+      "degree": "ma",
+      "context": "Bachelors in Mathematics from Osmania University, Hyderabad, India.\nMasters in Computers Information Systems from California Universit"
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": 18.83
+}

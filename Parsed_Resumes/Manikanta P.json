@@ -1,0 +1,82 @@
+{
+  "full_name": "Hibernate",
+  "email": "manikanta.java3@gmail.com",
+  "phone": "513-601-8654",
+  "location": "Singleton",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "React",
+    "Angular",
+    "Git",
+    "Kafka",
+    "REST",
+    "HTML",
+    "CSS",
+    "Scrum",
+    "Spring",
+    "SOA",
+    "JPA",
+    "Jenkins",
+    "API",
+    "Linux",
+    "Unix",
+    "SQL",
+    "NoSQL",
+    "Spark",
+    "Python",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Design Patterns"
+  ],
+  "experiences": [
+    {
+      "title": "Excellent experience in software development life cycle (SDLC).",
+      "company": "Experience on installing the Mongo DB in Windows environment with adding arbiter to replica sets as well with development.",
+      "start": "Jan 2016",
+      "end": "Present",
+      "duration_months": 121,
+      "description": "Hands on experience with Apache Infinispan cache.\nExperience with and solid understanding of Micro Services and implemented client-server business applications using Micro Services.\nWell versed working with Relational Data Base Management Systems as Oracle 9i/10g, MS SQL server, DB2, MySQL, Mongo DB, NoSQL Cassandra and developed SQL scripts and PL/SQL (queries, functions, procedures and triggers, profiles and users) on oracle database.\nWorked extensively on various flavors of UNIX operating system like Linux.\nExperience working with IBM MQ (Message queue) and JMS for asynchronous mode of communications.\nExperience working with multiple Servers – IBM Web Sphere, Oracle WebLogic, JBoss, Apache Tomcat.\nGood Experience in using test driven JS tools like Jasmine.\nExcellent experience in developing Web Services with Python programming language.\nSkilled at building applications based on SOA architecture in IBM Integration Designer.\nStrong exposure to Web 2.0 client technologies using JSP, JSTL, XHTML, DOM, CSS, JavaScript and Ajax.\nExperience in working with the Collections framework and Multi-threading. \nExperience in Manual and Automated testing using Selenium.\nHaving experience with Cloud Computing environment like Amazon Web Services(AWS).\nPerformed Requirement elicitation by gathering functional and non-functional requirement.\nStrong application development in WebSphere Portal, JSR 168 Specification integrated with Spring Portlet and Hibernate.\nExperience in implementing RESTful and SOAP based Web Services using Top down Approach and Bottom up Approach.\nHands on experience in building and deploying tools like ANT and MAVEN as well as version control using GIT, SVN/Subversion, Rational Clear Case, CVS and VSS.\nWorking knowledge of XML related technologies – XML, XSL, XSDs, DTD, JAXP (SAX, DOM), JAXB.\nExperience using JMS Integration Framework which reduces complexity of JMS API using Spring Integration with MQ.\nTechnical Skills:\nProfessional Experience:\nCenterPoint Energy, TX\t\t\t\t\t\t    \t\tJan 2016 - Present"
+    },
+    {
+      "title": "Excellent experience in software development life cycle (SDLC).",
+      "company": "Experience on installing the Mongo DB in Windows environment with adding arbiter to replica sets as well with development.",
+      "start": "Jan 2016",
+      "end": "Present",
+      "duration_months": 121,
+      "description": "Hands on experience with Apache Infinispan cache.\nExperience with and solid understanding of Micro Services and implemented client-server business applications using Micro Services.\nWell versed working with Relational Data Base Management Systems as Oracle 9i/10g, MS SQL server, DB2, MySQL, Mongo DB, NoSQL Cassandra and developed SQL scripts and PL/SQL (queries, functions, procedures and triggers, profiles and users) on oracle database.\nWorked extensively on various flavors of UNIX operating system like Linux.\nExperience working with IBM MQ (Message queue) and JMS for asynchronous mode of communications.\nExperience working with multiple Servers – IBM Web Sphere, Oracle WebLogic, JBoss, Apache Tomcat.\nGood Experience in using test driven JS tools like Jasmine.\nExcellent experience in developing Web Services with Python programming language.\nSkilled at building applications based on SOA architecture in IBM Integration Designer.\nStrong exposure to Web 2.0 client technologies using JSP, JSTL, XHTML, DOM, CSS, JavaScript and Ajax.\nExperience in working with the Collections framework and Multi-threading. \nExperience in Manual and Automated testing using Selenium.\nHaving experience with Cloud Computing environment like Amazon Web Services(AWS).\nPerformed Requirement elicitation by gathering functional and non-functional requirement.\nStrong application development in WebSphere Portal, JSR 168 Specification integrated with Spring Portlet and Hibernate.\nExperience in implementing RESTful and SOAP based Web Services using Top down Approach and Bottom up Approach.\nHands on experience in building and deploying tools like ANT and MAVEN as well as version control using GIT, SVN/Subversion, Rational Clear Case, CVS and VSS.\nWorking knowledge of XML related technologies – XML, XSL, XSDs, DTD, JAXP (SAX, DOM), JAXB.\nExperience using JMS Integration Framework which reduces complexity of JMS API using Spring Integration with MQ.\nTechnical Skills:\nProfessional Experience:\nCenterPoint Energy, TX\t\t\t\t\t\t    \t\tJan 2016 - Present"
+    }
+  ],
+  "education": [
+    {
+      "degree": "ba",
+      "context": "e, Service Locator, Front Controller and Data Access Objects (DAO), etc.\nProficiency in various web based technologies like HTML, DHTML, ReactJS, JavaScript, Ajax, Tiles.\nExperience in adding dynamic fu"
+    },
+    {
+      "degree": "Ba",
+      "context": "client-server business applications using Micro Services.\nWell versed working with Relational Data Base Management Systems as Oracle 9i/10g, MS SQL server, DB2, MySQL, Mongo DB, NoSQL Cassandra and dev"
+    },
+    {
+      "degree": "ba",
+      "context": "scripts and PL/SQL (queries, functions, procedures and triggers, profiles and users) on oracle database.\nWorked extensively on various flavors of UNIX operating system like Linux.\nExperience working wi"
+    },
+    {
+      "degree": "ba",
+      "context": "ience in developing Web Services with Python programming language.\nSkilled at building applications based on SOA architecture in IBM Integration Designer.\nStrong exposure to Web 2.0 client technologies"
+    },
+    {
+      "degree": "bS",
+      "context": "itation by gathering functional and non-functional requirement.\nStrong application development in WebSphere Portal, JSR 168 Specification integrated with Spring Portlet and Hibernate.\nExperience in impl"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": 20.17
+}

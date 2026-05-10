@@ -1,0 +1,47 @@
+{
+  "full_name": "Xacc Framework",
+  "email": "padmasri.vamsi@gmail.com",
+  "phone": "704-450-0128",
+  "location": "Redmond",
+  "skills": [
+    "REST",
+    "SAP",
+    "SQL",
+    "Java",
+    "JavaScript",
+    "Windows",
+    "Scrum",
+    "Oracle",
+    "API",
+    "Agile",
+    "JIRA"
+  ],
+  "experiences": [],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Master of Science, Computer Science | Andhra University, Visakhapatnam Bachelor of Science, Computer Science | Andhra University, Visakhapatnam Negotiate to Win | 7 Habits of High"
+    },
+    {
+      "degree": "Master",
+      "context": "Master of Science, Computer Science | Andhra University, Visakhapatnam Bachelor of Science, Computer Scien"
+    },
+    {
+      "degree": "Ma",
+      "context": "University, Visakhapatnam Negotiate to Win | 7 Habits of Highly Effective People Certified, Project Manager | Wipro Technologies Certified, German Language course | Goethe Institute, Max Mueller Bhavan"
+    },
+    {
+      "degree": "ma",
+      "context": "| 7 Habits of Highly Effective People Certified, Project Manager | Wipro Technologies Certified, German Language course | Goethe Institute, Max Mueller Bhavan"
+    },
+    {
+      "degree": "Ma",
+      "context": "rtified, Project Manager | Wipro Technologies Certified, German Language course | Goethe Institute, Max Mueller Bhavan"
+    }
+  ],
+  "certifications": [
+    "SCRUM",
+    "SAP"
+  ],
+  "total_experience_years": 12
+}

@@ -1,0 +1,80 @@
+{
+  "full_name": "HTML5",
+  "email": "achyuth.java88@gmail.com",
+  "phone": "540-999-8048",
+  "location": "Client",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "Git",
+    "REST",
+    "HTML",
+    "CSS",
+    "Docker",
+    "Spring",
+    "SOA",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "Unix",
+    "MongoDB",
+    "SQL",
+    "NoSQL",
+    "Python",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Design Patterns",
+    "PostgreSQL",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Experience in developing applications using Micro Services architecture.",
+      "company": "Expertise in developing reliable and scalable enterprise applications using Servlets, JSPs, Struts, JSTL, JDBC, AJAX, EJB and Web Services.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Strong work experience in application integration and communicating using SOA, Web Services such as Simple Object Access Protocol(SOAP), Representational State Transfer (REST/ Restful), JAX-RPC, JAX-RS, JAX-WS, WSDL, UDDI, Apache CXF, JAXB, XSD, Axis2.\nExcellent knowledge and experience in writing SQL queries, Stored Procedures, Triggers and views using various databases such as MS SQL Server, MySQL, IBM DB2, Oracle databases and NoSQL database systems like Mongo DB.\nExpertise in XML technologies such as XSL, XSLT, XML schemas, XPath, XSL-FO and parsers like SAX, DOM.\nExperienced in JMS over messaging to exchange the information in more reliable and asynchronous way in enterprise Applications. Used Apache Active MQ and Apache Camel as JMS provider.\nExperience in Creating and configuring the continuous delivery pipelines for deploying Micro services and lambda functions using Jenkins CI server.                         \nExperience in developing logging and standard mechanism based on Log4j and SLF4j. \nWorked on implementing full life cycle of software development process (SDLC) in using version control tools like Git, Rational Clear Case, Tortoise SVN, CVS (Concurrent Version System).\nHands-on experience working with Continuous Integration (CI) build-automation tools such as Jenkins along with Build Plugins like Maven, Gradle and Apache Ant.\nExperienced in the formation and mentoring of project teams working on Agile methodologies to deliver business critical software applications using tools like Jira.\nExperience in web development tools like Eclipse, RAD, Spring Tool Suite, and IntelliJ.\nHands on experience with Windows, UNIX and Linux Environments.\nExperience in designing, developing, and deploying J2EE applications on IBM Web sphere, Web logic, Apache Tomcat, Glassfish and JBOSS Servers."
+    },
+    {
+      "title": "Experience in developing applications using Micro Services architecture.",
+      "company": "Expertise in developing reliable and scalable enterprise applications using Servlets, JSPs, Struts, JSTL, JDBC, AJAX, EJB and Web Services.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Strong work experience in application integration and communicating using SOA, Web Services such as Simple Object Access Protocol(SOAP), Representational State Transfer (REST/ Restful), JAX-RPC, JAX-RS, JAX-WS, WSDL, UDDI, Apache CXF, JAXB, XSD, Axis2.\nExcellent knowledge and experience in writing SQL queries, Stored Procedures, Triggers and views using various databases such as MS SQL Server, MySQL, IBM DB2, Oracle databases and NoSQL database systems like Mongo DB.\nExpertise in XML technologies such as XSL, XSLT, XML schemas, XPath, XSL-FO and parsers like SAX, DOM.\nExperienced in JMS over messaging to exchange the information in more reliable and asynchronous way in enterprise Applications. Used Apache Active MQ and Apache Camel as JMS provider.\nExperience in Creating and configuring the continuous delivery pipelines for deploying Micro services and lambda functions using Jenkins CI server.                         \nExperience in developing logging and standard mechanism based on Log4j and SLF4j. \nWorked on implementing full life cycle of software development process (SDLC) in using version control tools like Git, Rational Clear Case, Tortoise SVN, CVS (Concurrent Version System).\nHands-on experience working with Continuous Integration (CI) build-automation tools such as Jenkins along with Build Plugins like Maven, Gradle and Apache Ant.\nExperienced in the formation and mentoring of project teams working on Agile methodologies to deliver business critical software applications using tools like Jira.\nExperience in web development tools like Eclipse, RAD, Spring Tool Suite, and IntelliJ.\nHands on experience with Windows, UNIX and Linux Environments.\nExperience in designing, developing, and deploying J2EE applications on IBM Web sphere, Web logic, Apache Tomcat, Glassfish and JBOSS Servers."
+    }
+  ],
+  "education": [
+    {
+      "degree": "ba",
+      "context": "Around 8 years of strong software experience in design, development, analysis and deployment of web-based and Client-Server business applications using Object Oriented Analysis and Design (OOAD, OOPS) a"
+    },
+    {
+      "degree": "ba",
+      "context": "edge and experience in writing SQL queries, Stored Procedures, Triggers and views using various databases such as MS SQL Server, MySQL, IBM DB2, Oracle databases and NoSQL database systems like Mongo DB"
+    },
+    {
+      "degree": "ba",
+      "context": "dures, Triggers and views using various databases such as MS SQL Server, MySQL, IBM DB2, Oracle databases and NoSQL database systems like Mongo DB.\nExpertise in XML technologies such as XSL, XSLT, XML s"
+    },
+    {
+      "degree": "ba",
+      "context": "views using various databases such as MS SQL Server, MySQL, IBM DB2, Oracle databases and NoSQL database systems like Mongo DB.\nExpertise in XML technologies such as XSL, XSLT, XML schemas, XPath, XSL-F"
+    },
+    {
+      "degree": "B.\nExp",
+      "context": "ases such as MS SQL Server, MySQL, IBM DB2, Oracle databases and NoSQL database systems like Mongo DB.\nExpertise in XML technologies such as XSL, XSLT, XML schemas, XPath, XSL-FO and parsers like SAX, DOM."
+    }
+  ],
+  "certifications": [
+    "AWS"
+  ],
+  "total_experience_years": null
+}

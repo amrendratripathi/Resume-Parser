@@ -1,0 +1,45 @@
+{
+  "full_name": "Uday Maripelly\nSENIOR",
+  "email": "udaymaripelly4_2pq@indeedemail.com",
+  "phone": "816-299-6342",
+  "location": "Jersey City",
+  "skills": [
+    "SQL",
+    "JAVA",
+    "INTEGRATION",
+    "INTEGRATOR",
+    "ORACLE"
+  ],
+  "experiences": [
+    {
+      "title": "Expertise in various aspects of the Software Development Lifecycle including Requirements Analysis, Test Planning, Test Execution and Maintenance.",
+      "company": "Expertise in various types of testing like Automation Testing, Manual Testing, Integration Testing, System Testing, Smoke Testing, JUnit Testing, Black box Testing, Database Testing, GUI Testing, Web / UI and User Acceptance Testing (UAT).",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Extensive experience in preparing documentation on Change Control, Quality Control, Risk Management, QA Status Reports, QA Summary Reports, QA Test Logs, Issues Report, Defect Control.\nExpertise in Automation Testing of Web Applications and an end to end testing using Selenium WebDriver, Selenium Grid, JAVA, Ruby, TestNG, Maven, Apache POI.\nExtensive experience in Quality Assurance using Manual and automation tools which include Selenium RC/ IDE/WebDriver/Grid, Quality Center, Cucumber, Appium, Jenkins, SOAP UI and TestNG.\nExpertise in documenting defects with the high level of detail, accuracy, and informative recreation steps using Quality Center, JIRA, TFS, Rally, Bugzilla etc.\nExecuted Selenium test scripts on different browsers like Firefox, IE, Chrome & Safari and operating systems like Windows, Linux using TestNG, Java, and Selenium.\nUsed selenium WebDriver and TestNG to automate parallel testing.\nImplemented batch run of desired test cases using TestNG annotations like Groups, Parameter, and Data Provider.\nMaintained Selenium & JAVA automation code and resource in source controls SVN, GitHub, over the time for improvements and new features.\nExperience working on XPath for handling complex and dynamic elements in Selenium using different methods in XPath such as Contains, Starts-With.\nDesigned, implemented automation frameworks Keyword Driven framework, Data Driven framework, and Hybrid framework.\nUsing Cucumber developed Features, Scenarios, and Step Definitions for Behavior Driven Development (BDD).\nWorked on Appium to develop Automation Testing scripts for native and Web Apps for mobile devices. Work experience in integrating Automation scripts (Selenium WebDriver API) on Continuous Integration tools Hudson/Jenkins for a nightly batch run of the Script.\nExperience in creating Cucumber BDD (Behavior-Driven Development) framework and automating BDD scenarios in Eclipse using Java. Experienced in automating web services like SOAP and REST using Java and Groovy.\nExperienced in Web Services testing using SoapUI. Validated request and response SOAP and RESTFUL Web service call with Assertions. Experienced in Web Services Testing using SOAPUI and Postman tools. Validated request and response SOAP and RESTful Web service calls.\nDeveloped Hybrid framework from scratch using Selenium Web Driver. Developed Test Scripts to implement Features, Scenarios, and Step definitions for BDD (Behavior Driven Development), TDD (Test Driven Development) using Cucumber in Gherkin format.\nExperienced in using HP Quality Centre/Application Lifecycle Management (ALM), MKS Integrity, APPM, and JIRA for Test Cases design, defect tracking and management. Have knowledge of Rational Clear Quest, Bugzilla defect management tool.\nExperience in working with cross-functional groups, different levels of management and liaison between system users, company management, and development team.\nStrong understanding of Web technologies and Programming languages, The Web, Database and Application Servers and N-Tier Architectures.\nExperience in reviewing the deliverable and conducting QA review meetings. Experienced in all aspects of quality testing including process design and standards, effort estimation, resource forecasting and fulfillment, and task and risk management, functional, performance, regression and roll-back testing.\nWilling to relocate: Anywhere\nAuthorized to work in the US for any employer"
+    },
+    {
+      "title": "Expertise in various aspects of the Software Development Lifecycle including Requirements Analysis, Test Planning, Test Execution and Maintenance.",
+      "company": "Expertise in various types of testing like Automation Testing, Manual Testing, Integration Testing, System Testing, Smoke Testing, JUnit Testing, Black box Testing, Database Testing, GUI Testing, Web / UI and User Acceptance Testing (UAT).",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Extensive experience in preparing documentation on Change Control, Quality Control, Risk Management, QA Status Reports, QA Summary Reports, QA Test Logs, Issues Report, Defect Control.\nExpertise in Automation Testing of Web Applications and an end to end testing using Selenium WebDriver, Selenium Grid, JAVA, Ruby, TestNG, Maven, Apache POI.\nExtensive experience in Quality Assurance using Manual and automation tools which include Selenium RC/ IDE/WebDriver/Grid, Quality Center, Cucumber, Appium, Jenkins, SOAP UI and TestNG.\nExpertise in documenting defects with the high level of detail, accuracy, and informative recreation steps using Quality Center, JIRA, TFS, Rally, Bugzilla etc.\nExecuted Selenium test scripts on different browsers like Firefox, IE, Chrome & Safari and operating systems like Windows, Linux using TestNG, Java, and Selenium.\nUsed selenium WebDriver and TestNG to automate parallel testing.\nImplemented batch run of desired test cases using TestNG annotations like Groups, Parameter, and Data Provider.\nMaintained Selenium & JAVA automation code and resource in source controls SVN, GitHub, over the time for improvements and new features.\nExperience working on XPath for handling complex and dynamic elements in Selenium using different methods in XPath such as Contains, Starts-With.\nDesigned, implemented automation frameworks Keyword Driven framework, Data Driven framework, and Hybrid framework.\nUsing Cucumber developed Features, Scenarios, and Step Definitions for Behavior Driven Development (BDD).\nWorked on Appium to develop Automation Testing scripts for native and Web Apps for mobile devices. Work experience in integrating Automation scripts (Selenium WebDriver API) on Continuous Integration tools Hudson/Jenkins for a nightly batch run of the Script.\nExperience in creating Cucumber BDD (Behavior-Driven Development) framework and automating BDD scenarios in Eclipse using Java. Experienced in automating web services like SOAP and REST using Java and Groovy.\nExperienced in Web Services testing using SoapUI. Validated request and response SOAP and RESTFUL Web service call with Assertions. Experienced in Web Services Testing using SOAPUI and Postman tools. Validated request and response SOAP and RESTful Web service calls.\nDeveloped Hybrid framework from scratch using Selenium Web Driver. Developed Test Scripts to implement Features, Scenarios, and Step definitions for BDD (Behavior Driven Development), TDD (Test Driven Development) using Cucumber in Gherkin format.\nExperienced in using HP Quality Centre/Application Lifecycle Management (ALM), MKS Integrity, APPM, and JIRA for Test Cases design, defect tracking and management. Have knowledge of Rational Clear Quest, Bugzilla defect management tool.\nExperience in working with cross-functional groups, different levels of management and liaison between system users, company management, and development team.\nStrong understanding of Web technologies and Programming languages, The Web, Database and Application Servers and N-Tier Architectures.\nExperience in reviewing the deliverable and conducting QA review meetings. Experienced in all aspects of quality testing including process design and standards, effort estimation, resource forecasting and fulfillment, and task and risk management, functional, performance, regression and roll-back testing.\nWilling to relocate: Anywhere\nAuthorized to work in the US for any employer"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelor's\nSKILLS\nSQL, JAVA, INTEGRATION, INTEGRATOR, ORACLE\nADDITIONAL INFORMATION\nMethodologies\nAgile (Scr"
+    },
+    {
+      "degree": "MA",
+      "context": "Bachelor's\nSKILLS\nSQL, JAVA, INTEGRATION, INTEGRATOR, ORACLE\nADDITIONAL INFORMATION\nMethodologies\nAgile (Scrum), Waterfall, SDLC, STLC\nLanguages"
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

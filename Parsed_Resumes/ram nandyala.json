@@ -1,0 +1,81 @@
+{
+  "full_name": "Java",
+  "email": "NANDYALARAMAKARTHIK1@GMAIL.COM",
+  "phone": "414-858-6880",
+  "location": "Oracle",
+  "skills": [
+    "Apache",
+    "Kubernetes",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "React",
+    "Angular",
+    "Git",
+    "Microservices",
+    "Kafka",
+    "REST",
+    "HTML",
+    "CSS",
+    "Docker",
+    "Node.js",
+    "Spring",
+    "SOA",
+    "JPA",
+    "Jenkins",
+    "API",
+    "Unix",
+    "Express",
+    "MongoDB",
+    "SQL",
+    "NoSQL",
+    "AWS",
+    "JavaScript"
+  ],
+  "experiences": [
+    {
+      "title": "Expertise in developing critical & responsive GUI / front-end components using HTML, XHTML, DHTML, JavaScript, CSS2/CSS3, JSON, JSP, Servlets, Ajax, JQuery, EXT.JS, JSTL and JavaScript using frameworks like Bootstrap, AngularJS, Ext JS.",
+      "company": "Experience in application of MVC and MVVM client-side JavaScript frameworks such as Angular 2.0, Angular.JS, Back Bone.JS, Ember.JS, Handlebar.JS.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experienced on Server-side JavaScript structures like NodeJS, Hapi.JS, Express.JS.\nExperience in performing unit testing using Junit and ridiculing systems like JMock and Mockito integration and development of applications done using Ant and Maven tools. \nWorked on NoSQL databases like MongoDB and Apache Cassandra.\nSwagger usage and testing structures like Mock MVC, Mock Rest MVC.\nExperience in Integration of Amazon Web Services AWS application like Amazon EC2, Amazon S3, Amazon Simple DB, Amazon Elastic Load Balancing, Amazon SQS, Amazon EBS and Amazon Cloud Front. \nExperience in conveying and arranging application servers, for example, IBM WebSphere, Oracle WebLogic, Jboss and Apache Tomcat.\nExpertise in Database Drivers Like JDBC, Spring JSBC to summon DB stores strategies. \nExperience in ORM systems like Hibernate, Spring information, IBatis and JPA. \nExtensive experience with Frameworks in ORM (Hibernate) and Spring (Spring MVC, Spring Context, Spring DAO, Spring AOP, Spring Batch Spring Security).\nExperience in using test tools like Selenium for Unit and Integration Testing and used Cucumber for Acceptance Testing.\nSound learning on bundle directors, for example, NPM, Bower, Web pack.\nExtensive working background with different J2EE Frameworks like Spring MVC, Struts, JSF and master level aptitudes in spring system modules like Spring Batch, Spring Security, Spring Boot, Spring Cloud, Spring JTA, Spring AOP. \nProfound learning on Maven, Gradle, ANT as fabricate content for application assemble and arrangement. \nWorked under a business rule management system (BRMS) like Drools.\nWorked on utilizing Rabbit MQ, IBM MQ, Apache Kafka as a Message Oriented Middleware for coordinating applications.\nStrong learning in SOAP, WSDL, and RESTful for trading organized data in the usage of web administrations. \nDeveloped small scale administrations like RESTful web benefit JaxRS with Jersey, Apache CXF.\nExtensive experience using Spring Framework in business layer for Dependency Injection, AOP, Spring MVC, transaction management and using Hibernate as a persistence layer. \nExperienced in utilizing source code variant administration apparatuses like SVN, GIT and undertaking sprinters like Grunt, Gulp and Web pack.  \nDesigned and developed Spring SOAP and RESTful web services and Spring JMS modules to interact with enterprise and legacy applications.\nWorked in developing web applications on MVC based frameworks like Spring, Spring IOC, Spring Security, Spring Boot, Spring Cloud, and Spring MVC. \nImplemented Spring Cloud- Netflix ZUL to building microservices to communicate with each other.\nImplemented Spring Circuit Breaker pattern, integrated Hystrix Dashboard to monitor Spring micro services.\nWorked on Microservices using Docker container using Amazon EC2 container service and using AWS admin console.\nExcellent working knowledge on popular frameworks like Struts, Spring, Hibernate.\nSound learning on consistent mix and persistent improvement devices like Jenkins, Hudson, Puppet and Bamboo. Strong involvement in UNIX and Shell Scripting.\nExtensive experience in SQL, Stored Procedures, Functions and Triggers with databases such as Oracle, IBM DB2 and MS SQL Server.\nWorked under the latest standardized version of JavaScript like ECMAScript 6.\nExperienced in using WSDL, SOAP, and Apache AXIS for Web Services. \nExcellent communication, interpersonal and analytical skills and a highly motivated team player with the ability to work independently."
+    },
+    {
+      "title": "Expertise in developing critical & responsive GUI / front-end components using HTML, XHTML, DHTML, JavaScript, CSS2/CSS3, JSON, JSP, Servlets, Ajax, JQuery, EXT.JS, JSTL and JavaScript using frameworks like Bootstrap, AngularJS, Ext JS.",
+      "company": "Experience in application of MVC and MVVM client-side JavaScript frameworks such as Angular 2.0, Angular.JS, Back Bone.JS, Ember.JS, Handlebar.JS.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experienced on Server-side JavaScript structures like NodeJS, Hapi.JS, Express.JS.\nExperience in performing unit testing using Junit and ridiculing systems like JMock and Mockito integration and development of applications done using Ant and Maven tools. \nWorked on NoSQL databases like MongoDB and Apache Cassandra.\nSwagger usage and testing structures like Mock MVC, Mock Rest MVC.\nExperience in Integration of Amazon Web Services AWS application like Amazon EC2, Amazon S3, Amazon Simple DB, Amazon Elastic Load Balancing, Amazon SQS, Amazon EBS and Amazon Cloud Front. \nExperience in conveying and arranging application servers, for example, IBM WebSphere, Oracle WebLogic, Jboss and Apache Tomcat.\nExpertise in Database Drivers Like JDBC, Spring JSBC to summon DB stores strategies. \nExperience in ORM systems like Hibernate, Spring information, IBatis and JPA. \nExtensive experience with Frameworks in ORM (Hibernate) and Spring (Spring MVC, Spring Context, Spring DAO, Spring AOP, Spring Batch Spring Security).\nExperience in using test tools like Selenium for Unit and Integration Testing and used Cucumber for Acceptance Testing.\nSound learning on bundle directors, for example, NPM, Bower, Web pack.\nExtensive working background with different J2EE Frameworks like Spring MVC, Struts, JSF and master level aptitudes in spring system modules like Spring Batch, Spring Security, Spring Boot, Spring Cloud, Spring JTA, Spring AOP. \nProfound learning on Maven, Gradle, ANT as fabricate content for application assemble and arrangement. \nWorked under a business rule management system (BRMS) like Drools.\nWorked on utilizing Rabbit MQ, IBM MQ, Apache Kafka as a Message Oriented Middleware for coordinating applications.\nStrong learning in SOAP, WSDL, and RESTful for trading organized data in the usage of web administrations. \nDeveloped small scale administrations like RESTful web benefit JaxRS with Jersey, Apache CXF.\nExtensive experience using Spring Framework in business layer for Dependency Injection, AOP, Spring MVC, transaction management and using Hibernate as a persistence layer. \nExperienced in utilizing source code variant administration apparatuses like SVN, GIT and undertaking sprinters like Grunt, Gulp and Web pack.  \nDesigned and developed Spring SOAP and RESTful web services and Spring JMS modules to interact with enterprise and legacy applications.\nWorked in developing web applications on MVC based frameworks like Spring, Spring IOC, Spring Security, Spring Boot, Spring Cloud, and Spring MVC. \nImplemented Spring Cloud- Netflix ZUL to building microservices to communicate with each other.\nImplemented Spring Circuit Breaker pattern, integrated Hystrix Dashboard to monitor Spring micro services.\nWorked on Microservices using Docker container using Amazon EC2 container service and using AWS admin console.\nExcellent working knowledge on popular frameworks like Struts, Spring, Hibernate.\nSound learning on consistent mix and persistent improvement devices like Jenkins, Hudson, Puppet and Bamboo. Strong involvement in UNIX and Shell Scripting.\nExtensive experience in SQL, Stored Procedures, Functions and Triggers with databases such as Oracle, IBM DB2 and MS SQL Server.\nWorked under the latest standardized version of JavaScript like ECMAScript 6.\nExperienced in using WSDL, SOAP, and Apache AXIS for Web Services. \nExcellent communication, interpersonal and analytical skills and a highly motivated team player with the ability to work independently."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelor of Technology in Computer Science from Bonam Venkata Chalamayya Engineering  college."
+    },
+    {
+      "degree": "Ba",
+      "context": "sconsin\nFull Stack Java Developer\nProject Description: FIS company delivers an innovation Consumer eBanking product that provides on-line banking solutions for over 2 million customers of over 200 finan"
+    },
+    {
+      "degree": "ba",
+      "context": "ect Description: FIS company delivers an innovation Consumer eBanking product that provides on-line banking solutions for over 2 million customers of over 200 financial institutions nationwide. This Pro"
+    },
+    {
+      "degree": "ba",
+      "context": "customers of over 200 financial institutions nationwide. This Project involved in developing a Web-based application. I worked with technical services team to build applications which are easily intera"
+    },
+    {
+      "degree": "ma",
+      "context": "Bachelor of Technology in Computer Science from Bonam Venkata Chalamayya Engineering  college.\n                                                        PROFESSIONAL EXPER"
+    }
+  ],
+  "certifications": [
+    "AWS"
+  ],
+  "total_experience_years": null
+}

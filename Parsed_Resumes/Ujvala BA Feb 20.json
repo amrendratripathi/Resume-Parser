@@ -1,0 +1,69 @@
+{
+  "full_name": "Ujvala Bypa",
+  "email": "ujvala.b.1@gmail.com",
+  "phone": "415-813-8870",
+  "location": "Telecom",
+  "skills": [
+    "Unix",
+    "Excel",
+    "HTML",
+    "SQL",
+    "FP",
+    "Java",
+    "Go",
+    "Windows",
+    "Scrum",
+    "Oracle",
+    "Salesforce",
+    "Design Patterns",
+    "ETL",
+    "Agile",
+    "Linux",
+    "JIRA",
+    "ERP"
+  ],
+  "experiences": [
+    {
+      "title": "Experience in scheduled and ad-hoc report generation using MS Excel, SSRS, PowerPivot.",
+      "company": "Knowledge of Health Insurance Portability and Accountability Act (HIPAA) standards, Electronic Data Interchange (EDI) and ASC X12N code sets 4010/5010, ICD-9, ICD-10 and HL7.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Possess thorough experience in full end-to- end SDLC, Agile methodology to manage and deliver projects.\n In-Depth Knowledge in facilitating Joint Application Development (JAD) and Joint Requirement Planning(JRP) sessions, interviews, workshops and requirement elicitation sessions with end-users, clients stakeholders and development team. \nExperience in conducting GAP analysis, Impact analysis, Feasibility study, Cost-benefit analysis, Risk analysis, Root cause analysis, Business Process Reengineering and SWOT analysis.\nExperience in Data Analysis; writing SQL queries (T-SQL & PL-SQL) especially stored procedures, joins, triggers and views. \nA team player with experience in handling remote teams esp. managing schedules and meeting agenda.\nExperienced in creating visually attractive Reports using Excel and SQL Server Reporting Services (SSRS).\nWorked with business teams and user groups to identify, analyze, and document business Intelligence opportunities/requirements and developed functional requirements. \nWorked with QA testing teams, while interacting with business users and gathering user’s requirements to develop necessary Test plans, Test Cases and Test script.\nExperience in designing schemas, ER diagrams, creating databases, data mapping and executing queries using SQL.\nExperienced in training users and developing training manuals\nStrong team building, conflict management, time management and escalation protocol skills.\nOrganized and facilitated Scrum ceremonies including Sprint planning, Backlog grooming, daily stand-up meetings, reviews, retrospectives, Sprint and other related meetings.\nExperience in.passion for or willingness to learn about Expertise Marketing"
+    },
+    {
+      "title": "Experience in scheduled and ad-hoc report generation using MS Excel, SSRS, PowerPivot.",
+      "company": "Knowledge of Health Insurance Portability and Accountability Act (HIPAA) standards, Electronic Data Interchange (EDI) and ASC X12N code sets 4010/5010, ICD-9, ICD-10 and HL7.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Possess thorough experience in full end-to- end SDLC, Agile methodology to manage and deliver projects.\n In-Depth Knowledge in facilitating Joint Application Development (JAD) and Joint Requirement Planning(JRP) sessions, interviews, workshops and requirement elicitation sessions with end-users, clients stakeholders and development team. \nExperience in conducting GAP analysis, Impact analysis, Feasibility study, Cost-benefit analysis, Risk analysis, Root cause analysis, Business Process Reengineering and SWOT analysis.\nExperience in Data Analysis; writing SQL queries (T-SQL & PL-SQL) especially stored procedures, joins, triggers and views. \nA team player with experience in handling remote teams esp. managing schedules and meeting agenda.\nExperienced in creating visually attractive Reports using Excel and SQL Server Reporting Services (SSRS).\nWorked with business teams and user groups to identify, analyze, and document business Intelligence opportunities/requirements and developed functional requirements. \nWorked with QA testing teams, while interacting with business users and gathering user’s requirements to develop necessary Test plans, Test Cases and Test script.\nExperience in designing schemas, ER diagrams, creating databases, data mapping and executing queries using SQL.\nExperienced in training users and developing training manuals\nStrong team building, conflict management, time management and escalation protocol skills.\nOrganized and facilitated Scrum ceremonies including Sprint planning, Backlog grooming, daily stand-up meetings, reviews, retrospectives, Sprint and other related meetings.\nExperience in.passion for or willingness to learn about Expertise Marketing"
+    }
+  ],
+  "education": [
+    {
+      "degree": "ba",
+      "context": "d teams and management\nUpdated Agile tracking systems to provide transparency on product and sprint backlogs\nWorked with the Scrum Team and the Product Owner to negotiate the minimum viable product for"
+    },
+    {
+      "degree": "ba",
+      "context": "dology to manage and deliver projects.\nExperience with Data Mappings from source to destination databases with hands on requirement gathering for ETL.\nExperience in scheduled and ad-hoc report generatio"
+    },
+    {
+      "degree": "ba",
+      "context": "Test plans, Test Cases and Test script.\nExperience in designing schemas, ER diagrams, creating databases, data mapping and executing queries using SQL.\nExperienced in training users and developing trai"
+    },
+    {
+      "degree": "Ba",
+      "context": "d escalation protocol skills.\nOrganized and facilitated Scrum ceremonies including Sprint planning, Backlog grooming, daily stand-up meetings, reviews, retrospectives, Sprint and other related meetings."
+    },
+    {
+      "degree": "Ba",
+      "context": ", Use Case Diagrams, Sequence Diagrams, Activity Diagrams, MS Office.\nScrum Master Process: Product Backlog, Sprint Backlog, Release Burndown charts, Task board, Daily Scrum, Sprint Planning, Sprint Rev"
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

@@ -1,0 +1,81 @@
+{
+  "full_name": "Java Programmer",
+  "email": null,
+  "phone": null,
+  "location": "Tableau",
+  "skills": [
+    "Power BI",
+    "Java",
+    "Oracle",
+    "Hibernate",
+    "REST",
+    "Hadoop",
+    "HTML",
+    "CSS",
+    "Tableau",
+    "Scrum",
+    "Excel",
+    "ERP",
+    "Spring",
+    "SOA",
+    "Jenkins",
+    "BI",
+    "API",
+    "Agile",
+    "CRM",
+    "Unix",
+    "SAP",
+    "SQL",
+    "AWS",
+    "JavaScript",
+    "JIRA",
+    "ETL"
+  ],
+  "experiences": [
+    {
+      "title": "Experience and knowledge of implementing SAP and using various modules of SAP for managing business.",
+      "company": "Experience in optimizing Procurement and other Supply Chain processes.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience using SharePoint, JIRA, Rally, Power BI, TFS, AWS, Hadoop, informatica, HPQC and HP ALM. \nSupported onshore and offshore teams and promoted collaboration \nCoached and guided team members on agile practices to create business value and benefit from self-organization. \nFacilitated process improvements and automation of various cumbersome processes using DMAIC and DMADV methodologies that brought the value add of over $ 1 million.\nWorked closely with product owners to groom product backlog and supported in preparing for sprint planning\nResolved impediments and internal conflicts by exhibiting servant leadership characteristics. \nExcellent expertise in SQL (Structured Query Language), Oracle, SAS, R programming, SPSS and Tableau.\nWorked on Data Governance, Data Compliance, regulations (GRC), data auditing and metadata repositories. \nExperience in facilitating requirements elicitation, Gap Analysis, Impact Analysis, Risk Analysis, enterprise analysis, Stakeholders Meetings, JRP sessions, JAD sessions and triage calls.\nProficient in developing UML diagrams such as use case diagrams, work flow diagrams, data flow diagrams, flowcharts, screen mockups and report prototypes using dynamic UI with HTML, MS Visio.   \nProficient in Change Management, Process execution, Cost Benefit Analysis and ROI evaluation.\nExcellent documentation skills in creating BRD, Use Case Specifications, SRS, FRD, FSD, HLD, LLD etc.  \n    Proficient in MS Office – Excel (VLOOKUP, Pivot tables, Macros), Word, PowerPoint, Access.\nAssisted in scripting business logic in the web methods of Web Services and documenting the Web Service Level Agreements through XML into the business engine rule of the system. \nDeveloped sample XML request and response files for the development team to understand the parameters and used XSTL to perform various file translation to pdf, doc, csv etc. Used XSD to create XML files for webservice calls.\nWrote complex elements in XML and coordinated with UI/UX team to integrate and transfer data using XML.\nProficient in developing test plans, test cases, system testing, UAT and traceability matrices in manual and automated test environments.   \nPerformed reverse engineering for the enhancement projects to find design and fix bugs.\nExperience with data mapping, data analytics, data randomization and data warehousing.\nWorked on Waterfall, Agile Scrum and SAFe projects and understand the working of XP, RUP TDD."
+    },
+    {
+      "title": "Experience and knowledge of implementing SAP and using various modules of SAP for managing business.",
+      "company": "Experience in optimizing Procurement and other Supply Chain processes.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience using SharePoint, JIRA, Rally, Power BI, TFS, AWS, Hadoop, informatica, HPQC and HP ALM. \nSupported onshore and offshore teams and promoted collaboration \nCoached and guided team members on agile practices to create business value and benefit from self-organization. \nFacilitated process improvements and automation of various cumbersome processes using DMAIC and DMADV methodologies that brought the value add of over $ 1 million.\nWorked closely with product owners to groom product backlog and supported in preparing for sprint planning\nResolved impediments and internal conflicts by exhibiting servant leadership characteristics. \nExcellent expertise in SQL (Structured Query Language), Oracle, SAS, R programming, SPSS and Tableau.\nWorked on Data Governance, Data Compliance, regulations (GRC), data auditing and metadata repositories. \nExperience in facilitating requirements elicitation, Gap Analysis, Impact Analysis, Risk Analysis, enterprise analysis, Stakeholders Meetings, JRP sessions, JAD sessions and triage calls.\nProficient in developing UML diagrams such as use case diagrams, work flow diagrams, data flow diagrams, flowcharts, screen mockups and report prototypes using dynamic UI with HTML, MS Visio.   \nProficient in Change Management, Process execution, Cost Benefit Analysis and ROI evaluation.\nExcellent documentation skills in creating BRD, Use Case Specifications, SRS, FRD, FSD, HLD, LLD etc.  \n    Proficient in MS Office – Excel (VLOOKUP, Pivot tables, Macros), Word, PowerPoint, Access.\nAssisted in scripting business logic in the web methods of Web Services and documenting the Web Service Level Agreements through XML into the business engine rule of the system. \nDeveloped sample XML request and response files for the development team to understand the parameters and used XSTL to perform various file translation to pdf, doc, csv etc. Used XSD to create XML files for webservice calls.\nWrote complex elements in XML and coordinated with UI/UX team to integrate and transfer data using XML.\nProficient in developing test plans, test cases, system testing, UAT and traceability matrices in manual and automated test environments.   \nPerformed reverse engineering for the enhancement projects to find design and fix bugs.\nExperience with data mapping, data analytics, data randomization and data warehousing.\nWorked on Waterfall, Agile Scrum and SAFe projects and understand the working of XP, RUP TDD."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelor of Engineering (Computer Engineering) \t          University of Jammu                          May 2"
+    },
+    {
+      "degree": "Ma",
+      "context": "helor of Engineering (Computer Engineering) \t          University of Jammu                          May 2005- May 2009\nCertifications\t\t\t\t\t\t\t     \t\t\t\t\nSix Sigma Green Belt\nSun Certified Java Programmer\nP"
+    },
+    {
+      "degree": "Ma",
+      "context": "ngineering (Computer Engineering) \t          University of Jammu                          May 2005- May 2009\nCertifications\t\t\t\t\t\t\t     \t\t\t\t\nSix Sigma Green Belt\nSun Certified Java Programmer\nProfessiona"
+    },
+    {
+      "degree": "ma",
+      "context": "iversity of Jammu                          May 2005- May 2009\nCertifications\t\t\t\t\t\t\t     \t\t\t\t\nSix Sigma Green Belt\nSun Certified Java Programmer\nProfessional Scrum Master"
+    },
+    {
+      "degree": "Master",
+      "context": "ertifications\t\t\t\t\t\t\t     \t\t\t\t\nSix Sigma Green Belt\nSun Certified Java Programmer\nProfessional Scrum Master"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "CSM",
+    "SCRUM",
+    "SAP"
+  ],
+  "total_experience_years": null
+}

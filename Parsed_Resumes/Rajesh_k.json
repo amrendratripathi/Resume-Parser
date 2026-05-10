@@ -1,0 +1,46 @@
+{
+  "full_name": "Rajesh k.\nPHP Developer",
+  "email": "itconsultant2897_kop@indeedemail.com",
+  "phone": "602-507-7891",
+  "location": "Dallas",
+  "skills": [
+    "CSS",
+    "HTML",
+    "JavaScript",
+    "MySql",
+    "PHP"
+  ],
+  "experiences": [
+    {
+      "title": "Sr Software Engineer",
+      "company": "Cloud4c Services Pvt Ltd -",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "2014-08 - 2017-07\nCloud4C is a global Managed cloud services provider with presence in 15+ countries across Globe. Worked as Sr Software Engineer involved in two full life cycle projects and couple of maintenance projects.\nDeveloped on-demand cloud computing platform which allows the individuals, companies to create and manage cloud instance. Integrated Hyper-V, Vmware API's to automate the cloud instance operations. Developed scheduler module which will allow users to schedule the instance up-time on daily basis.\nGathered requirements from the product owners and managed team- worked as a team coordinator, along with development.\nDeveloped Virtual machine utilization and status report and notify concerned department in predefined time intervals.\nDeveloped monthly, quarterly and annual Net & Gross sales reports and scheduled cron jobs to generate and list them in the application.\nDeveloped internal portal using QRADAR rest api's. This will provide ease of access to team in tracking and filtering the offenses/events based on domain. Provide customer specific offense summary report.\nDeveloped customer specific asset management portal using Laravel framework.\nCollaborated with the team by involving in daily scrum calls and weekly meetings in agile environment.\nPerforming Code Review and handling SVN code repository.\nWindows, Linux, PHP, MySql, PostgreSql, Apache, Codeigniter, Laravel, Slim Framework, JavaScript, HTML, Bootstrap, JQuery, AngularJS, Angular 2, GIT\nSr Software Engineer\nExpos2 Inc\t-\tTalent, OR -\n2011-04 - 2014-08\nExpos2 Inc provides virtual expos management platform. Expos2 began producing physical conventions over 25 years ago and focused this industry experience on its virtual platform in 2005. Worked as Sr Software Engineer involved in two full life cycle projects and migration 20 years old physical expos application to PHP based application.\nDeveloped and involved in all stages of physical and virtual expos software's.\nKey role in live event support and resolving issues during the live event\nIntegrated Adobe Connect and WebEx meeting APIs.\nDeveloped Rest API's for the Flash and flex based UI versions of virtual expos.\nInitiated migrating complete application to Codeigniter Framework to make code more manageable and ease to develop new modules.\nWorked for existing customer support management application developed using symfony.\nWritten PHPUnit scripts for testing quality of programs.\nIntegrated PayPal and Google Checkout payment gateways.\nActed as build master for our GIT repository management, and managed bi-weekly scrums which include tracking each team member's tasks.\nMac OSx, PHP, MySql, Apache, Codeigniter, Symfony, HTML, CSS, JavaScript, JQuery\nSoftware Engineer\nOpen Origin IT Solutions Pvt Ltd -\n2006-11 - 2011-03\nOpen Origin is software service providing company. Worked as Software Engineer and Involved in two full life cycle software development.\nDeveloped web based Oil marketing platform, which is marketplace to buy and sell heating oil in real-time.\nInvolved in Function Requirements preparation and gathering requirements from business team members.\nDeveloped online shopping application by customizing the open source OSCommerce application.\nIntegrated Authorize.net payment gateway.\nDeployed and customized WordPress application.\nDeveloped various automation jobs in PHP, to pull data from different systems and dump them into MYSQL database which allows the further analysis of data and generate reports.\nWindows, PHP, MySql, Apache, Wordpress, OSCommerce, HTML, CSS, JavaScript"
+    },
+    {
+      "title": "Sr Software Engineer",
+      "company": "Cloud4c Services Pvt Ltd -",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "2014-08 - 2017-07\nCloud4C is a global Managed cloud services provider with presence in 15+ countries across Globe. Worked as Sr Software Engineer involved in two full life cycle projects and couple of maintenance projects.\nDeveloped on-demand cloud computing platform which allows the individuals, companies to create and manage cloud instance. Integrated Hyper-V, Vmware API's to automate the cloud instance operations. Developed scheduler module which will allow users to schedule the instance up-time on daily basis.\nGathered requirements from the product owners and managed team- worked as a team coordinator, along with development.\nDeveloped Virtual machine utilization and status report and notify concerned department in predefined time intervals.\nDeveloped monthly, quarterly and annual Net & Gross sales reports and scheduled cron jobs to generate and list them in the application.\nDeveloped internal portal using QRADAR rest api's. This will provide ease of access to team in tracking and filtering the offenses/events based on domain. Provide customer specific offense summary report.\nDeveloped customer specific asset management portal using Laravel framework.\nCollaborated with the team by involving in daily scrum calls and weekly meetings in agile environment.\nPerforming Code Review and handling SVN code repository.\nWindows, Linux, PHP, MySql, PostgreSql, Apache, Codeigniter, Laravel, Slim Framework, JavaScript, HTML, Bootstrap, JQuery, AngularJS, Angular 2, GIT\nSr Software Engineer\nExpos2 Inc\t-\tTalent, OR -\n2011-04 - 2014-08\nExpos2 Inc provides virtual expos management platform. Expos2 began producing physical conventions over 25 years ago and focused this industry experience on its virtual platform in 2005. Worked as Sr Software Engineer involved in two full life cycle projects and migration 20 years old physical expos application to PHP based application.\nDeveloped and involved in all stages of physical and virtual expos software's.\nKey role in live event support and resolving issues during the live event\nIntegrated Adobe Connect and WebEx meeting APIs.\nDeveloped Rest API's for the Flash and flex based UI versions of virtual expos.\nInitiated migrating complete application to Codeigniter Framework to make code more manageable and ease to develop new modules.\nWorked for existing customer support management application developed using symfony.\nWritten PHPUnit scripts for testing quality of programs.\nIntegrated PayPal and Google Checkout payment gateways.\nActed as build master for our GIT repository management, and managed bi-weekly scrums which include tracking each team member's tasks.\nMac OSx, PHP, MySql, Apache, Codeigniter, Symfony, HTML, CSS, JavaScript, JQuery\nSoftware Engineer\nOpen Origin IT Solutions Pvt Ltd -\n2006-11 - 2011-03\nOpen Origin is software service providing company. Worked as Software Engineer and Involved in two full life cycle software development.\nDeveloped web based Oil marketing platform, which is marketplace to buy and sell heating oil in real-time.\nInvolved in Function Requirements preparation and gathering requirements from business team members.\nDeveloped online shopping application by customizing the open source OSCommerce application.\nIntegrated Authorize.net payment gateway.\nDeployed and customized WordPress application.\nDeveloped various automation jobs in PHP, to pull data from different systems and dump them into MYSQL database which allows the further analysis of data and generate reports.\nWindows, PHP, MySql, Apache, Wordpress, OSCommerce, HTML, CSS, JavaScript"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelor's Degree in Electronics and communications in engineering\nJNTU\n2005\nSKILLS\nCSS, HTML, JavaScript, M"
+    },
+    {
+      "degree": "MA",
+      "context": "nd communications in engineering\nJNTU\n2005\nSKILLS\nCSS, HTML, JavaScript, MySql, PHP\nADDITIONAL INFORMATION\nTechnical Skills"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

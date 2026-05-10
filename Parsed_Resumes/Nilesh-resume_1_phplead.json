@@ -1,0 +1,40 @@
+{
+  "full_name": "XHTML",
+  "email": "nilu_banthiya@yahoo.com",
+  "phone": "942-739-9390",
+  "location": "Drupal",
+  "skills": [
+    "CSS",
+    "PHP",
+    "JavaScript",
+    "MySQL",
+    "API",
+    "Angular"
+  ],
+  "experiences": [
+    {
+      "title": "Experience with design pattern, architecture layouts and MVC frameworks like Zend, Laravel, Codeignitor, and Symfony.",
+      "company": "Advance knowledge of JQuery, Bootstrap and Angular.",
+      "start": "Jan 2010",
+      "end": "Present",
+      "duration_months": 193,
+      "description": "Expertise in Drupal, Magento, Wordpress and Joomla.\nRich experience on APIs like Amazon API, Google API, and RETS API\nWorked on different types of payment processors like PayPal, authorize.net, Google checkout etc.\nExperience with object-oriented software development methodologies\nIntegrating new technologies into web properties\nEmployment history\nSr. PHP Lead Developer – USA based Web Development Company\n(Jan 2010 – Present)\nLeading a small team on a variety of development projects and delivering solutions to meet and exceed clients’ briefs.\nWorked on large scale of applications built on Drupal, Magento, Wordpress and Custom application development.\nDuties\nOutlining and presenting specifications for all web based requirements\nHands on development of all projects from genesis to delivery\nMentoring team members in development and technical progression\nWriting multiple code and script and ensuring cross browser compliance\nTrouble shooting and problem solving\nProjects:\nDrupal 8 :\nFinancial services application in multilingual environment.\nArt Gallery application.\nDrupal 6 and Drupal 7"
+    },
+    {
+      "title": "Experience with design pattern, architecture layouts and MVC frameworks like Zend, Laravel, Codeignitor, and Symfony.",
+      "company": "Advance knowledge of JQuery, Bootstrap and Angular.",
+      "start": "Jan 2010",
+      "end": "Present",
+      "duration_months": 193,
+      "description": "Expertise in Drupal, Magento, Wordpress and Joomla.\nRich experience on APIs like Amazon API, Google API, and RETS API\nWorked on different types of payment processors like PayPal, authorize.net, Google checkout etc.\nExperience with object-oriented software development methodologies\nIntegrating new technologies into web properties\nEmployment history\nSr. PHP Lead Developer – USA based Web Development Company\n(Jan 2010 – Present)\nLeading a small team on a variety of development projects and delivering solutions to meet and exceed clients’ briefs.\nWorked on large scale of applications built on Drupal, Magento, Wordpress and Custom application development.\nDuties\nOutlining and presenting specifications for all web based requirements\nHands on development of all projects from genesis to delivery\nMentoring team members in development and technical progression\nWriting multiple code and script and ensuring cross browser compliance\nTrouble shooting and problem solving\nProjects:\nDrupal 8 :\nFinancial services application in multilingual environment.\nArt Gallery application.\nDrupal 6 and Drupal 7"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.E ",
+      "context": "G.H.PATEL College of Engineering (Sardar Patel University)\n(2001 – 2005)\nB.E (IT)\nPlease do not hesitate to contact me if you require references from any of my previous employer"
+    }
+  ],
+  "certifications": [],
+  "total_experience_years": 32.17
+}

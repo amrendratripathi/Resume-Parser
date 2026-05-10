@@ -1,0 +1,80 @@
+{
+  "full_name": "MS Visio",
+  "email": "niki.nimmagadda@gmail.com",
+  "phone": "201-895-0814",
+  "location": "CR",
+  "skills": [
+    "Languages and Tools: UML",
+    "Rational Rose",
+    "Requisite Pro",
+    "ASP. Net",
+    "Rational Clear Case",
+    "Rational Clear Quest",
+    "MS Project",
+    "MS Visio",
+    "MS Office Suite",
+    "MS Excel",
+    "Load Runner",
+    "SQL",
+    "Java",
+    "J2EE",
+    "C#",
+    "VB.NET",
+    "C++",
+    "Mercury Quality Center (QC)",
+    "Adobe Acrobat",
+    "SharePoint",
+    "Track It",
+    "Axure",
+    "iRise",
+    "Mind Mapping Software.",
+    "BPM (Business Process Management) tools and Methodologies: Metastorm BPM",
+    "Clear Quest",
+    "Methodologies: SDLC",
+    "Waterfall",
+    "Agile",
+    "RUP",
+    "SCRUM",
+    "Databases: Oracle",
+    "MS SQL Server",
+    "MS Access",
+    "CSM Certified"
+  ],
+  "experiences": [
+    {
+      "title": "Experienced in gathering and designing Business Requirements Documents (BRD), Business Design, Business logic and translating them into Functional Requirements Documents (FRD) to meet strategic goals. Hands on experience in Quality Assurance (QA), IT Project Coordinating, by directing and monitoring the requirements, framework conditions and progress of short-term/Long term IT projects.",
+      "company": "Expertise in developing QA Test plans, Test scripts and Test cases. Strong experience in conducting and leading the User Acceptance Testing (UAT).",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Hands on experience in project planning and work breakdown structures (WBS).\nExperienced in Performed Root Cause Analysis for a identifying event(s) causes, revealing problems and solving them.\nParticipated in Code Reviews and proposed software solutions.\nComprehensive knowledge in Business Process Modeling, Rational Unified Process (RUP) and Unified Modeling Language (UML), and Data Mapping including Process Flow Diagrams, Sequence Diagrams, Activity Diagrams, Use Case Diagrams.\nExperienced in conducting Project Readiness Review after performing verifications and validations to the test scripts for any releases.\nExtensively involved in Market Research, Feasibility Studies, System Analysis, Risk Analysis and GAP Analysis.\nExperienced in Handling complicated Change Requests (CR) and User Conflicts.\nExpertise in broad range of technologies, including business process tools such as Microsoft Project, MS Excel, MS Access, MS Visio, technical assessment tools, and bug tracking tool like Track It and Quality Centre.\nExperienced in working with Order management Systems, CRM and Content Management.\nExperienced in testing oracle interfaces developing test scripts for Custom Trial Balance Report, Journal Voucher report, Purchase Order, Purchase Invoice and Supplier conversion process for R12. Tested reconciliation of AP, AR extraction using summary and detail reports.\nHighly motivated team player with excellent Interpersonal and Customer Relational Skills, Proven Communication, Organizational, Analytical, Presentation Skills, and Leadership Qualities."
+    },
+    {
+      "title": "Experienced in gathering and designing Business Requirements Documents (BRD), Business Design, Business logic and translating them into Functional Requirements Documents (FRD) to meet strategic goals. Hands on experience in Quality Assurance (QA), IT Project Coordinating, by directing and monitoring the requirements, framework conditions and progress of short-term/Long term IT projects.",
+      "company": "Expertise in developing QA Test plans, Test scripts and Test cases. Strong experience in conducting and leading the User Acceptance Testing (UAT).",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Hands on experience in project planning and work breakdown structures (WBS).\nExperienced in Performed Root Cause Analysis for a identifying event(s) causes, revealing problems and solving them.\nParticipated in Code Reviews and proposed software solutions.\nComprehensive knowledge in Business Process Modeling, Rational Unified Process (RUP) and Unified Modeling Language (UML), and Data Mapping including Process Flow Diagrams, Sequence Diagrams, Activity Diagrams, Use Case Diagrams.\nExperienced in conducting Project Readiness Review after performing verifications and validations to the test scripts for any releases.\nExtensively involved in Market Research, Feasibility Studies, System Analysis, Risk Analysis and GAP Analysis.\nExperienced in Handling complicated Change Requests (CR) and User Conflicts.\nExpertise in broad range of technologies, including business process tools such as Microsoft Project, MS Excel, MS Access, MS Visio, technical assessment tools, and bug tracking tool like Track It and Quality Centre.\nExperienced in working with Order management Systems, CRM and Content Management.\nExperienced in testing oracle interfaces developing test scripts for Custom Trial Balance Report, Journal Voucher report, Purchase Order, Purchase Invoice and Supplier conversion process for R12. Tested reconciliation of AP, AR extraction using summary and detail reports.\nHighly motivated team player with excellent Interpersonal and Customer Relational Skills, Proven Communication, Organizational, Analytical, Presentation Skills, and Leadership Qualities."
+    }
+  ],
+  "education": [
+    {
+      "degree": "bs",
+      "context": "acceptance testing and rollout of new & modified feature functionality deployed on the E-commerce website applications."
+    },
+    {
+      "degree": "Master",
+      "context": "Master’s in Business Administration\nVirginia International University, Fairfax, VA (GPA: 3.89)   \nWORK EXP"
+    },
+    {
+      "degree": "ms",
+      "context": "tration\nVirginia International University, Fairfax, VA (GPA: 3.89)   \nWORK EXPERIENCE\nBusiness Systems Analyst"
+    }
+  ],
+  "certifications": [
+    "CSM",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

@@ -1,0 +1,87 @@
+{
+  "full_name": "Java Multithreading",
+  "email": "chennakesava231@gmail.com",
+  "phone": "469-677-7837",
+  "location": "Singleton",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "React",
+    "Git",
+    "Microservices",
+    "Kafka",
+    "REST",
+    "HTML",
+    "CSS",
+    "Docker",
+    "Tableau",
+    "Scrum",
+    "Node.js",
+    "Spring",
+    "SOA",
+    "JPA",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "Unix",
+    "MongoDB",
+    "SQL",
+    "NoSQL",
+    "Python",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Design Patterns",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Proficient in Object Oriented Analysis and Design (OOAD) based on Unified Modeling Language (UML).",
+      "company": "Proficient in Java Multithreading, Collections API, Socket programming, Swing programming.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Used Adobe flex framework for building and maintaining web applications to deploy on all major platforms.\nExtensive knowledge of MVC architecture and J2EE Design Patterns like Singleton, Session Facade, Service locator, DAO, DTO and Value Object in the development of web based Enterprise Applications.\nGood in Java/J2EE technologies such as JSP, JSF, Servlets, EJB, XML, XSD, JNDIandWeb services.\nHands-on experience in Front-End technologies like AngularJS, Bootstrap, HTML5, ReactJS, NodeJS, JavaScript, CSS3, Jquery, Google Web Toolkit (GWT), Tag Libraries, Custom Tags, Ajax, Ext.Js used for Responsive web design. \nExperience in JSF, Prime-Faces and Rich-Faces framework for Developing the User Interface.\nExpertise with the package managers such as NPM and Bower.\nKnowledge in Docker Components like Docker Engine, Docker Hub, Virtual Machine and Docker Registry.\nExpert in major relational databases like Oracle, MySQL, SQLServer and DB2.\nGood working experience in No-SQL Database including MongoDB, Cassandra, CouchDB and DynamoDB.\nProven experience in writing Queries, Stored Procedures, Triggers, Cursors, Functions and Packages using TOAD.\nProficient in GUI&validation plug-ins like Tiles,Validator Frameworks and Custom Tag Libraries.\nImplemented various Ajax Frameworks such as JQuery, DOJO and JSON. Designed and developed various integration components using JMS and MQ Series.\nExpertise in developing Web Services for data transfer from client to server and vice versa using Apache Axis, REST, SOAP, WSDL, and UDDI.\nWritten and developed scripts for automating tasks using, Python, Ant 1.5, and UNIX shell programming.\nExposure to Application Servers like BEA WebLogic, IBM WebSphere, Apache Tomcat and JBoss.\nHands on experience with source control tools like CVS, Clear Case, SVN, Git and Perforce.\nGood knowledge in working with Collections API, Multithreading and OOPs technologies.\nGood experience in using Amazon Web Services (AWS) and AWS SNS/SQS for delivering messages. \nDeveloped the Spring Features like Spring MVC, Spring DAO, Spring Boot, Spring Batch, Spring Heroku, Spring Security, Spring Integration, Spring Zuul, Spring Eureka, Spring Netflix, Spring Hystrix.\nDeveloped Struts based presentation layer, hibernate based DAO layer and integrated them using Spring Dependency injection, ORM and Web modules. \nExperienced in Middleware persistence framework like Hibernate/JPA, JDBC, iBatis for mapping Java POJO classes/Objects with database and using Hibernate Query Language (HQL).\nKnowledge in designing and implementing Solutions using EC2, S3, EBS, Elastic Load balancer and VPC.\nDeployed application updates to AWS Cloud and monitored the load balancing of different instances.\nExpertise in Cutting Edge Technologies like EJB, JMS, JTA, XML and Web SphereMQ Series with strong experience in Developing and Deploying Enterprise Java Beans on Application Servers like WebLogic, WebSphere and JBoss.\nExtensively worked on debugging using Logging Frameworks such as Apache Log4j.\nExperience in using Maven, Gradle, Ant builds and in Visualization tools like Tableau.\nPerformed Unit testing, Integration Testing& generating of test cases for web applications using Junit, JenkinsandLog4J.\nHands-on experience with IDE’s like IBM Eclipse, NetBeans, Spring Tool Suite(STS) and IntelliJ."
+    },
+    {
+      "title": "Proficient in Object Oriented Analysis and Design (OOAD) based on Unified Modeling Language (UML).",
+      "company": "Proficient in Java Multithreading, Collections API, Socket programming, Swing programming.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Used Adobe flex framework for building and maintaining web applications to deploy on all major platforms.\nExtensive knowledge of MVC architecture and J2EE Design Patterns like Singleton, Session Facade, Service locator, DAO, DTO and Value Object in the development of web based Enterprise Applications.\nGood in Java/J2EE technologies such as JSP, JSF, Servlets, EJB, XML, XSD, JNDIandWeb services.\nHands-on experience in Front-End technologies like AngularJS, Bootstrap, HTML5, ReactJS, NodeJS, JavaScript, CSS3, Jquery, Google Web Toolkit (GWT), Tag Libraries, Custom Tags, Ajax, Ext.Js used for Responsive web design. \nExperience in JSF, Prime-Faces and Rich-Faces framework for Developing the User Interface.\nExpertise with the package managers such as NPM and Bower.\nKnowledge in Docker Components like Docker Engine, Docker Hub, Virtual Machine and Docker Registry.\nExpert in major relational databases like Oracle, MySQL, SQLServer and DB2.\nGood working experience in No-SQL Database including MongoDB, Cassandra, CouchDB and DynamoDB.\nProven experience in writing Queries, Stored Procedures, Triggers, Cursors, Functions and Packages using TOAD.\nProficient in GUI&validation plug-ins like Tiles,Validator Frameworks and Custom Tag Libraries.\nImplemented various Ajax Frameworks such as JQuery, DOJO and JSON. Designed and developed various integration components using JMS and MQ Series.\nExpertise in developing Web Services for data transfer from client to server and vice versa using Apache Axis, REST, SOAP, WSDL, and UDDI.\nWritten and developed scripts for automating tasks using, Python, Ant 1.5, and UNIX shell programming.\nExposure to Application Servers like BEA WebLogic, IBM WebSphere, Apache Tomcat and JBoss.\nHands on experience with source control tools like CVS, Clear Case, SVN, Git and Perforce.\nGood knowledge in working with Collections API, Multithreading and OOPs technologies.\nGood experience in using Amazon Web Services (AWS) and AWS SNS/SQS for delivering messages. \nDeveloped the Spring Features like Spring MVC, Spring DAO, Spring Boot, Spring Batch, Spring Heroku, Spring Security, Spring Integration, Spring Zuul, Spring Eureka, Spring Netflix, Spring Hystrix.\nDeveloped Struts based presentation layer, hibernate based DAO layer and integrated them using Spring Dependency injection, ORM and Web modules. \nExperienced in Middleware persistence framework like Hibernate/JPA, JDBC, iBatis for mapping Java POJO classes/Objects with database and using Hibernate Query Language (HQL).\nKnowledge in designing and implementing Solutions using EC2, S3, EBS, Elastic Load balancer and VPC.\nDeployed application updates to AWS Cloud and monitored the load balancing of different instances.\nExpertise in Cutting Edge Technologies like EJB, JMS, JTA, XML and Web SphereMQ Series with strong experience in Developing and Deploying Enterprise Java Beans on Application Servers like WebLogic, WebSphere and JBoss.\nExtensively worked on debugging using Logging Frameworks such as Apache Log4j.\nExperience in using Maven, Gradle, Ant builds and in Visualization tools like Tableau.\nPerformed Unit testing, Integration Testing& generating of test cases for web applications using Junit, JenkinsandLog4J.\nHands-on experience with IDE’s like IBM Eclipse, NetBeans, Spring Tool Suite(STS) and IntelliJ."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Ba",
+      "context": "837\nEmail: chennakesava231@gmail.com\nSUMMARY\n8+ years of experience in developing and designing Web Based Internet/Intranet, Client- Server and Multi-tier distributed applications using latest J2EE tech"
+    },
+    {
+      "degree": "ba",
+      "context": "elopment, testing, deployment and support.\nProficient in Object Oriented Analysis and Design (OOAD) based on Unified Modeling Language (UML).\nProficient in Java Multithreading, Collections API, Socket p"
+    },
+    {
+      "degree": "ba",
+      "context": "ike Singleton, Session Facade, Service locator, DAO, DTO and Value Object in the development of web based Enterprise Applications.\nGood in Java/J2EE technologies such as JSP, JSF, Servlets, EJB, XML, XS"
+    },
+    {
+      "degree": "ba",
+      "context": "like Docker Engine, Docker Hub, Virtual Machine and Docker Registry.\nExpert in major relational databases like Oracle, MySQL, SQLServer and DB2.\nGood working experience in No-SQL Database including Mong"
+    },
+    {
+      "degree": "ba",
+      "context": "r relational databases like Oracle, MySQL, SQLServer and DB2.\nGood working experience in No-SQL Database including MongoDB, Cassandra, CouchDB and DynamoDB.\nProven experience in writing Queries, Stored"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

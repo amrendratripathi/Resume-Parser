@@ -1,0 +1,75 @@
+{
+  "full_name": "XHTML",
+  "email": "mounikarao2_tuz@indeedemail.com",
+  "phone": "469-305-1937",
+  "location": "Express.js",
+  "skills": [
+    "Languages: C#",
+    "JAVA",
+    "UML",
+    "C++",
+    "Web Technologies: HTML/HTML5",
+    "CSS2/CSS3",
+    "XML",
+    "JavaScript",
+    "AJAX",
+    "JQuery",
+    "JSON",
+    "jQuery UI",
+    "angular.js",
+    "bacon.js",
+    "wire.js",
+    "require.js",
+    "Jasmine",
+    "Karma.",
+    "Databases ORACLE",
+    "MYSQL.",
+    "Operating Systems Windows [ ] Mac OS X.",
+    "IDE & Tools Eclipse",
+    "Microsoft Visual Studio",
+    "Notepad++",
+    "Dream weaver",
+    "sublime",
+    "Web Storm",
+    "Jira.",
+    "Applications Adobe Photoshop",
+    "Adobe Dreamweaver",
+    "MS Office Suite",
+    "Eclipse.",
+    "Willing to relocate: Anywhere",
+    "Authorized to work in the US for any employer"
+  ],
+  "experiences": [
+    {
+      "title": "Expertise in developing various JavaScript frameworks like Angular.js Backbone.js, Require.js, Node.js, Knockout.js, Express.js, Underscore.js, React.js/Redux, Ember.js, Pdf.js, Spine.js, Ext.JS, Responsive web design. (RWD).",
+      "company": "Experienced implementing Web Services using Apache SOAP, WSDL, JAX-RPC, JAX-WS, RESTful API, restful and UDDI.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Involved in design, coding and testing of multi-tier Windows Form / WPF application and ASP.NET Application.\nInvolved in converting Hive/SQL queries into Spark transformations using Spark RDD'S and Scala\nExpertise in application development using ASP.net MVC 4.0/3.0 Framework.\nDevelopment of UI and Server side code (behind) using .net Framework.\nExperience in all phase of SDLC like Requirement Analysis, Implementation and Maintenance and extensive experience with Agile and SCRUM\nWorked on React.js framework to develop interactive websites based on client needs.\nInvolved in the Software Life Cycle phases like AGILE and estimating the timelines for projects.\nExperience in SQL Database like Apache and MongoDB.\nExperienced in using Text editors like Espresso, eclipse, Text Wrangler, Sublime Text, NetBeans, XAMPP, Notepad and Notepad++.\nUtilized Pusher, Signal for real-time web communication. Bootstrap3 for styling website and phone gap / Ionic Framework App.\nDeveloped product using Backbone.js, Handlebars.js and SASS.\nFront-end development using JavaScript ES6, AngularJS, jQuery and Bootstrap\nBuild and Release management - GIT, Maven, Jenkins administration.\nTechnical Skills\nLanguages: C#, JAVA, UML, C, C++\nWeb Technologies: HTML/HTML5, CSS2/CSS3, XML, JavaScript, AJAX, JQuery, JSON, jQuery UI, angular.js,\nbacon.js, wire.js, require.js, Jasmine, Karma.\nDatabases ORACLE, MYSQL.\nOperating Systems Windows [ ] Mac OS X.\nIDE & Tools Eclipse, Microsoft Visual Studio, Notepad++, Dream weaver, sublime, Web Storm, Jira.\nApplications Adobe Photoshop, Adobe Dreamweaver, MS Office Suite, Eclipse.\nWilling to relocate: Anywhere\nAuthorized to work in the US for any employer"
+    },
+    {
+      "title": "Expertise in developing various JavaScript frameworks like Angular.js Backbone.js, Require.js, Node.js, Knockout.js, Express.js, Underscore.js, React.js/Redux, Ember.js, Pdf.js, Spine.js, Ext.JS, Responsive web design. (RWD).",
+      "company": "Experienced implementing Web Services using Apache SOAP, WSDL, JAX-RPC, JAX-WS, RESTful API, restful and UDDI.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Involved in design, coding and testing of multi-tier Windows Form / WPF application and ASP.NET Application.\nInvolved in converting Hive/SQL queries into Spark transformations using Spark RDD'S and Scala\nExpertise in application development using ASP.net MVC 4.0/3.0 Framework.\nDevelopment of UI and Server side code (behind) using .net Framework.\nExperience in all phase of SDLC like Requirement Analysis, Implementation and Maintenance and extensive experience with Agile and SCRUM\nWorked on React.js framework to develop interactive websites based on client needs.\nInvolved in the Software Life Cycle phases like AGILE and estimating the timelines for projects.\nExperience in SQL Database like Apache and MongoDB.\nExperienced in using Text editors like Espresso, eclipse, Text Wrangler, Sublime Text, NetBeans, XAMPP, Notepad and Notepad++.\nUtilized Pusher, Signal for real-time web communication. Bootstrap3 for styling website and phone gap / Ionic Framework App.\nDeveloped product using Backbone.js, Handlebars.js and SASS.\nFront-end development using JavaScript ES6, AngularJS, jQuery and Bootstrap\nBuild and Release management - GIT, Maven, Jenkins administration.\nTechnical Skills\nLanguages: C#, JAVA, UML, C, C++\nWeb Technologies: HTML/HTML5, CSS2/CSS3, XML, JavaScript, AJAX, JQuery, JSON, jQuery UI, angular.js,\nbacon.js, wire.js, require.js, Jasmine, Karma.\nDatabases ORACLE, MYSQL.\nOperating Systems Windows [ ] Mac OS X.\nIDE & Tools Eclipse, Microsoft Visual Studio, Notepad++, Dream weaver, sublime, Web Storm, Jira.\nApplications Adobe Photoshop, Adobe Dreamweaver, MS Office Suite, Eclipse.\nWilling to relocate: Anywhere\nAuthorized to work in the US for any employer"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelor in Computer Science\nJawaharlal Nehru Technological University\t-\tHyderabad, Telangana"
+    },
+    {
+      "degree": "ba",
+      "context": "Bachelor in Computer Science\nJawaharlal Nehru Technological University\t-\tHyderabad, Telangana"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

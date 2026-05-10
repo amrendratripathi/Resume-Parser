@@ -1,0 +1,95 @@
+{
+  "full_name": "JAVA",
+  "email": "vemareddy993@gmail.com",
+  "phone": "865-375-0056",
+  "location": "JavaMail",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "IIS",
+    "Angular",
+    "Git",
+    "Kafka",
+    "REST",
+    "Hadoop",
+    "HTML",
+    "CSS",
+    "Docker",
+    "Tableau",
+    "Scrum",
+    "ML",
+    "Excel",
+    "Spring",
+    "SOA",
+    "JPA",
+    "Go",
+    "Jenkins",
+    "BI",
+    "API",
+    "Agile",
+    "Linux",
+    "OOP",
+    "Unix",
+    "MongoDB",
+    "SQL",
+    "NoSQL",
+    "Spark",
+    "Python",
+    "Azure",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Design Patterns",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Unit testing. Strong problem analysis and resolution skills. Highly motivated team player with zeal to learn new technologies and always believes in giving the best of efforts in Extensively used the J2EE design patterns like Session Façade, Business Object (BO), Service Locator, Data Transfer Object (DTO) and Data Access Object (DAO), Singleton, Factory Method.",
+      "company": "Workflow tools included: ReactJS, Redux, Flux, Axios, NodeJS, REST API, HTML, CSS, JavaScript(ES6), Webpack, jQuery, Bootstrap, JSON, Postman, Docker and Github.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Expertise in Object Oriented Analysis, Design and Development (OOAD) methodologies.\nImplemented the Hibernate framework (ORM) to interact with database.\nExpertise in developing GUI based application with Java Applets and Swings.\nExperience with developing enterprise applications using IDEs like Rational Application Developer (RAD), WSAD (WebSphere Application Developer), Eclipse.\nProficient experience in using the databases such as MS SQL Server 2005/2008, MySQL, Oracle 9i/10g/11g, DB2.\nDevelops new screens using Oracle Forms 11g for application as per requirements.\nCreated stored procedures and packages in Oracle databases using SQL and PL/SQL, which were called by user-oriented application modules. \nExperience in Database Administration using DB2 UDB LUW and with strong business knowledge of Financial, Insurance and Retail projects.\nExpertise in creating and installing SSL certificates on Apache, IBM HTTP server, IIS and IBMWebSphere. \nWorked through all phases of system development life cycle and has performed as a senior DB2UDB DBA. \nStrong experience in Database Design, writing stored procedure, functions, triggers, DDL, DMLSQL queries.\nDeveloped Java applications and tools to automate tests run in UNIX environment.\nStrong technical experience in Oracle 8i, 9i, 10g , SQL, PL/SQL,T-SQL, UNIX Shellscripting, MS SQL Server, Informatica .\n Created database scheduler scripts and applications using Unix shell scripts, SQL *Plus script.\nExpertise in working with Windows, LINUX and UNIX, Shell Scripting, Subversion and CLEARCASE platforms.\nCreate JBPM, Activiti, and Bonita Proof Of Concepts based on customer use cases.\nDesign, and deploy JBPM platform for customer in the development environment.\nGood knowledge of using PERL on Operating Systems and strong experience on JSON.\n Experience Developing application using Groovy, Grails, GSP, GORM and Grails Plugins and   Services. \nWorked on the dependency injection using spring framework with Application Context XML file.\nWorked on Jersey, Jackson, Multipart dependency frameworks. \nInvolved in creating and modifying the class diagrams, sequence diagrams using Microsoft Visio.\nParticipate in the software design, development and package implementation using the Hybris platform.\nGenerated proper correspondence for Health Benefits such as SNAP, TANF and LiHeap Program \nExperience in Importing data from various sources to the Cassandra cluster using Java API’s.\nExperience in data modeling of Cassandra. \nExperienced in deploying, configuring, maintaining applications on application servers such as Jboss, Web sphere (8.5, 8.0), Web logic, JRUN4, and Tomcat.\nDeveloped the UI panels using JSF, XHTML, Appian, Oracle, AngularJS, Cucumber and/or Selenium WebDriver, LDAP, XML, SQL, Data Modeling, WebLogic Application Servers, SaaS, POC, RDBMS, CSS, POJO and JQuery.\nWorked closely with developers to define and configured application Servers, Virtual Hosts, Web Applications, Web resources, Servlets, JDBC drivers and Servlet Engines-as well as deployment of EJBs across multiple instances of Websphere. \n Function the UI permissions to allow the qualified users to generate the maintenance reports in PDF and Excel by Jasper Report \nGood experience in implementation in version control like Rational Clear case, TFS, CM synergy, CVS.\nHands on exposure to different SDLC models like Waterfall, Agile and undergone the training in software Development Processes like SDLC, Test Driven Development (TDD),ATDD(Automated test Driven Development) and Iterative Methodologies, SCRUM, SDLC, UML, Parallel programming, Extreme Programming and Test-Driven Development.\n Built model jar files and rule flow, helped design the large numbers of rules, extracted rules data from the database and decision tables. Invoked rules from Java side. Used Drools Decision Table using excel sheets with a Spring MVC project. \n NodeJS is been used for developing I/O intensive web applications like, single-page application. \nHad experience in JMS and Message Queue listeners for Message Queue Service.\nExperience in client-side development with HTML, CSS, JavaScript, and JQuery.\nHands on experience working with databases like Oracle, SQL Server and MySQL.\nMonitor Perl and shell batch processing and Sybase database processes to ensure all systems are ready-for-business at each start-of-day. \nHaving experience in System Architecture, Detail Design, Data Modeling, and Data Integration using SSIS and Data Publishing through BI tools such as SSRS.\nExcellent knowledge in migrating data and databases using side by side migrations with methods like attach detach, SSIS packages as well as copy database tasks.\n Experience in working with the Columnar NoSQL Database like HBase, Cassandra to manage extremely large data sets. \nGood working knowledge of Cassandra and MongoDB.\nManagement of the application's deployments (jenkins, shell) SVN.\nWritten JUnit Test Cases for challenging environments.\nHaving knowledge on HADOOP like Map Reduce Programming.\nDeployed and managed Hadoop cluster using AWS and Elastic Search. \nHave created highly fault tolerant, highly scalable Java application using AWS Elastic Load Balancing, Ec2 VPC and S3 as part of process improvements. \nUsed AWS SDK for connection to Amazon S3 buckets as it is used as the object storage service to store and retrieve the media files related to the application.\nVisualized network log analysis with graphs and charts using Kibana and Tableau.\nDeveloped an application that generates a count of the similar words using Map Reduce with the USGS earthquake data.\nDesigned and developed automate creation on of kafka and zookeeper infrastructure.\nExperience working across various SFDC implementations covering Sales Cloud, Service Cloud, Call center, Chatter & App-exchange applications.\nPerformed machine learning experiments using an Azure ML studio, which uses K-means clustering and interacted with the Microsoft Azure Cloud.\nInteracted with Gordon Super Computer with the python commands in an interactive shell.\nInteracted with the Amazon AWS Cloud with the Spark python commands in an interactive shell.\nInvolved in deploying systems on Amazon Web Services (AWS) Infrastructure services EC2. \nHave written SQL queries to generate the reports for the Web Trade Service application.\nGood communication, interpersonal and quick learning skills with proven ability to adapt to different project environments."
+    },
+    {
+      "title": "Unit testing. Strong problem analysis and resolution skills. Highly motivated team player with zeal to learn new technologies and always believes in giving the best of efforts in Extensively used the J2EE design patterns like Session Façade, Business Object (BO), Service Locator, Data Transfer Object (DTO) and Data Access Object (DAO), Singleton, Factory Method.",
+      "company": "Workflow tools included: ReactJS, Redux, Flux, Axios, NodeJS, REST API, HTML, CSS, JavaScript(ES6), Webpack, jQuery, Bootstrap, JSON, Postman, Docker and Github.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Expertise in Object Oriented Analysis, Design and Development (OOAD) methodologies.\nImplemented the Hibernate framework (ORM) to interact with database.\nExpertise in developing GUI based application with Java Applets and Swings.\nExperience with developing enterprise applications using IDEs like Rational Application Developer (RAD), WSAD (WebSphere Application Developer), Eclipse.\nProficient experience in using the databases such as MS SQL Server 2005/2008, MySQL, Oracle 9i/10g/11g, DB2.\nDevelops new screens using Oracle Forms 11g for application as per requirements.\nCreated stored procedures and packages in Oracle databases using SQL and PL/SQL, which were called by user-oriented application modules. \nExperience in Database Administration using DB2 UDB LUW and with strong business knowledge of Financial, Insurance and Retail projects.\nExpertise in creating and installing SSL certificates on Apache, IBM HTTP server, IIS and IBMWebSphere. \nWorked through all phases of system development life cycle and has performed as a senior DB2UDB DBA. \nStrong experience in Database Design, writing stored procedure, functions, triggers, DDL, DMLSQL queries.\nDeveloped Java applications and tools to automate tests run in UNIX environment.\nStrong technical experience in Oracle 8i, 9i, 10g , SQL, PL/SQL,T-SQL, UNIX Shellscripting, MS SQL Server, Informatica .\n Created database scheduler scripts and applications using Unix shell scripts, SQL *Plus script.\nExpertise in working with Windows, LINUX and UNIX, Shell Scripting, Subversion and CLEARCASE platforms.\nCreate JBPM, Activiti, and Bonita Proof Of Concepts based on customer use cases.\nDesign, and deploy JBPM platform for customer in the development environment.\nGood knowledge of using PERL on Operating Systems and strong experience on JSON.\n Experience Developing application using Groovy, Grails, GSP, GORM and Grails Plugins and   Services. \nWorked on the dependency injection using spring framework with Application Context XML file.\nWorked on Jersey, Jackson, Multipart dependency frameworks. \nInvolved in creating and modifying the class diagrams, sequence diagrams using Microsoft Visio.\nParticipate in the software design, development and package implementation using the Hybris platform.\nGenerated proper correspondence for Health Benefits such as SNAP, TANF and LiHeap Program \nExperience in Importing data from various sources to the Cassandra cluster using Java API’s.\nExperience in data modeling of Cassandra. \nExperienced in deploying, configuring, maintaining applications on application servers such as Jboss, Web sphere (8.5, 8.0), Web logic, JRUN4, and Tomcat.\nDeveloped the UI panels using JSF, XHTML, Appian, Oracle, AngularJS, Cucumber and/or Selenium WebDriver, LDAP, XML, SQL, Data Modeling, WebLogic Application Servers, SaaS, POC, RDBMS, CSS, POJO and JQuery.\nWorked closely with developers to define and configured application Servers, Virtual Hosts, Web Applications, Web resources, Servlets, JDBC drivers and Servlet Engines-as well as deployment of EJBs across multiple instances of Websphere. \n Function the UI permissions to allow the qualified users to generate the maintenance reports in PDF and Excel by Jasper Report \nGood experience in implementation in version control like Rational Clear case, TFS, CM synergy, CVS.\nHands on exposure to different SDLC models like Waterfall, Agile and undergone the training in software Development Processes like SDLC, Test Driven Development (TDD),ATDD(Automated test Driven Development) and Iterative Methodologies, SCRUM, SDLC, UML, Parallel programming, Extreme Programming and Test-Driven Development.\n Built model jar files and rule flow, helped design the large numbers of rules, extracted rules data from the database and decision tables. Invoked rules from Java side. Used Drools Decision Table using excel sheets with a Spring MVC project. \n NodeJS is been used for developing I/O intensive web applications like, single-page application. \nHad experience in JMS and Message Queue listeners for Message Queue Service.\nExperience in client-side development with HTML, CSS, JavaScript, and JQuery.\nHands on experience working with databases like Oracle, SQL Server and MySQL.\nMonitor Perl and shell batch processing and Sybase database processes to ensure all systems are ready-for-business at each start-of-day. \nHaving experience in System Architecture, Detail Design, Data Modeling, and Data Integration using SSIS and Data Publishing through BI tools such as SSRS.\nExcellent knowledge in migrating data and databases using side by side migrations with methods like attach detach, SSIS packages as well as copy database tasks.\n Experience in working with the Columnar NoSQL Database like HBase, Cassandra to manage extremely large data sets. \nGood working knowledge of Cassandra and MongoDB.\nManagement of the application's deployments (jenkins, shell) SVN.\nWritten JUnit Test Cases for challenging environments.\nHaving knowledge on HADOOP like Map Reduce Programming.\nDeployed and managed Hadoop cluster using AWS and Elastic Search. \nHave created highly fault tolerant, highly scalable Java application using AWS Elastic Load Balancing, Ec2 VPC and S3 as part of process improvements. \nUsed AWS SDK for connection to Amazon S3 buckets as it is used as the object storage service to store and retrieve the media files related to the application.\nVisualized network log analysis with graphs and charts using Kibana and Tableau.\nDeveloped an application that generates a count of the similar words using Map Reduce with the USGS earthquake data.\nDesigned and developed automate creation on of kafka and zookeeper infrastructure.\nExperience working across various SFDC implementations covering Sales Cloud, Service Cloud, Call center, Chatter & App-exchange applications.\nPerformed machine learning experiments using an Azure ML studio, which uses K-means clustering and interacted with the Microsoft Azure Cloud.\nInteracted with Gordon Super Computer with the python commands in an interactive shell.\nInteracted with the Amazon AWS Cloud with the Spark python commands in an interactive shell.\nInvolved in deploying systems on Amazon Web Services (AWS) Infrastructure services EC2. \nHave written SQL queries to generate the reports for the Web Trade Service application.\nGood communication, interpersonal and quick learning skills with proven ability to adapt to different project environments."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelor of Technology in Computer Science from JNTUK, INDIA.\nWORK EXPERIENCE\n#1 SR. JAVA/UI DEVELOPER"
+    },
+    {
+      "degree": "ma",
+      "context": "SCA), Jefferson City, MO. \t\t\nDescription: The Show-Me Courts program is an evolutionary approach in managing the automated systems and business and business process utilized by the Missouri judiciary. W"
+    },
+    {
+      "degree": "ma",
+      "context": "ity, MO. \t\t\nDescription: The Show-Me Courts program is an evolutionary approach in managing the automated systems and business and business process utilized by the Missouri judiciary. With this approach"
+    },
+    {
+      "degree": "ms",
+      "context": "Description: The Show-Me Courts program is an evolutionary approach in managing the automated systems and business and business process utilized by the Missouri judiciary. With this approach overtime t"
+    },
+    {
+      "degree": "ma",
+      "context": "ss utilized by the Missouri judiciary. With this approach overtime the system such as Judicial Information System(JIS), Case.net, eBench, efiling, OSCA reports etc will be enhanced, replaced, created or"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "Azure",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

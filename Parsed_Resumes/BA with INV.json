@@ -1,0 +1,62 @@
+{
+  "full_name": "GOPI SID",
+  "email": "gopi.siddb@gmail.com",
+  "phone": "929-217-7347",
+  "location": "Citi",
+  "skills": [
+    "Unix",
+    "HTML",
+    "SOA",
+    "SQL",
+    "Java",
+    "MySQL",
+    "Scrum",
+    "Oracle",
+    "Agile",
+    "ETL"
+  ],
+  "experiences": [
+    {
+      "title": "Experienced in ETL and Data Warehouse Management",
+      "company": "Expertise in developing test plans comprising of test cases to perform functional testing, system integration testing, smoke testing and regression testing",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Proven expertise in facilitating user acceptance testing (UAT) and triage defects and ensure resolution\nConducted Requirement Traceability Matrix (RTM) to ensure all requirements are tested\nExperience in implementation and customization of 3rd party vendor applications to client’s systems\nExperience in creating complex data mapping document to support ETL processes; identifying source, target and defining business rules for accurate data mapping and data massaging to ensure data integrity\nExperienced working with multiple teams on different levels of Scaled Agile Frameworks (SAFe)\nFacilitated scrum ceremonies such as Product Backlog meeting, Daily Scrum meetings, Sprint Planning meeting, Sprint Review meeting and Retrospective meeting and Extensive knowledge in maintaining Product backlog, Burn down chart and Team Velocity"
+    },
+    {
+      "title": "Experienced in ETL and Data Warehouse Management",
+      "company": "Expertise in developing test plans comprising of test cases to perform functional testing, system integration testing, smoke testing and regression testing",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Proven expertise in facilitating user acceptance testing (UAT) and triage defects and ensure resolution\nConducted Requirement Traceability Matrix (RTM) to ensure all requirements are tested\nExperience in implementation and customization of 3rd party vendor applications to client’s systems\nExperience in creating complex data mapping document to support ETL processes; identifying source, target and defining business rules for accurate data mapping and data massaging to ensure data integrity\nExperienced working with multiple teams on different levels of Scaled Agile Frameworks (SAFe)\nFacilitated scrum ceremonies such as Product Backlog meeting, Daily Scrum meetings, Sprint Planning meeting, Sprint Review meeting and Retrospective meeting and Extensive knowledge in maintaining Product backlog, Burn down chart and Team Velocity"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Ba",
+      "context": "experience as a Consultant Business Analyst, Business systems analyst, Scrum Master in Finance and Banking industries in application enhancement and development projects.\nA wide range of functional and"
+    },
+    {
+      "degree": "Ba",
+      "context": "Asset Management, Scaled Agile Framework, knowledge on Regulations like SEC, MIFID, Dodd Frank and Basel III.\nExpertise in employing guidelines & developing artifacts as per various software developmen"
+    },
+    {
+      "degree": "ba",
+      "context": "opment lifecycle methodologies, such as Agile, waterfall & Hybrid in developing new standalone/ web-based department wide applications, enhancing the existing applications to satisfy new business object"
+    },
+    {
+      "degree": "ba",
+      "context": "late all the business artifacts\nSound understanding of Capital Market securities, front, middle and back office functions, order capturing, trade execution and settlement\nHands-on experience in performi"
+    },
+    {
+      "degree": "ba",
+      "context": "ysis to accommodate change requests and evaluate the scope of new system functionality development, based on stake holder needs\nAnalyze design and create requirements or specifications and uses cases, a"
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

@@ -1,0 +1,84 @@
+{
+  "full_name": "Vinay",
+  "email": "vinay.donthoju1@gmail.com",
+  "phone": "515-318-7323",
+  "location": "Spring Boot",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "Angular",
+    "Git",
+    "Kafka",
+    "REST",
+    "HTML",
+    "CSS",
+    "Docker",
+    "Scrum",
+    "Android",
+    "Spring",
+    "JPA",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "Unix",
+    "MongoDB",
+    "SQL",
+    "Azure",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Design Patterns",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Expertise in client and server scripting languages like HTML5, CSS3, JavaScript, Bootstrap, JQuery, AngularJS, ReactJS, BackboneJS and NodeJS.",
+      "company": "Experience with Java 1.8 features such as Lambda expressions, Parallel operations on collections and for effective sorting mechanisms and new Date Time API.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Handled operations and maintenance support for AWS cloud resources which includes launching, maintaining, and troubleshooting EC2 instances, S3 buckets, Auto Scaling, Dynamo DB, AWS IAM, Elastic Load Balancers (ELB) and Relational Database Services (RDS). Also created snapshots for data to store in AWS S3.\nExperience in developing and solid understanding of Service Oriented Architecture and Micro Services Architecture.\nExperience with different Spring framework modules like Spring Core, Spring AOP, Spring IOC, Spring MVC, Spring Boot, Spring Batch, Spring Security, and Spring cloud.\nExperience using persistence framework like Hibernate, JPA for mapping java classes with Database and using HQL (Hibernate Query Language).\n Experience in both providing and consuming Web Services using SOAP and RESTful Web Services (JAX-RS and JAX-WS). \nExperience in design and development of robust and highly scalable web service platforms and API’s based on REST and SOAP for e-commerce applications using AXIS, WSDL, UDDI, XML, JAX-WS, JAX-RS, JAXB, JAX-RPC technologies and Jersey frameworks.\nStrong hands on experience in implementing Design patterns like MVC, Data Access Object, Business Delegate, Factory, Proxy, and Singleton. \nExperience in developing web-based enterprise applications using Core Java, J2EE, Servlets, JSP, JSF, JDBC, Hibernate, Web Services (SOAP and REST), MVC Framework (Struts, Spring MVC) and SQL.\nStrong experience in Core Java concepts like Collections, Multithreading, Event Handling, Exception Handling, and Generics.\nExpertise in XML technologies such as XSL, XSLT, XML schemas, XPath, XForms, XSL-FO and parsers like SAX, DOM.\nProficient in writing and handling SQL Queries, PL/SQL, Stored Procedures, and Triggers.\nGood experience with Relational databases like Oracle, My SQL, MS SQL Server, IBM DB2 and No SQL databases like Mongo DB and Dynamo DB.\nExperienced in implementation of JMS to exchange information over reliable channel in an asynchronous way by using Active MQ, Rabbit MQ as a message queue.\nExperience with application servers like Web Logic, JBOSS, Apache Tomcat and IBM Web Sphere.\nGood experience writing application deployment scripts using Shell Scripting. Worked on Windows, UNIX, LINUX platforms to move the project into production environment. \nExperience with JUnit and Mockito in developing test cases and Log4J in determining application functionality.\nWorking knowledge with version control tools like SVN, CVS, GIT, and Visual Source Safe.\nHands on experience in building tools like ANT, Maven, Gradle.\nInvolved in issue tracking and agile project management using JIRA.\nHighly experience with Java complaint IDE’s like Eclipse, RAD, Spring Tool Suite, IntelliJ. \nTechnical Skills"
+    },
+    {
+      "title": "Expertise in client and server scripting languages like HTML5, CSS3, JavaScript, Bootstrap, JQuery, AngularJS, ReactJS, BackboneJS and NodeJS.",
+      "company": "Experience with Java 1.8 features such as Lambda expressions, Parallel operations on collections and for effective sorting mechanisms and new Date Time API.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Handled operations and maintenance support for AWS cloud resources which includes launching, maintaining, and troubleshooting EC2 instances, S3 buckets, Auto Scaling, Dynamo DB, AWS IAM, Elastic Load Balancers (ELB) and Relational Database Services (RDS). Also created snapshots for data to store in AWS S3.\nExperience in developing and solid understanding of Service Oriented Architecture and Micro Services Architecture.\nExperience with different Spring framework modules like Spring Core, Spring AOP, Spring IOC, Spring MVC, Spring Boot, Spring Batch, Spring Security, and Spring cloud.\nExperience using persistence framework like Hibernate, JPA for mapping java classes with Database and using HQL (Hibernate Query Language).\n Experience in both providing and consuming Web Services using SOAP and RESTful Web Services (JAX-RS and JAX-WS). \nExperience in design and development of robust and highly scalable web service platforms and API’s based on REST and SOAP for e-commerce applications using AXIS, WSDL, UDDI, XML, JAX-WS, JAX-RS, JAXB, JAX-RPC technologies and Jersey frameworks.\nStrong hands on experience in implementing Design patterns like MVC, Data Access Object, Business Delegate, Factory, Proxy, and Singleton. \nExperience in developing web-based enterprise applications using Core Java, J2EE, Servlets, JSP, JSF, JDBC, Hibernate, Web Services (SOAP and REST), MVC Framework (Struts, Spring MVC) and SQL.\nStrong experience in Core Java concepts like Collections, Multithreading, Event Handling, Exception Handling, and Generics.\nExpertise in XML technologies such as XSL, XSLT, XML schemas, XPath, XForms, XSL-FO and parsers like SAX, DOM.\nProficient in writing and handling SQL Queries, PL/SQL, Stored Procedures, and Triggers.\nGood experience with Relational databases like Oracle, My SQL, MS SQL Server, IBM DB2 and No SQL databases like Mongo DB and Dynamo DB.\nExperienced in implementation of JMS to exchange information over reliable channel in an asynchronous way by using Active MQ, Rabbit MQ as a message queue.\nExperience with application servers like Web Logic, JBOSS, Apache Tomcat and IBM Web Sphere.\nGood experience writing application deployment scripts using Shell Scripting. Worked on Windows, UNIX, LINUX platforms to move the project into production environment. \nExperience with JUnit and Mockito in developing test cases and Log4J in determining application functionality.\nWorking knowledge with version control tools like SVN, CVS, GIT, and Visual Source Safe.\nHands on experience in building tools like ANT, Maven, Gradle.\nInvolved in issue tracking and agile project management using JIRA.\nHighly experience with Java complaint IDE’s like Eclipse, RAD, Spring Tool Suite, IntelliJ. \nTechnical Skills"
+    }
+  ],
+  "education": [
+    {
+      "degree": "bs",
+      "context": "ion of a Senior Java Programmer to utilize my proficiency and skills in creating best interactive websites. \nPROFESSIONAL SUMMARY\nExperience in working in environments using Agile (SCRUM) and Waterfall"
+    },
+    {
+      "degree": "Ba",
+      "context": "and server scripting languages like HTML5, CSS3, JavaScript, Bootstrap, JQuery, AngularJS, ReactJS, BackboneJS and NodeJS.\nExperience with Java 1.8 features such as Lambda expressions, Parallel operatio"
+    },
+    {
+      "degree": "Ba",
+      "context": "ning, and troubleshooting EC2 instances, S3 buckets, Auto Scaling, Dynamo DB, AWS IAM, Elastic Load Balancers (ELB) and Relational Database Services (RDS). Also created snapshots for data to store in AW"
+    },
+    {
+      "degree": "ba",
+      "context": "nces, S3 buckets, Auto Scaling, Dynamo DB, AWS IAM, Elastic Load Balancers (ELB) and Relational Database Services (RDS). Also created snapshots for data to store in AWS S3.\nExperience in developing and"
+    },
+    {
+      "degree": "Ba",
+      "context": "Spring framework modules like Spring Core, Spring AOP, Spring IOC, Spring MVC, Spring Boot, Spring Batch, Spring Security, and Spring cloud.\nExperience using persistence framework like Hibernate, JPA f"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "Azure",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "Java",
+  "email": "harshithac511@gmail.com",
+  "phone": "650-517-6475",
+  "location": "Singleton",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "React",
+    "Angular",
+    "Git",
+    "REST",
+    "HTML",
+    "CSS",
+    "Scrum",
+    "Spring",
+    "SOA",
+    "JPA",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "Unix",
+    "MongoDB",
+    "SQL",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Design Patterns",
+    "PostgreSQL",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Experience in designing professional UI web applications using front-end technologies like HTML/HTML5,  CSS/CSS3, JavaScript, XML, DHTML, XHTML, JQuery, AJAX, JSON, Angular JS, Angular 2, Backbone JS, React JS and Bootstrap.",
+      "company": "Designed and developed the monitoring system used for AWS Elastic Environments, including monitoring individual instance health, overall environment health, and managing individual component failure cases e.g. missing ELB, misconfigured Auto Scaling Group, misconfigured EC2 Security Group, etc.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience in using and implementing various design patterns such as Singleton,MVC, Bridge, Abstract Factory, Decorator, DATA Access Object, Data Transfer Object and Iterator etc. \nExperience in building web applications using SPRING framework features like MVC (Model View Controller), AOP (Aspect Oriented Programming), DAO (Data Access Object), Spring Boot, Spring Security, Spring Batch.\nProficient with software build process and writing Maven and ANT Build Scripts for automated build and deployment process.\nExperience with Build tools like, ANT, MAVEN, GRADLE.\nExtensive experience of working with RDBMS like Oracle 11g/12 c, MySQL, SQL Server, Mongo DB and developing Stored Procedures, Triggers, Views, Functions and SQL Queries.\nStrong experience with Mongoose, used to access MongoDB on the server.\nExperience of working with RAD, WSAD 5.0, Spring Tool Suite, JDeveloper, Eclipse, NetBeans.\nExperience in designing UML diagrams using Rational Rose and Microsoft Visio.\nExperience in the use of Defect Tracking & Version Management Tools such as SVN, CVS, GIT.\nExperience with unit testing the applications using Junit and JMeter.\nWorked on continuous integration and continuous deployment using Jenkins/Hudson.\nExperience in Spring Security Framework for User access Management and involved LDAP configuration for authentication,authorization.\nExperienced in Distributed Transaction Management system with Spring JTA Based on Atomikos.\nExperience in configuring and deploying the applications on Tomcat, WebSphere, WebLogic and JBoss Servers.\nResponsible for Offshore & technical support and maintenance of its daily batch jobs, implemented spring batch for 1milliontransaction.\nA resourceful team player with good inter-personal skills, effective problem - solving and decision-making skills, looking for a satisfying career in a fair working environment with opportunities for growth."
+    },
+    {
+      "title": "Experience in designing professional UI web applications using front-end technologies like HTML/HTML5,  CSS/CSS3, JavaScript, XML, DHTML, XHTML, JQuery, AJAX, JSON, Angular JS, Angular 2, Backbone JS, React JS and Bootstrap.",
+      "company": "Designed and developed the monitoring system used for AWS Elastic Environments, including monitoring individual instance health, overall environment health, and managing individual component failure cases e.g. missing ELB, misconfigured Auto Scaling Group, misconfigured EC2 Security Group, etc.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience in using and implementing various design patterns such as Singleton,MVC, Bridge, Abstract Factory, Decorator, DATA Access Object, Data Transfer Object and Iterator etc. \nExperience in building web applications using SPRING framework features like MVC (Model View Controller), AOP (Aspect Oriented Programming), DAO (Data Access Object), Spring Boot, Spring Security, Spring Batch.\nProficient with software build process and writing Maven and ANT Build Scripts for automated build and deployment process.\nExperience with Build tools like, ANT, MAVEN, GRADLE.\nExtensive experience of working with RDBMS like Oracle 11g/12 c, MySQL, SQL Server, Mongo DB and developing Stored Procedures, Triggers, Views, Functions and SQL Queries.\nStrong experience with Mongoose, used to access MongoDB on the server.\nExperience of working with RAD, WSAD 5.0, Spring Tool Suite, JDeveloper, Eclipse, NetBeans.\nExperience in designing UML diagrams using Rational Rose and Microsoft Visio.\nExperience in the use of Defect Tracking & Version Management Tools such as SVN, CVS, GIT.\nExperience with unit testing the applications using Junit and JMeter.\nWorked on continuous integration and continuous deployment using Jenkins/Hudson.\nExperience in Spring Security Framework for User access Management and involved LDAP configuration for authentication,authorization.\nExperienced in Distributed Transaction Management system with Spring JTA Based on Atomikos.\nExperience in configuring and deploying the applications on Tomcat, WebSphere, WebLogic and JBoss Servers.\nResponsible for Offshore & technical support and maintenance of its daily batch jobs, implemented spring batch for 1milliontransaction.\nA resourceful team player with good inter-personal skills, effective problem - solving and decision-making skills, looking for a satisfying career in a fair working environment with opportunities for growth."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelor’s in Electronics and Communication Engineering from JNTUH"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

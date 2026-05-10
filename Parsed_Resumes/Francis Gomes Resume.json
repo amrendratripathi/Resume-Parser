@@ -1,0 +1,50 @@
+{
+  "full_name": "My Cap Award for Ownership",
+  "email": null,
+  "phone": null,
+  "location": "Houston",
+  "skills": [
+    "Windows",
+    "SAP",
+    "Agile",
+    "Scrum"
+  ],
+  "experiences": [
+    {
+      "title": "Motiva Enterprises LLC. (www.motiva.com), Location: Houston, USA, Feb, 2016 – Dec, 2017",
+      "company": "Role: Finance PMO Consultant for a high priority $350 MM IT Business Strategy Transformation Program.",
+      "start": "2012",
+      "end": "2016",
+      "duration_months": 48,
+      "description": "SAP (SAP R/3) Finance System Management to track and manage Purchase Orders, WBSE and cost Center allocation and settlements.\nUse ARIBA to Track and Manage Purchase Order spend. \nQuery and generate ARIBA reports (Expense, Invoicing, Orders, Payments & Receiving)\nStandardize Requisition to pay process, Records Management process and Audit Readiness. \nManaged Program SharePoint Environment; Creating and Managing site governance plan, SharePoint Migration and platform implementation. \nMaintained Project Plans, Risk matrix and co-ordinate with Risk Owners and facilitate in update and mitigation.\nEstablished PMO (“Project Management office”) methodologies, best practices for continuous process improvement and lead initiatives to analyze and implement. \nShell Oil Company (www.shell.com), Location: Houston, USA, 2012 – 2016                              \nRole: PMO Manager for a $ 100 MM Global Initiative program to establish robust and standard work process helping Downstream Manufacturing sites across the globe improve reliability and economic performance. \nManaging and reporting IT & Business Finance, Program Schedule, Cost – Benefit and Delivery Compliance.  \nDelivery Compliance: Tracking integrated Program Plan, Change Requests, Risk and issues, Action, Decision, Benefits Logs and Contingency management.\nManage Resourcing & Contracts for Program: Coordinating with Sourcing/ HR for creating Project Agreements.\nAutomate processes - Improve efficiency:  Design / Develop and manage Analytical - PMO tools. \nProcess Standardization and tools implementation. Ensure Project Delivery Framework compliance / assurance and track project stage gate sign-offs. Apply LEAN methodology and provide continual Cost – Process improvement.\nShell Oil Company (www.shell.com), Location: India, 2010 – 2012                              \nRole: Project Manager for a Global Central Program Management Office Team serving diverse portfolio and Classes of Business.\nCustomer/ Stakeholder Management – Communicating – Coordinating with Global PMO Lead/ Managers across Classes of Business. Working with onshore stakeholders in designing, developing and implementing Business process standardization initiatives. \nManage communication between Wipro offshore and onshore PMO and Report/ discuss Monthly status of the PMO Support engagement through Monthly Service Review meetings.\nManage overall Project performance: Planning, Tracking and Managing deliverables, Resource utilization, Quality compliance and SLA adherence.\nPoint of Escalation for all the Classes of Business PMOs. Review service performance with the customer, identify areas for process improvement and implementation.\nRequirement gathering and business expansion prospect analysis. Coordinate and integrate change management activities.\nShell Oil Company (www.shell.com), Location: India, 2008 - 2010\nRole: Lead PMO Analyst\nAs a Lead PMO, successfully transitioned and stabilized new Retail IT PMO from Melbourne, Australia. Provided proactive analytical solutions and coordinated with stakeholders and assisted management on improvement of business processes in PMO Support project. \nRWE nPower Ltd. (www.npower.com), Location: United Kingdom, May – July 2008\nRole: Site Lead for Infrastructure Refresh Program/ Deployment Project across multiple locations in UK.\nDeployment Planning & Execution: Designed infrastructure configuration area, Handled deployment technical & administrative issues, Perform technical site audits. Incident, Change and Escalation Management.\nHewlett Packard Company (www.hp.com), Location: India, Jan 2006 – Apr 2008\nRole: Technical Lead & Analyst for Global Business Analytics Project. \nPlanning & designing Process Reengineering initiatives and streamlining Incident, Problem and Change Management. Enterprise level analysis of Hardware Surveys, Repeat Service, Open Cases, Tools Usage, Product Related Issues, and Unresolved Technical Issues for Global Vendors. Trend analysis of the operational metrics and providing feedback to the vendors for further improvement of the metrics. Exception Analysis and reporting, Quality Checking and Control. Identification of training requirements for the technical support technicians.\nIncident, Problem and Escalation Management. Technical Mentoring, Training Needs Identification, Training Associates on Hardware/OS/Networking Technologies. Managing Quality & process compliance, KPIs (Key Performance Indicators) and Service Level.\nTechnology Competencies\nSAP, R/3 Functions (Finance Management), ARIBA Spend management\nMS SharePoint 2016, Sharegate - SharePoint Migration Suite, Nintex Workflow/Forms, MS InfoPath 2010\nMS Project, HP- PPM (HP Project & Portfolio Management)\nITSM Tools, Maximo, Remedy\nDell Certified Hardware Technician, HP Certified Hardware Technician. Expertise in Hardware Diagnosis and Troubleshooting for Desktops & Notebooks\nMicrosoft OS (Windows 10, Windows 7, Vista, 2008 Server)\nKnowledge on Hardware, Software, Networking and Internet/ Cloud Technologies\nBusiness Competencies \nProject Management Principles & Agile/ Scrum Methodologies.\nExposure to ITIL Principles and Methodologies. \nExpertise in Statistical Data Interpretation and Computational Techniques. \nExposure to Quality Management Principles (Six Sigma, Failure Mode Effects Analysis etc.)\nEducation\nSCDL, Pune, India\nPost Graduate Diploma in Business Administration – Operations Management \nNIIT, Kolkata, India\n(DNIIT) Professional Diploma in Network Centered Computing\nSt. Xavier’s College, Kolkata, India\nEconomics\nReferences\n*Reference can be provided upon request."
+    }
+  ],
+  "education": [
+    {
+      "degree": "ma",
+      "context": "SCDL, Pune, India\nPost Graduate Diploma in Business Administration – Operations Management \nNIIT, Kolkata, India\n(DNIIT) Professional Diplo"
+    },
+    {
+      "degree": "Ma",
+      "context": "SCDL, Pune, India\nPost Graduate Diploma in Business Administration – Operations Management \nNIIT, Kolkata, India\n(DNIIT) Professional Diploma in Network Centered Computing\nSt. Xavier"
+    },
+    {
+      "degree": "ma",
+      "context": "in Business Administration – Operations Management \nNIIT, Kolkata, India\n(DNIIT) Professional Diploma in Network Centered Computing\nSt. Xavier’s College, Kolkata, India\nEconomics\nReferences"
+    },
+    {
+      "degree": "Diploma",
+      "context": "SCDL, Pune, India\nPost Graduate Diploma in Business Administration – Operations Management \nNIIT, Kolkata, India\n(DNIIT) Professional Diplo"
+    },
+    {
+      "degree": "Diploma",
+      "context": "ploma in Business Administration – Operations Management \nNIIT, Kolkata, India\n(DNIIT) Professional Diploma in Network Centered Computing\nSt. Xavier’s College, Kolkata, India\nEconomics\nReferences"
+    }
+  ],
+  "certifications": [
+    "ITIL",
+    "SCRUM",
+    "SAP"
+  ],
+  "total_experience_years": 4.0
+}

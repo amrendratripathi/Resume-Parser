@@ -1,0 +1,82 @@
+{
+  "full_name": "Krishna Priya Narayanam",
+  "email": "iahmed@saggisolutions.net",
+  "phone": "571-933-8321",
+  "location": "India",
+  "skills": [
+    "Programming Languages\t:Java",
+    "J2EE",
+    "SQL",
+    "PL/SQL",
+    ".Net",
+    "Web Technologies\t:XML",
+    "CSS",
+    "JavaScript",
+    "AJAX",
+    "HTML5",
+    "Web Frameworks\t:Struts",
+    "JSF",
+    "Spring",
+    "Spring Boot",
+    "Web Services",
+    "Application/Web Servers:Jakarta Tomcat",
+    "JBoss",
+    "WebLogic 9.2",
+    "WebSphere",
+    "Source Control Tools\t:VSS",
+    "CVS",
+    "GIT",
+    "SVN",
+    "Tools :JIRA",
+    "Service Now",
+    "Rational Requisite Pro",
+    "HP ServiceDesk(HPSD)",
+    "Support Central",
+    "Rally",
+    "Database :Oracle",
+    "MS Access",
+    "Postgres SQL",
+    "Office :Word",
+    "Excel",
+    "Outlook",
+    "Power Point",
+    "Visio."
+  ],
+  "experiences": [
+    {
+      "title": "Expert at driving the adoption and enforcement of Scrum processes, removing impediments and fostering self-management. Capable of bringing awareness to projects, applying expert judgment to the removal of impediments, keeping teams focused and delivering success in rapidly evolving and dynamic environments.",
+      "company": "Expert in full lifecycle development ofWeb/ERP applications from initial conception through implementation including requirements gathering, design, development, testing, implementation and maintenance.",
+      "start": "fromMarch 2007",
+      "end": "May 2010",
+      "duration_months": 35,
+      "description": "Sound Project Management expertise following SDLC(Agile / Waterfall) methodologies,\nOn-site/Off-shore delivery model – budgeting, time management, resource management and resource estimations.\nControlling scope, eliciting, translating &confirming by understanding client requirements and specialized in validating current and future state by documenting use cases, creatingUML diagrams, activity and data flow diagrams, flowcharts, etc.\nExcellent Collaborative experience, organized and facilitated Joint Application Development (JAD) sessions & workshops for requirement gathering with project stakeholders.\nExperience in craft of testing (Test Plans, Test Strategies & Test Cases) and managing Functional testing & defect triaging.\nThorough knowledge of tools / products to support ITIL processes like: IT Service Management, Service Catalog Management, Request Fulfillment, Event/ Incident / Problem Management.\nExcellent analytical and problem-solving skills, with ability to operate both tactically and strategically thus maximizing the ROI.\nHands on experience in creating UI Prototypes, Wireframes & Storyboards.\nResearch and evaluate technology solutions, present recommendations for improved system operations.\nExpertise in designing and developing web applications in Java/J2ee and Oracle.Worked on end-to- end application building and enhancements project.\nStrong knowledge of SQLqueries for data analysis and testing.\nAreas of Expertise \nBusiness Analysis\nChange & Release Management\nCustomer Service, Support and User Training\nCross-Functional Team Management & Development\nDevelopment of web applications\nEmployment Summary\nCurrentlyworking as a Business Analyst/Onsite Project Manager at General Electrical (USA) from 14th July 2014.\nWorked as aBusiness Analyst and Team Lead with TechMahindra (India) from 2nd August 2010 to 13th July 2013.\nWorked as a Software Engineer with Tata Consultancy Services (India) fromMarch 2007 to May 2010.\nEducation\nMaster of Computer Application (MCA) from Andhra University (AU), Visakhapatnam, India, 2006.\nScrum Master Certified #000727059"
+    },
+    {
+      "title": "Expert at driving the adoption and enforcement of Scrum processes, removing impediments and fostering self-management. Capable of bringing awareness to projects, applying expert judgment to the removal of impediments, keeping teams focused and delivering success in rapidly evolving and dynamic environments.",
+      "company": "Expert in full lifecycle development ofWeb/ERP applications from initial conception through implementation including requirements gathering, design, development, testing, implementation and maintenance.",
+      "start": "fromMarch 2007",
+      "end": "May 2010",
+      "duration_months": 35,
+      "description": "Sound Project Management expertise following SDLC(Agile / Waterfall) methodologies,\nOn-site/Off-shore delivery model – budgeting, time management, resource management and resource estimations.\nControlling scope, eliciting, translating &confirming by understanding client requirements and specialized in validating current and future state by documenting use cases, creatingUML diagrams, activity and data flow diagrams, flowcharts, etc.\nExcellent Collaborative experience, organized and facilitated Joint Application Development (JAD) sessions & workshops for requirement gathering with project stakeholders.\nExperience in craft of testing (Test Plans, Test Strategies & Test Cases) and managing Functional testing & defect triaging.\nThorough knowledge of tools / products to support ITIL processes like: IT Service Management, Service Catalog Management, Request Fulfillment, Event/ Incident / Problem Management.\nExcellent analytical and problem-solving skills, with ability to operate both tactically and strategically thus maximizing the ROI.\nHands on experience in creating UI Prototypes, Wireframes & Storyboards.\nResearch and evaluate technology solutions, present recommendations for improved system operations.\nExpertise in designing and developing web applications in Java/J2ee and Oracle.Worked on end-to- end application building and enhancements project.\nStrong knowledge of SQLqueries for data analysis and testing.\nAreas of Expertise \nBusiness Analysis\nChange & Release Management\nCustomer Service, Support and User Training\nCross-Functional Team Management & Development\nDevelopment of web applications\nEmployment Summary\nCurrentlyworking as a Business Analyst/Onsite Project Manager at General Electrical (USA) from 14th July 2014.\nWorked as aBusiness Analyst and Team Lead with TechMahindra (India) from 2nd August 2010 to 13th July 2013.\nWorked as a Software Engineer with Tata Consultancy Services (India) fromMarch 2007 to May 2010.\nEducation\nMaster of Computer Application (MCA) from Andhra University (AU), Visakhapatnam, India, 2006.\nScrum Master Certified #000727059"
+    }
+  ],
+  "education": [
+    {
+      "degree": "bS",
+      "context": "JSF, Spring, Spring Boot, Web Services\nApplication/Web Servers:Jakarta Tomcat, JBoss,WebLogic 9.2,WebSphere"
+    },
+    {
+      "degree": "Master",
+      "context": "Master of Computer Application (MCA) from Andhra University (AU), Visakhapatnam, India, 2006.\nScrum Master"
+    },
+    {
+      "degree": "Master",
+      "context": "Master of Computer Application (MCA) from Andhra University (AU), Visakhapatnam, India, 2006.\nScrum Master Certified #000727059  \nTECHNICAL SKILLS\nProgramming Languages\t:Java, J2EE,SQL, PL/SQL,.Net\nWeb Tech"
+    }
+  ],
+  "certifications": [
+    "ITIL",
+    "SCRUM"
+  ],
+  "total_experience_years": 5.83
+}

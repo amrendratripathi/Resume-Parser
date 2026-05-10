@@ -1,0 +1,67 @@
+{
+  "full_name": "KRISHNA KURUVELLA\nEmail",
+  "email": "Krishna32083@gmail.com",
+  "phone": "309-533-5064",
+  "location": "Backgrounds",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "Angular",
+    "REST",
+    "HTML",
+    "CSS",
+    "Node.js",
+    "Spring",
+    "JPA",
+    "Jenkins",
+    "Linux",
+    "OOP",
+    "Unix",
+    "SQL",
+    "JavaScript",
+    "Windows",
+    "Design Patterns"
+  ],
+  "experiences": [
+    {
+      "title": "Involved in REST Web Services and XML.",
+      "company": "Experience in Multithreading and Thread pool concepts.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Object Oriented Programming (OOP), Object Oriented Analysis and Design (OOAD), Software Engineering /SDLC, Design patterns.\nExperience as a middleware J2EE engineer with hands-on on a multitude of projects and products that cover EJB, JDBC, ORM, ODM, Message Broker and Web Services, WebSphere ESB.\nStrong experience in Application Servers and web servers like WebSphere 5.X/6.X, WebLogic 6.X/7.X and Tomcat 4.x/5.x.\nExperience in working with Hudson and Jenkins Continuous integration tool.\nOpen Source experience on frameworks like Struts, ANT, JUnit, Mockito, Powermock,\n\tAJAX, Hibernate etc.\nExperience and excellent knowledge of databases (Oracle 9i/10g/11g, MS SQL Server 200X) including SQL, Stored Procedures, Triggers, etc. Data Warehousing Concepts, Unit testing tools like JUnit, Agitor, Code coveraging Clover.\nKnowledge and experience using  ILog JRules, Message Broker, Maven applications, Jenkins Build\nExcellent Problem Solving, Analytical, Algorithmic understanding, hands on Data structures,\nCommunication and Interpersonal skills with a good track record.\nWorked extensively on many complex modules, quick learner and a good team player.\nCertificates Achieved:  \nSun Certified Java Programmer\nIBM Certified Database Associate -- DB2 Universal Database V8.1 Family\nJava EE 6 Web Services Developer Certified Expert \nSix Sigma Green Belt Certification\nNSE's Certification in Financial Markets (NCFM)"
+    },
+    {
+      "title": "Involved in REST Web Services and XML.",
+      "company": "Experience in Multithreading and Thread pool concepts.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Object Oriented Programming (OOP), Object Oriented Analysis and Design (OOAD), Software Engineering /SDLC, Design patterns.\nExperience as a middleware J2EE engineer with hands-on on a multitude of projects and products that cover EJB, JDBC, ORM, ODM, Message Broker and Web Services, WebSphere ESB.\nStrong experience in Application Servers and web servers like WebSphere 5.X/6.X, WebLogic 6.X/7.X and Tomcat 4.x/5.x.\nExperience in working with Hudson and Jenkins Continuous integration tool.\nOpen Source experience on frameworks like Struts, ANT, JUnit, Mockito, Powermock,\n\tAJAX, Hibernate etc.\nExperience and excellent knowledge of databases (Oracle 9i/10g/11g, MS SQL Server 200X) including SQL, Stored Procedures, Triggers, etc. Data Warehousing Concepts, Unit testing tools like JUnit, Agitor, Code coveraging Clover.\nKnowledge and experience using  ILog JRules, Message Broker, Maven applications, Jenkins Build\nExcellent Problem Solving, Analytical, Algorithmic understanding, hands on Data structures,\nCommunication and Interpersonal skills with a good track record.\nWorked extensively on many complex modules, quick learner and a good team player.\nCertificates Achieved:  \nSun Certified Java Programmer\nIBM Certified Database Associate -- DB2 Universal Database V8.1 Family\nJava EE 6 Web Services Developer Certified Expert \nSix Sigma Green Belt Certification\nNSE's Certification in Financial Markets (NCFM)"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelor Of Technology in Computer Sciences\nTECHNICAL SKILLS\nPROFESSIONAL SUMMARY:\nAnixter, Glenview, Illino"
+    },
+    {
+      "degree": "ba",
+      "context": "te\nSenior Java Developer/ Architect\t\t\t\nTitle: Inter Company Payment Process\nAnixter is a leading global supplier of communications and security products and electrical and electronic wire and cable. Ani"
+    },
+    {
+      "degree": "MA",
+      "context": "Bachelor Of Technology in Computer Sciences\nTECHNICAL SKILLS\nPROFESSIONAL SUMMARY:\nAnixter, Glenview, Illinois, US\t\t\t\t\t\t\tJuly 2016 to till date\nSenior Java Developer/ Architect"
+    },
+    {
+      "degree": "ma",
+      "context": "cts and electrical and electronic wire and cable. Anixter helps its customers specify solutions and make informed purchasing decisions around technologies, applications and relevant standards. It also h"
+    }
+  ],
+  "certifications": [],
+  "total_experience_years": null
+}

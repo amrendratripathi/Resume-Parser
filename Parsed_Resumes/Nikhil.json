@@ -1,0 +1,94 @@
+{
+  "full_name": "J2SE",
+  "email": "nikhil.akula06@gmail.com",
+  "phone": "713-931-9034",
+  "location": "Installing",
+  "skills": [
+    "Apache",
+    "Kubernetes",
+    "Java",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "IIS",
+    "Angular",
+    "Git",
+    "Microservices",
+    "Kafka",
+    "REST",
+    "HTML",
+    "CSS",
+    "Docker",
+    "Scrum",
+    "Node.js",
+    "Elasticsearch",
+    "Spring",
+    "SOA",
+    "Jenkins",
+    "BI",
+    "API",
+    "Agile",
+    "Linux",
+    "CRM",
+    "Unix",
+    "Confluence",
+    "Express",
+    "MongoDB",
+    "SQL",
+    "NoSQL",
+    "Python",
+    "Azure",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Design Patterns",
+    "JIRA",
+    "ETL"
+  ],
+  "experiences": [
+    {
+      "title": "Strong development skills in Java, J2EE, JDBC, JSP, Servlets, EJB J2EE, JMS MQ-series, JNDI, RMI, C, HTML5, XML, XSL, Java Script, DB2, Oracle, SQServer and Macromedia tools",
+      "company": "Experience in deploying applications using Application Servers like WebLogic, JBoss, Oracle App Server, websphere, Web Server Apache Tomcat 7 and IIS server.",
+      "start": "Manager 2007",
+      "end": "2012",
+      "duration_months": 60,
+      "description": "Exposed to all aspects of Software Development Life Cycle (SDLC) such as Analysis, Planning, Developing, Testing and implementing and Post-production analysis of the projects.\nExperience in implementing RESTful web services and SOAP based web services Frameworks and SOA.\nExperience in MS SQL Server 2012/2008R2with Business Intelligence in SQL Server Reporting Service and SQL Server Integration Service.\n Extensive experience in design, installation and administration of Microsoft System Configuration Manager 2007-2012.\nInvolved in developing Java web based interfaces using HTML5, CSS3, JQuery, XML and JSON.\nGood understanding of Java/J2EE Design Patterns and n-tier architecture.\nHaving good understanding in XML schemas, XPATH, XSLT and XML parsing using SAX/DOM, JAXB.\nHave expertise with an in depth understanding of the wide range of AWS services like EC2, Auto-Scaling in launching EC2 instances, Elastic Load Balancer, Elastic Beanstalk, S3, Glacier, Cloud Front, RDS, VPC, Direct Connect, Route53, CloudWatch, CloudFormation, IAM, SNS.\nExperience in creating, designing, configuring and managing EC2 instance in VPCs by setting up all the resources like NAT gateway and Internet gateway depending on the requirement using AWS console, CFT and AWS CLI.\nCreated and managed security groups for Amazon EC2 instances and Network ACLs for VPC subnets.\nStrong hands-on experience with Spring IO, Spring Boot with Thymeleaf.\nExpertise in debugging with the IDEs like Eclipse, WebStrom, NetBeans.\nHave created and configured elastic load balancers with EC2 auto scaling groups.\nOptimized volumes and EC2 instances & Created multi Availability Zone VPC instances.\nCreated AMI images and shared the image with other accounts .\nPerformed configuration, deployment and support of cloud services including Amazon Web Services (AWS). \nExperience in creating JSON scrips for Cloud Formation Template based on requirements and launch stacks.\nHave a detail understanding of Cloudwatch and can monitor resources of AWS through it.\nExperience in storing sever data into S3 and have in-depth knowledge on various S3 features like versioning, lifecycle management, logging, events etc.\nDeployed and supported Memcache-AWS ElastiCache.\nExperience in Installing and configuring Continuous Integration and Continuous Deployment Tools like Jenkins\nCan configure Jenkins on EC2 servers and integrated it with AWS CodeCommit.\nExpertise in implementing the configuration management tools like Chef, Puppet and Ansible.\nGood knowledge in using REST-ful and XML based web services.\nUsed AquaStudio GUI to the Oracle 11g database for performing the database operations.\nWritten SQL queries using TOAD to unit test and developed code base.\nExpertise in source code management tools like Git, SVN.\nGood knowledge in writing complex SQL commands.\nGood knowledge on AWS databases like RDS, DynamoDB, Redshift, ElastiCache.\nExpertise in bug tracking tools like JIRA and build tools like Bitbucket.\nExperience with UI testing, Acceptance testing, Unit testing, Test Driven Development(TDD)\nExtensive experience in developing test cases using Junit/JMeter/Mockito.\nExperience in facilitating scrum ceremonies.\nA good team player with excellent communication, management, and interpersonal skills.\nExcellent logical, analytical and debugging skills."
+    },
+    {
+      "title": "Strong development skills in Java, J2EE, JDBC, JSP, Servlets, EJB J2EE, JMS MQ-series, JNDI, RMI, C, HTML5, XML, XSL, Java Script, DB2, Oracle, SQServer and Macromedia tools",
+      "company": "Experience in deploying applications using Application Servers like WebLogic, JBoss, Oracle App Server, websphere, Web Server Apache Tomcat 7 and IIS server.",
+      "start": "Manager 2007",
+      "end": "2012",
+      "duration_months": 60,
+      "description": "Exposed to all aspects of Software Development Life Cycle (SDLC) such as Analysis, Planning, Developing, Testing and implementing and Post-production analysis of the projects.\nExperience in implementing RESTful web services and SOAP based web services Frameworks and SOA.\nExperience in MS SQL Server 2012/2008R2with Business Intelligence in SQL Server Reporting Service and SQL Server Integration Service.\n Extensive experience in design, installation and administration of Microsoft System Configuration Manager 2007-2012.\nInvolved in developing Java web based interfaces using HTML5, CSS3, JQuery, XML and JSON.\nGood understanding of Java/J2EE Design Patterns and n-tier architecture.\nHaving good understanding in XML schemas, XPATH, XSLT and XML parsing using SAX/DOM, JAXB.\nHave expertise with an in depth understanding of the wide range of AWS services like EC2, Auto-Scaling in launching EC2 instances, Elastic Load Balancer, Elastic Beanstalk, S3, Glacier, Cloud Front, RDS, VPC, Direct Connect, Route53, CloudWatch, CloudFormation, IAM, SNS.\nExperience in creating, designing, configuring and managing EC2 instance in VPCs by setting up all the resources like NAT gateway and Internet gateway depending on the requirement using AWS console, CFT and AWS CLI.\nCreated and managed security groups for Amazon EC2 instances and Network ACLs for VPC subnets.\nStrong hands-on experience with Spring IO, Spring Boot with Thymeleaf.\nExpertise in debugging with the IDEs like Eclipse, WebStrom, NetBeans.\nHave created and configured elastic load balancers with EC2 auto scaling groups.\nOptimized volumes and EC2 instances & Created multi Availability Zone VPC instances.\nCreated AMI images and shared the image with other accounts .\nPerformed configuration, deployment and support of cloud services including Amazon Web Services (AWS). \nExperience in creating JSON scrips for Cloud Formation Template based on requirements and launch stacks.\nHave a detail understanding of Cloudwatch and can monitor resources of AWS through it.\nExperience in storing sever data into S3 and have in-depth knowledge on various S3 features like versioning, lifecycle management, logging, events etc.\nDeployed and supported Memcache-AWS ElastiCache.\nExperience in Installing and configuring Continuous Integration and Continuous Deployment Tools like Jenkins\nCan configure Jenkins on EC2 servers and integrated it with AWS CodeCommit.\nExpertise in implementing the configuration management tools like Chef, Puppet and Ansible.\nGood knowledge in using REST-ful and XML based web services.\nUsed AquaStudio GUI to the Oracle 11g database for performing the database operations.\nWritten SQL queries using TOAD to unit test and developed code base.\nExpertise in source code management tools like Git, SVN.\nGood knowledge in writing complex SQL commands.\nGood knowledge on AWS databases like RDS, DynamoDB, Redshift, ElastiCache.\nExpertise in bug tracking tools like JIRA and build tools like Bitbucket.\nExperience with UI testing, Acceptance testing, Unit testing, Test Driven Development(TDD)\nExtensive experience in developing test cases using Junit/JMeter/Mockito.\nExperience in facilitating scrum ceremonies.\nA good team player with excellent communication, management, and interpersonal skills.\nExcellent logical, analytical and debugging skills."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelor of Technology in Information Technology from Jawaharlal Nehru Technological University, India.(2010"
+    },
+    {
+      "degree": "ba",
+      "context": "aharlal Nehru Technological University, India.(2010)\nTECHNICAL EXPERTISE:\nEXPERIENCE\nClient: CDK Global, Hoffman estates-IL\t                                                   May’17 – Present\nRole: Full"
+    },
+    {
+      "degree": "ma",
+      "context": "Bachelor of Technology in Information Technology from Jawaharlal Nehru Technological University, India.(2010)\nTECHNICAL EXPERTISE:\nEX"
+    },
+    {
+      "degree": "ma",
+      "context": "ehru Technological University, India.(2010)\nTECHNICAL EXPERTISE:\nEXPERIENCE\nClient: CDK Global, Hoffman estates-IL\t                                                   May’17 – Present\nRole: Full Stack De"
+    },
+    {
+      "degree": "Ma",
+      "context": "XPERIENCE\nClient: CDK Global, Hoffman estates-IL\t                                                   May’17 – Present\nRole: Full Stack Developer\n\tCDK provide integrated technology solutions to over Auto,"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "Azure",
+    "SCRUM"
+  ],
+  "total_experience_years": 10.0
+}

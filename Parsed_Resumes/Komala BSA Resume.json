@@ -1,0 +1,57 @@
+{
+  "full_name": "Telephonic",
+  "email": null,
+  "phone": null,
+  "location": "Timeboxed",
+  "skills": [
+    "Java",
+    "Oracle",
+    "IIS",
+    "REST",
+    "HTML",
+    "CSS",
+    "Tableau",
+    "Scrum",
+    "Excel",
+    "Spring",
+    "SOA",
+    "Go",
+    "Agile",
+    "Confluence",
+    "SQL",
+    "Azure",
+    "JavaScript",
+    "Windows",
+    "JIRA",
+    "ETL"
+  ],
+  "experiences": [
+    {
+      "title": "Extensive knowledge of Spiral, Extreme programming(XP), Rational Unified Process (RUP), Kanban and Scrum-ban.",
+      "company": "Communicated with different SME’s, Developers, Testers, higher level management and other stakeholders to develop a quality project and worked on delivering the product within budget without any Scope creep to reach the deadlines on time.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Thereby, proven success in Impact Analysis, Cause and Effect, GAP Analysis (As-Is and To-Be Analysis), SWOT Analysis and assisted the project manager in Cost Benefit Analysis, Work Break Down Structure and Critical path analysis.\nFacilitated and gathered requirements through Requirements Gathering Sessions using various elicitation techniques like Prototyping, Interviews, Requirement Workshops, Telephonic interviews, Survey/Questionnaire, Brainstorming and JAD\nAnalyzed source systems and business requirements, to develop User requirements, Functional and Nonfunctional requirements.  \nDocumented Requirement Artifacts such as Business Requirement Document (BRD), Functional Requirement Document (FRD), System Requirement Specification (SRS), and elaborative expertise with Change Management Handling. \nHigh expertise in tracing requirements throughout the development process and verifying their adherence to Requirement Traceability Matrix (RTM) and RACI chart, preparing test cases with the help requirements gathered with proper tracing back and forth.  \nHighly experienced in creating Mock up screens, Wireframes and Prototypes to assist the UI team for better understating of user interface requirements and sit with the SME’S to get more insights on Graphical User Interface for the system. \nDesigned the UML diagrams such as a Use case diagram, Activity diagram, Sequence diagrams and Data Flow Diagrams by using Rational Rose and MS Visio and wrote use cases for the development team based on the requirements gathered.  \nProficient in Microsoft Office tools like MS Access, MS Visio, MS Excel, MS Word, MS PowerPoint and MS Project.\nExperience as a SCRUM MASTER, facilitated the SCRUM ceremonies and time-boxed the ceremonies (Planning Meeting, Daily SCRUM, Sprint Review Meeting, Sprint Retrospective Meeting, Product Backlog Refinement Meeting).\nConverted the Requirements into user stories by conducting a user story writing workshop which helped the team in developing user stories that meet INVEST (Independent, Negotiable, Valuable, Estimable, Small, Testable) criteria. And tasks that met the SMART (Specific, Measurable, Achievable, Relevant, Timeboxed) criteria to identify the workflow analysis and designing the functions.\nMaintained the artifacts like Product Burndown chart, Sprint Burndown chart, and Sprint Burn Up chart and made them visible through Information Radiator. Experience in tools like JIRA, RALLY to maintain the user stories and artifacts. \nHighly skilled as Scrum Master in facilitating scrum ceremonies for the scrum team. Make sure they stay focused on the project to perform better and conducting several estimation Techniques like Planning poker, T-shirt sizing, Relative Mass Valuation.\nHelped the product owner to prioritize the Product backlog using techniques like MOSCOW, KANO and prioritized the backlog\nAssisted the QA team in developing in creating the Test scenarios, Test plans and Test Cases and created RTM to track requirements\nExperience in supervising Black-box Testing, Functionality Testing, Unit Testing, Integration Testing, Regression Testing.\nInvolved in User Acceptance Testing (UAT) where demonstrated the system to the end users and validated the product with them.\nGood knowledge of creating SQL Queries like DML, DDL, DCL commands which include Joins, Aggregate and unions in understanding the database and good knowledge about RDBMS (Relational Database Management systems). \nGood understanding of Data Warehousing concepts like OLAP, OLTP, top down Approach, bottom up Approach, data cleansing.  Worthy knowledge of Entity Relationships (Logical, Conceptual and Physical diagram) and User Administration.\nHighly expertise in using tool likes JIRA for writing requirement, Issue tracking, Creating defects and Generating reports throughout application development lifecycle and experience in using Confluence for better communicating with the team. \nGood understanding of using ETL Tools like Informatica and SSIS for extracting the data from data sources, Transforming the data using business rules as per the requirement and then loading the data in to the data warehouse.\nGood knowledge in validating XAML scripting language and have a good understanding of user interface programming language such as ASP.NET. Extensive knowledge about Visual Studio Suite like Visual Studio Team Services and Visual Studio Code.\nStrong Management Skills, demonstrated proficiency in leading and mentoring individuals to maximize levels of productivity, while forming cohesive team environments and great Ability to manage multiple large-scale projects concurrently and efficiently."
+    },
+    {
+      "title": "Extensive knowledge of Spiral, Extreme programming(XP), Rational Unified Process (RUP), Kanban and Scrum-ban.",
+      "company": "Communicated with different SME’s, Developers, Testers, higher level management and other stakeholders to develop a quality project and worked on delivering the product within budget without any Scope creep to reach the deadlines on time.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Thereby, proven success in Impact Analysis, Cause and Effect, GAP Analysis (As-Is and To-Be Analysis), SWOT Analysis and assisted the project manager in Cost Benefit Analysis, Work Break Down Structure and Critical path analysis.\nFacilitated and gathered requirements through Requirements Gathering Sessions using various elicitation techniques like Prototyping, Interviews, Requirement Workshops, Telephonic interviews, Survey/Questionnaire, Brainstorming and JAD\nAnalyzed source systems and business requirements, to develop User requirements, Functional and Nonfunctional requirements.  \nDocumented Requirement Artifacts such as Business Requirement Document (BRD), Functional Requirement Document (FRD), System Requirement Specification (SRS), and elaborative expertise with Change Management Handling. \nHigh expertise in tracing requirements throughout the development process and verifying their adherence to Requirement Traceability Matrix (RTM) and RACI chart, preparing test cases with the help requirements gathered with proper tracing back and forth.  \nHighly experienced in creating Mock up screens, Wireframes and Prototypes to assist the UI team for better understating of user interface requirements and sit with the SME’S to get more insights on Graphical User Interface for the system. \nDesigned the UML diagrams such as a Use case diagram, Activity diagram, Sequence diagrams and Data Flow Diagrams by using Rational Rose and MS Visio and wrote use cases for the development team based on the requirements gathered.  \nProficient in Microsoft Office tools like MS Access, MS Visio, MS Excel, MS Word, MS PowerPoint and MS Project.\nExperience as a SCRUM MASTER, facilitated the SCRUM ceremonies and time-boxed the ceremonies (Planning Meeting, Daily SCRUM, Sprint Review Meeting, Sprint Retrospective Meeting, Product Backlog Refinement Meeting).\nConverted the Requirements into user stories by conducting a user story writing workshop which helped the team in developing user stories that meet INVEST (Independent, Negotiable, Valuable, Estimable, Small, Testable) criteria. And tasks that met the SMART (Specific, Measurable, Achievable, Relevant, Timeboxed) criteria to identify the workflow analysis and designing the functions.\nMaintained the artifacts like Product Burndown chart, Sprint Burndown chart, and Sprint Burn Up chart and made them visible through Information Radiator. Experience in tools like JIRA, RALLY to maintain the user stories and artifacts. \nHighly skilled as Scrum Master in facilitating scrum ceremonies for the scrum team. Make sure they stay focused on the project to perform better and conducting several estimation Techniques like Planning poker, T-shirt sizing, Relative Mass Valuation.\nHelped the product owner to prioritize the Product backlog using techniques like MOSCOW, KANO and prioritized the backlog\nAssisted the QA team in developing in creating the Test scenarios, Test plans and Test Cases and created RTM to track requirements\nExperience in supervising Black-box Testing, Functionality Testing, Unit Testing, Integration Testing, Regression Testing.\nInvolved in User Acceptance Testing (UAT) where demonstrated the system to the end users and validated the product with them.\nGood knowledge of creating SQL Queries like DML, DDL, DCL commands which include Joins, Aggregate and unions in understanding the database and good knowledge about RDBMS (Relational Database Management systems). \nGood understanding of Data Warehousing concepts like OLAP, OLTP, top down Approach, bottom up Approach, data cleansing.  Worthy knowledge of Entity Relationships (Logical, Conceptual and Physical diagram) and User Administration.\nHighly expertise in using tool likes JIRA for writing requirement, Issue tracking, Creating defects and Generating reports throughout application development lifecycle and experience in using Confluence for better communicating with the team. \nGood understanding of using ETL Tools like Informatica and SSIS for extracting the data from data sources, Transforming the data using business rules as per the requirement and then loading the data in to the data warehouse.\nGood knowledge in validating XAML scripting language and have a good understanding of user interface programming language such as ASP.NET. Extensive knowledge about Visual Studio Suite like Visual Studio Team Services and Visual Studio Code.\nStrong Management Skills, demonstrated proficiency in leading and mentoring individuals to maximize levels of productivity, while forming cohesive team environments and great Ability to manage multiple large-scale projects concurrently and efficiently."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelors of Technology in Electrical Engineering."
+    }
+  ],
+  "certifications": [
+    "Azure",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

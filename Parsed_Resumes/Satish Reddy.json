@@ -1,0 +1,122 @@
+{
+  "full_name": "Java",
+  "email": null,
+  "phone": null,
+  "location": "Backbone.js",
+  "skills": [
+    "J2SE Technology : Multithreading",
+    "Reflections",
+    "Collections",
+    "Serialization",
+    "Networking",
+    "Beans",
+    "Middleware Technology\t: JMS",
+    "MQ Messaging",
+    "Tibco",
+    "Solace",
+    "Active MQ",
+    "J2EE Technology : Servlets",
+    "JSP",
+    "Tag Libraries",
+    "JDBC",
+    "JNDI",
+    "Architecture & Framework\t: MVC",
+    "Struts",
+    "Spring",
+    "Hibernate",
+    "OSGI",
+    "Database : Oracle 10g",
+    "11g",
+    "12c",
+    "SQL server 2005/2008",
+    "MySQL",
+    "IDE : Eclipse",
+    "My Eclipse",
+    "NetBeans",
+    "Operating Systems : Windows",
+    "Linux",
+    "UNIX",
+    "Web/App Servers : WebLogic",
+    "Web Sphere",
+    "Tomcat",
+    "JBoss",
+    "Apache",
+    "GUI : HTML5",
+    "XML",
+    "XSD",
+    "AJAX",
+    "JavaScript",
+    "Node.js",
+    "Angular JS",
+    "JQuery",
+    "CSS3",
+    "Query Languages : SQL",
+    "PL/SQL",
+    "Programming Language : C",
+    "C++",
+    "Java",
+    "J2EE",
+    "Design patterns : MVC3",
+    "Business Delegate",
+    "Business Object",
+    "Value Object",
+    "Front Controller",
+    "Database Access Object",
+    "Factory",
+    "Singleton",
+    "Session Facade.",
+    "Tools : Maven",
+    "ANT",
+    "Log4J",
+    "JUnit",
+    "TOAD",
+    "SOAPUI 4.0.5",
+    "Rational Rose",
+    "Visio"
+  ],
+  "experiences": [
+    {
+      "title": "Experienced in MEAN stack advancement (MongoDB, Express.JS, AngularJS &NodeJS).",
+      "company": "Involved in building and deploying Apache ANT/ MAVEN scripts for deployment and customizing WAR/ JAR file management for web applications.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Well experienced in using JUnit for performing unit-testing framework.\nExtensive experience in testing on multiple operating systems including UNIX, Sun Solaris, and Windows. Experience in developing crystal reports.\nExpertise in using configuration management tool like CVS and GIT for version controlling.\nExpert in Various Agile methodologies like SCRUM, Test Driven Development, Incremental and Iteration methodology and Pair Programming as well as implementing Waterfall model.\nExperience programming in the JBOSS Enterprise SOA environment including JBOSS Workflow and Drools Business Rules engine.\nExperienced Implementing MicroServices. We had worked in an Enterprise Application where we had to implement microservices in order to separate the tasks and not to have dependency on other Parallel on-going tasks of same Application.\nParticipated in understanding of ExtJS technologies and development tasks\nExperience in using various Web and Application Servers like Apache Tomcat, IBM -Web Sphere process server. \nExperience in Bootstrap (responsive design), Backbone, and AngularJS frameworks\nGood Knowledge of using IDE Tools like Eclipse, NetBeans, JBuilder, Jasper, Rational Application Developer(RAD), Angular JS for Java/J2EE application development\nKnowledge and familiarity with programming of Java, SQL, XML, JavaScript, JavaScript, Camel, Flex, Spring and/or Hibernate.\nDeep knowledge in Angular 2. \nSound skill in Swing MVC architecture, design patterns, Collections Frameworks, Exceptions handling and multi-threading.\nA very good understanding of Groovy and Grails.\nCertification:"
+    },
+    {
+      "title": "Experienced in MEAN stack advancement (MongoDB, Express.JS, AngularJS &NodeJS).",
+      "company": "Involved in building and deploying Apache ANT/ MAVEN scripts for deployment and customizing WAR/ JAR file management for web applications.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Well experienced in using JUnit for performing unit-testing framework.\nExtensive experience in testing on multiple operating systems including UNIX, Sun Solaris, and Windows. Experience in developing crystal reports.\nExpertise in using configuration management tool like CVS and GIT for version controlling.\nExpert in Various Agile methodologies like SCRUM, Test Driven Development, Incremental and Iteration methodology and Pair Programming as well as implementing Waterfall model.\nExperience programming in the JBOSS Enterprise SOA environment including JBOSS Workflow and Drools Business Rules engine.\nExperienced Implementing MicroServices. We had worked in an Enterprise Application where we had to implement microservices in order to separate the tasks and not to have dependency on other Parallel on-going tasks of same Application.\nParticipated in understanding of ExtJS technologies and development tasks\nExperience in using various Web and Application Servers like Apache Tomcat, IBM -Web Sphere process server. \nExperience in Bootstrap (responsive design), Backbone, and AngularJS frameworks\nGood Knowledge of using IDE Tools like Eclipse, NetBeans, JBuilder, Jasper, Rational Application Developer(RAD), Angular JS for Java/J2EE application development\nKnowledge and familiarity with programming of Java, SQL, XML, JavaScript, JavaScript, Camel, Flex, Spring and/or Hibernate.\nDeep knowledge in Angular 2. \nSound skill in Swing MVC architecture, design patterns, Collections Frameworks, Exceptions handling and multi-threading.\nA very good understanding of Groovy and Grails.\nCertification:"
+    }
+  ],
+  "education": [
+    {
+      "degree": "ba",
+      "context": "PROFESSIONAL SUMMARY: \n9+ years of experience in development and implementation of Web-based Client-Server applications using Java and J2EE technologies.\nWorking knowledge in multi-tiered d"
+    },
+    {
+      "degree": "Ba",
+      "context": "ity of Service Oriented Architecture (SOA).\nExpert in HTML5/CSS3 development and have experience in Backbone.js, Require.js, node.js, angular.js, Grunt js, Responsive design.\nExpertise in application de"
+    },
+    {
+      "degree": "B.\nGoo",
+      "context": "rtise in XML and related technologies like XSL, XSLT, XPATH and parsers like JAXP (SAX, DOM) and JAXB.\nGood knowledge on Big data technologies like Spark, Scala, Hadoop, Map-Reduce, HDFS, Hive, HBase, Zooke"
+    },
+    {
+      "degree": "Ba",
+      "context": "d JAXB.\nGood knowledge on Big data technologies like Spark, Scala, Hadoop, Map-Reduce, HDFS, Hive, HBase, Zookeeper, Kafka.\nExcellent Java development skills with core Java8, JDBC, Hibernate  and solid"
+    },
+    {
+      "degree": "ba",
+      "context": "and related technologies like XSL, XSLT and parsers like JAXP (SAX, DOM) and JAXB Experience in Database Design, Creation and management of Schemas, writing Stored Procedures, functions, Triggers, DDL,"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

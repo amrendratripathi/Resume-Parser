@@ -1,0 +1,70 @@
+{
+  "full_name": "Domains",
+  "email": null,
+  "phone": null,
+  "location": "Databases",
+  "skills": [
+    "REST",
+    "Excel",
+    "HTML",
+    "CSS",
+    "SOA",
+    "SQL",
+    "JavaScript",
+    "MySQL",
+    "Scrum",
+    "Oracle",
+    "Tableau",
+    "Salesforce",
+    "ETL",
+    "BI",
+    "API",
+    "Agile",
+    "JIRA",
+    "CRM"
+  ],
+  "experiences": [
+    {
+      "title": "Experienced in creating Test Plan, Test Scripts, Test Scenarios, Test cases, Requirement Traceability Matrix (RTM), User acceptance Testing (UAT), and familiar with software testing and Regression testing.",
+      "company": "Proficient in creating Screen Mockups and Walk-through sessions for Stakeholders and Project Team members.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Used Tableau to create executive dashboards and weekly/ monthly reports on status of key business measurements.\nCultivated experience in working with different web services such as HTML, WSDL, SOAP, REST, JSON. \nWrote SQL queries including DML and DDL commands like insert, delete, create and update.\nKnowledge in Wealth Management, Asset and Portfolio Management, Credit Risk Management and CCAR. \nImplemented the capabilities required to enable CCAR & reporting for Dodd Frank section 165 compliance.\nWorked with technology and application development teams to design or select solution that appropriately meet the business for large projects such as compliance with Dodd Frank Act.\nKnowledge of Financial reporting, Budgeting, Forecasting, Valuation and Portfolio Investment Strategies, \nCreative and aggressive self-starter with integrative thinking skills, capable of forming and maintaining positive and productive working relationships in internal, external, independent, and team environment."
+    },
+    {
+      "title": "Experienced in creating Test Plan, Test Scripts, Test Scenarios, Test cases, Requirement Traceability Matrix (RTM), User acceptance Testing (UAT), and familiar with software testing and Regression testing.",
+      "company": "Proficient in creating Screen Mockups and Walk-through sessions for Stakeholders and Project Team members.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Used Tableau to create executive dashboards and weekly/ monthly reports on status of key business measurements.\nCultivated experience in working with different web services such as HTML, WSDL, SOAP, REST, JSON. \nWrote SQL queries including DML and DDL commands like insert, delete, create and update.\nKnowledge in Wealth Management, Asset and Portfolio Management, Credit Risk Management and CCAR. \nImplemented the capabilities required to enable CCAR & reporting for Dodd Frank section 165 compliance.\nWorked with technology and application development teams to design or select solution that appropriately meet the business for large projects such as compliance with Dodd Frank Act.\nKnowledge of Financial reporting, Budgeting, Forecasting, Valuation and Portfolio Investment Strategies, \nCreative and aggressive self-starter with integrative thinking skills, capable of forming and maintaining positive and productive working relationships in internal, external, independent, and team environment."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Jawaharlal Nehru Technological University (JNTU), India\t\t\t\t\t\t         \nBachelor of Engineering\nPROFESSIONAL EXPERIENCE\nRaymond James, St. Petersburg, FL"
+    },
+    {
+      "degree": "ma",
+      "context": "tem Analyst \nRaymond James serves high net worth individuals and families with an integrated wealth management service including portfolio management, inheritance planning and tax advisory services. The"
+    },
+    {
+      "degree": "ma",
+      "context": "net worth individuals and families with an integrated wealth management service including portfolio management, inheritance planning and tax advisory services. The scope of project was moving their CRM"
+    },
+    {
+      "degree": "M. Int",
+      "context": "and tax advisory services. The scope of project was moving their CRM legacy system to Salesforce CRM. Integrating other data sources and using Salesforce.com workflow capabilities accelerated the new accou"
+    },
+    {
+      "degree": "ms",
+      "context": "elerated the new account opening process, increased sales staff productivity, and enabled our IT teams to accelerate the delivery of new applications.\nResponsibilities:"
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

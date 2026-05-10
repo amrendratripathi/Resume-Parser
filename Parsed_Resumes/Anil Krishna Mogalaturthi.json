@@ -1,0 +1,88 @@
+{
+  "full_name": "Anil Krishna Mogalaturthi",
+  "email": "Krish.java23@gmail.com",
+  "phone": "681-888-2999",
+  "location": "XSLT",
+  "skills": [
+    "Apache",
+    "Kubernetes",
+    "Java",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "React",
+    "Angular",
+    "Git",
+    "Microservices",
+    "REST",
+    "HTML",
+    "CSS",
+    "Docker",
+    "Scrum",
+    "Node.js",
+    "Spring",
+    "SOA",
+    "JPA",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "Unix",
+    "Express",
+    "MongoDB",
+    "SQL",
+    "NoSQL",
+    "Azure",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Ruby",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Technology expertise to support design and implementation work using ATG applications.",
+      "company": "Experience working with Front End Technologies like HTML, HTML5, DHTML, XPATH, XHTML, JSTL, JSP, AJAX, JavaScript, CSS, CSS3, XSLT, jQuery, AngularJS, Bootstrap, React JS, Node JS.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Strong working knowledge in dealing with Web services like SOAP and Restful Web Services.\nStrong knowledge in Service Oriented Architecture (SOA) and publishing Web Services that include several components like JAX-WS, Framework implementing by Axis2, Apache CXF.\nInvolved in development of SOAP web services using WSDL, JAXB, CXF, AXIS, JAX-WS and Restful web services using JAX-RS, CXF and JERSEY APIs.\nExperience in building Microservices with the help of Spring Boot and developed Spring based applications with very less configuration.\nGood knowledge in XML related technologies like XML, SOAP, WSDL, DTD, XSL, XHTML, XPATH, JAXB, JAXP and RSS.\nExpertise in writing test cases with JUnit and TestNG using Mockito.\nGood experience on Enterprise Java beans(EJB) like stateless Session EJB, MDB, Entity Beans.\nExtensive Experience in retrieving and manipulating data from backend using Database (Oracle, DB2, SQL Server, NOSQL(MongoDB), Sybase) SQL queries, PL/SQL- Stored Procedures, Functions, Sequences, Triggers, Views and Packages\nExperience with Continuous Integration, version control and build tools such as Ant, Maven, Jenkins, SVN (Sub Version), CVS for building and deploying applications.\nExpertise in different IDEs like Eclipse, My Eclipse, STS (Spring Tool Suite), RAD, TOAD, SQL.\nDeveloped, tested and deployed applications in UNIX, Linux and Windows Environments.\nExperience with various development methodologies such as Waterfall, Test Driven development (TDD), Behavioral Driven Development (BDD) and Agile (SCRUM).\nHands on experience with concurrency Multi-Threading and Collections frameworks.\nExperience in creating, maintaining and cleanup the containers on Docker.\nUsed Docker as a new level of simplicity to define and create applications or services by encapsulating them in containers. \nUsed Docker containers for eliminating a source of friction between development and operations. \nGood knowledge in Cloud computing infrastructure such as Amazon web Services (AWS). Worked on EC2 and S3, ELB.\nKnowledge on Docker to create Containers using Docker file and using Docker compose.\nExcellent skills in programming using wide variety of languages and ability to adapt new latest technologies & work in Multi-platform environment.\nHas the motivation to take independent responsibility and be a productive team member,\naccompanying a strong programming and analytical background.\nTECHNICAL SKILLS:\nPROFESSIONAL EXPERIENCE:\nSYSINTELLIINC, SANDIEGO, CA.\t\t\t\t\nFEBURARY 2016 – TILL DATE"
+    },
+    {
+      "title": "Technology expertise to support design and implementation work using ATG applications.",
+      "company": "Experience working with Front End Technologies like HTML, HTML5, DHTML, XPATH, XHTML, JSTL, JSP, AJAX, JavaScript, CSS, CSS3, XSLT, jQuery, AngularJS, Bootstrap, React JS, Node JS.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Strong working knowledge in dealing with Web services like SOAP and Restful Web Services.\nStrong knowledge in Service Oriented Architecture (SOA) and publishing Web Services that include several components like JAX-WS, Framework implementing by Axis2, Apache CXF.\nInvolved in development of SOAP web services using WSDL, JAXB, CXF, AXIS, JAX-WS and Restful web services using JAX-RS, CXF and JERSEY APIs.\nExperience in building Microservices with the help of Spring Boot and developed Spring based applications with very less configuration.\nGood knowledge in XML related technologies like XML, SOAP, WSDL, DTD, XSL, XHTML, XPATH, JAXB, JAXP and RSS.\nExpertise in writing test cases with JUnit and TestNG using Mockito.\nGood experience on Enterprise Java beans(EJB) like stateless Session EJB, MDB, Entity Beans.\nExtensive Experience in retrieving and manipulating data from backend using Database (Oracle, DB2, SQL Server, NOSQL(MongoDB), Sybase) SQL queries, PL/SQL- Stored Procedures, Functions, Sequences, Triggers, Views and Packages\nExperience with Continuous Integration, version control and build tools such as Ant, Maven, Jenkins, SVN (Sub Version), CVS for building and deploying applications.\nExpertise in different IDEs like Eclipse, My Eclipse, STS (Spring Tool Suite), RAD, TOAD, SQL.\nDeveloped, tested and deployed applications in UNIX, Linux and Windows Environments.\nExperience with various development methodologies such as Waterfall, Test Driven development (TDD), Behavioral Driven Development (BDD) and Agile (SCRUM).\nHands on experience with concurrency Multi-Threading and Collections frameworks.\nExperience in creating, maintaining and cleanup the containers on Docker.\nUsed Docker as a new level of simplicity to define and create applications or services by encapsulating them in containers. \nUsed Docker containers for eliminating a source of friction between development and operations. \nGood knowledge in Cloud computing infrastructure such as Amazon web Services (AWS). Worked on EC2 and S3, ELB.\nKnowledge on Docker to create Containers using Docker file and using Docker compose.\nExcellent skills in programming using wide variety of languages and ability to adapt new latest technologies & work in Multi-platform environment.\nHas the motivation to take independent responsibility and be a productive team member,\naccompanying a strong programming and analytical background.\nTECHNICAL SKILLS:\nPROFESSIONAL EXPERIENCE:\nSYSINTELLIINC, SANDIEGO, CA.\t\t\t\t\nFEBURARY 2016 – TILL DATE"
+    }
+  ],
+  "education": [
+    {
+      "degree": "BACHELOR",
+      "context": "BQUTIOUS COMPUTING,\nTRINITY COLLEGE DIUBLIN, DUBLIN-02, IRELAND.\t      \t        \nOCT 2011-DEC 2012.\nBACHELORS OF ENGINERRING IN ELECTRONICS AND COMPUTERS,"
+    },
+    {
+      "degree": "MASTER",
+      "context": "MASTERS IN COMPUTER SCIENCE.\nMARSHALL UNIVERISTY, HUNTINGTON, WEST VIRGINA.\t      \nJAN 2016-MAY 2017.\nMAST"
+    },
+    {
+      "degree": "MA",
+      "context": "MASTERS IN COMPUTER SCIENCE.\nMARSHALL UNIVERISTY, HUNTINGTON, WEST VIRGINA.\t      \nJAN 2016-MAY 2017.\nMASTERS IN MOBILE AND UBQUTIO"
+    },
+    {
+      "degree": "MA",
+      "context": "MASTERS IN COMPUTER SCIENCE.\nMARSHALL UNIVERISTY, HUNTINGTON, WEST VIRGINA.\t      \nJAN 2016-MAY 2017.\nMASTERS IN MOBILE AND UBQUTIOUS COMPUTING,\nTRINITY COLLEGE DIUBLIN, DUBLIN-02, IRELAND."
+    },
+    {
+      "degree": "MASTER",
+      "context": "STERS IN COMPUTER SCIENCE.\nMARSHALL UNIVERISTY, HUNTINGTON, WEST VIRGINA.\t      \nJAN 2016-MAY 2017.\nMASTERS IN MOBILE AND UBQUTIOUS COMPUTING,\nTRINITY COLLEGE DIUBLIN, DUBLIN-02, IRELAND.\t      \t        \nOC"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "Azure",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

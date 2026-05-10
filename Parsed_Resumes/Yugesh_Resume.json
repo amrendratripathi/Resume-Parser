@@ -1,0 +1,82 @@
+{
+  "full_name": "JQuery, Ajax",
+  "email": "yugeshm4@gmail.com",
+  "phone": "515-650-2459",
+  "location": "Yugesh",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "Angular",
+    "Git",
+    "REST",
+    "HTML",
+    "CSS",
+    "Docker",
+    "Scrum",
+    "Spring",
+    "SOA",
+    "JPA",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "Unix",
+    "MongoDB",
+    "SQL",
+    "NoSQL",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Design Patterns",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Developed web-based enterprise applications using Core Java, J2EE, Servlets, JSP, JSF, JDBC, Hibernate, Web Services (SOAP and REST), MVC Framework (Struts, Spring MVC) and SQL.",
+      "company": "Handled operations and maintenance support for AWS cloud resources which includes launching, maintaining and troubleshooting EC2 instances, S3buckets, Auto Scaling, Dynamo DB, AWS IAM, Elastic Load Balancers (ELB) and Relational Database Services (RDS).",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Excellent in deploying the applications in AWS as EC2 instances and create snapshots for the data that must be stored in AWS S3.\nHaving experience with Cloud Computing environment like Amazon Web Services (AWS), Docker Containers.\nExperienced first-hand practices for integrating Micro services into existing system architecture.\nExperienced in implementing Micro services, Service Oriented Architecture (SOA) with XML based Web Services (SOAP/UDDI/WSDL) using Top Down and Bottom Up approach. \nProficient in implementing various Java design patterns like MVC, Session Facade, Data Access Object (DAO), Factory, Singleton, Data Transfer Object, and Front Controller.\nExperience in application development using J2EE technologies like EJB, JPA, JTA, JMS, JNDI, JAX-WS and JAX-RS.\nExperience using persistence framework like Hibernate, JPA for mapping java classes with Database and using HQL (Hibernate Query Language).\nExpert in Core Java with strong understanding of Garbage Collector, Collections, Multithreading, Event Handling, Exception Handling and Generics.\nStrong working experience in XML, XSD, XSL/XSLT and DTD, parsers like DOM and SAX using JAXP API\nExperience in creating RESTful web services using Jersey, Spring framework and JAX-RS.\nExperience in design and development of robust and highly scalable web service platforms and API’s based on REST and SOAP for e-commerce applications using AXIS, WSDL, UDDI, XML, JAX-WS, JAX-RS, JAXB, JAX-RPC technologies and Jersey frameworks.\nStrong skills in RDBMS implementation and development using Oracle, IBM DB2 Database Servers and hands on experience with SQL, PL/SQL.\nExperienced in implementation of JMS in order to exchange information over reliable channel in an asynchronous way by using Active MQ, Rabbit MQ as a message queue.\nGood experience writing application deployment scripts using Shell Scripting. Worked on UNIX, LINUX to move the project into production environment. \nStrong SOA and Web Services like REST and SOAP experience.\nExpertise in testing with Log4j, JUnit using tools like JMeter.\nDomain knowledge and business expertise in Banking, finance, E-Commerce, Insurance.\nSubversion SVN, CVS, GIT and Visual Source Safe as versioning software tools. \nHands on experience in building tools like ANT, Maven, Gradle.\nInvolved in issue tracking and agile project management using JIRA.\nExperience in developing applications on Windows, UNIX and Linux platforms.\nHighly experience with Java complaint IDE’s like STS, Eclipse, Intellij and RAD. \nExcellent analytical and critical thinking, creative problem solving, quick learning, interpersonal and client interfacing skills.\nGood communication, presentation and interpersonal abilities and a participating group member."
+    },
+    {
+      "title": "Developed web-based enterprise applications using Core Java, J2EE, Servlets, JSP, JSF, JDBC, Hibernate, Web Services (SOAP and REST), MVC Framework (Struts, Spring MVC) and SQL.",
+      "company": "Handled operations and maintenance support for AWS cloud resources which includes launching, maintaining and troubleshooting EC2 instances, S3buckets, Auto Scaling, Dynamo DB, AWS IAM, Elastic Load Balancers (ELB) and Relational Database Services (RDS).",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Excellent in deploying the applications in AWS as EC2 instances and create snapshots for the data that must be stored in AWS S3.\nHaving experience with Cloud Computing environment like Amazon Web Services (AWS), Docker Containers.\nExperienced first-hand practices for integrating Micro services into existing system architecture.\nExperienced in implementing Micro services, Service Oriented Architecture (SOA) with XML based Web Services (SOAP/UDDI/WSDL) using Top Down and Bottom Up approach. \nProficient in implementing various Java design patterns like MVC, Session Facade, Data Access Object (DAO), Factory, Singleton, Data Transfer Object, and Front Controller.\nExperience in application development using J2EE technologies like EJB, JPA, JTA, JMS, JNDI, JAX-WS and JAX-RS.\nExperience using persistence framework like Hibernate, JPA for mapping java classes with Database and using HQL (Hibernate Query Language).\nExpert in Core Java with strong understanding of Garbage Collector, Collections, Multithreading, Event Handling, Exception Handling and Generics.\nStrong working experience in XML, XSD, XSL/XSLT and DTD, parsers like DOM and SAX using JAXP API\nExperience in creating RESTful web services using Jersey, Spring framework and JAX-RS.\nExperience in design and development of robust and highly scalable web service platforms and API’s based on REST and SOAP for e-commerce applications using AXIS, WSDL, UDDI, XML, JAX-WS, JAX-RS, JAXB, JAX-RPC technologies and Jersey frameworks.\nStrong skills in RDBMS implementation and development using Oracle, IBM DB2 Database Servers and hands on experience with SQL, PL/SQL.\nExperienced in implementation of JMS in order to exchange information over reliable channel in an asynchronous way by using Active MQ, Rabbit MQ as a message queue.\nGood experience writing application deployment scripts using Shell Scripting. Worked on UNIX, LINUX to move the project into production environment. \nStrong SOA and Web Services like REST and SOAP experience.\nExpertise in testing with Log4j, JUnit using tools like JMeter.\nDomain knowledge and business expertise in Banking, finance, E-Commerce, Insurance.\nSubversion SVN, CVS, GIT and Visual Source Safe as versioning software tools. \nHands on experience in building tools like ANT, Maven, Gradle.\nInvolved in issue tracking and agile project management using JIRA.\nExperience in developing applications on Windows, UNIX and Linux platforms.\nHighly experience with Java complaint IDE’s like STS, Eclipse, Intellij and RAD. \nExcellent analytical and critical thinking, creative problem solving, quick learning, interpersonal and client interfacing skills.\nGood communication, presentation and interpersonal abilities and a participating group member."
+    }
+  ],
+  "education": [
+    {
+      "degree": "ba",
+      "context": "ience in Java 1.8 Lambda expressions, filters, functional interfaces and Streams API.\nDeveloped web-based enterprise applications using Core Java, J2EE, Servlets, JSP, JSF, JDBC, Hibernate, Web Services"
+    },
+    {
+      "degree": "Ba",
+      "context": "aining and troubleshooting EC2 instances, S3buckets, Auto Scaling, Dynamo DB, AWS IAM, Elastic Load Balancers (ELB) and Relational Database Services (RDS).\nExcellent in deploying the applications in AWS"
+    },
+    {
+      "degree": "ba",
+      "context": "ances, S3buckets, Auto Scaling, Dynamo DB, AWS IAM, Elastic Load Balancers (ELB) and Relational Database Services (RDS).\nExcellent in deploying the applications in AWS as EC2 instances and create snapsh"
+    },
+    {
+      "degree": "ba",
+      "context": "hitecture.\nExperienced in implementing Micro services, Service Oriented Architecture (SOA) with XML based Web Services (SOAP/UDDI/WSDL) using Top Down and Bottom Up approach. \nProficient in implementing"
+    },
+    {
+      "degree": "ba",
+      "context": "AX-RS.\nExperience using persistence framework like Hibernate, JPA for mapping java classes with Database and using HQL (Hibernate Query Language).\nExpert in Core Java with strong understanding of Garbag"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

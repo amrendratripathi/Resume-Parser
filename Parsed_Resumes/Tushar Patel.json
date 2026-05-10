@@ -1,0 +1,68 @@
+{
+  "full_name": "Java",
+  "email": null,
+  "phone": null,
+  "location": "Background",
+  "skills": [
+    "Project Summaries",
+    "Education and Trainings",
+    "Equivalent to BS in Computer Science.",
+    "BE in Electronics and Communications Engineering",
+    "L. D. College of Engg. – Ahmedabad",
+    "1997",
+    "In",
+    "house training of web services deployment on tomcat using IBM wstk",
+    "UML",
+    "RUP",
+    "Object modeling using Rational Rose",
+    "GoF Patterns",
+    "Professional training on BEA Weblogic 6.0 architecture and administration.",
+    "house training on Sybase",
+    "Informix databases.",
+    "house training on ASP IIS",
+    "NES",
+    "Apache",
+    "Tomcat",
+    "ANT",
+    "Microsoft PWS",
+    "Professional training on Oracle 7.3",
+    "Developer 2000 and Visual Basic 5",
+    "Professional training on IBM Mainframe on simulated environment"
+  ],
+  "experiences": [
+    {
+      "title": "Solid knowledge of Business Intelligence and Data Warehouse concepts.",
+      "company": "Experience developing iOS and android applications.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Strong Experience working on B2B and B2C Ecommerce projects.\nExperience working Agile (XP, SCRUM) and RUP methodologies.\nStrong experience working with Customers and writing Requirements/Use Case/Design/Test Case documents and Use Case/Collaboration/Sequence/Class diagrams.\nSolid experience designing database in Oracle and SQL Server and writing Stored procedures and Triggers using PL/SQL\nStrong analytical, communication and interpersonal Skills.\nMeticulous attention to detail and outstanding customer service skills.\nCertifications Achieved:\nTechnical skills\nProject Summaries \nEducation and Trainings\nEquivalent to BS in Computer Science.   \nBE in Electronics and Communications Engineering, \nL. D. College of Engg. – Ahmedabad, 1997\nIn-house training of web services deployment on tomcat using IBM wstk, UML, RUP, Object modeling using Rational Rose, GoF Patterns, and multi agent artificial intelligent technology using ontology editor from MagentA\nProfessional training on BEA Weblogic 6.0 architecture and administration.\nIn-house training on Sybase, Informix databases.\nIn-house training on ASP IIS, NES, Apache, Tomcat, ANT, Microsoft PWS \nProfessional training on Oracle 7.3, Developer 2000 and Visual Basic 5\nProfessional training on IBM Mainframe on simulated environment"
+    }
+  ],
+  "education": [
+    {
+      "degree": "BS",
+      "context": "Equivalent to BS in Computer Science.   \nBE in Electronics and Communications Engineering, \nL. D. College of Engg. –"
+    },
+    {
+      "degree": "ba",
+      "context": "puter Science.   \nBE in Electronics and Communications Engineering, \nL. D. College of Engg. – Ahmedabad, 1997\nIn-house training of web services deployment on tomcat using IBM wstk, UML, RUP, Object mode"
+    },
+    {
+      "degree": "ba",
+      "context": "A\nProfessional training on BEA Weblogic 6.0 architecture and administration.\nIn-house training on Sybase, Informix databases.\nIn-house training on ASP IIS, NES, Apache, Tomcat, ANT, Microsoft PWS"
+    },
+    {
+      "degree": "ba",
+      "context": "ning on BEA Weblogic 6.0 architecture and administration.\nIn-house training on Sybase, Informix databases.\nIn-house training on ASP IIS, NES, Apache, Tomcat, ANT, Microsoft PWS"
+    },
+    {
+      "degree": "Ma",
+      "context": "al Rose, GoF Patterns, and multi agent artificial intelligent technology using ontology editor from MagentA\nProfessional training on BEA Weblogic 6.0 architecture and administration.\nIn-house training o"
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

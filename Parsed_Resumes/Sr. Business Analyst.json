@@ -1,0 +1,60 @@
+{
+  "full_name": "MS Visio",
+  "email": "kr.reshma023@gmail.com",
+  "phone": "908-791-5644",
+  "location": "Jersey City",
+  "skills": [
+    "Excel",
+    "SQL",
+    "Java",
+    "Windows",
+    "Scrum",
+    "Agile",
+    "JIRA",
+    "ETL"
+  ],
+  "experiences": [
+    {
+      "title": "Ability to prepare RTM (Requirements Traceability Matrix) and requirements analysis & design.",
+      "company": "Proficient in using UML for Business Process Modeling, Use Cases, Activity Diagrams, Sequence Diagrams, Data Flow Diagrams, Collaboration Diagrams and Class Diagrams, and document them using MS Visio.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Hands-on in conducting JAD sessions and interviews with Subject Matter Experts (SMEs) and Data Stewards to understand the business process, business rules, and data requirements.\nConducted Scope Analysis, Stakeholder Analysis, GAP Analysis, and Traceability Matrix, and used MS Visio for Business Process Modeling adopting UML standards.\nHighly skilled in transforming the needs of Business Users and Stakeholders to the Functional/Technical Requirements.\nExpert level experience in Derivative SWAP’S Post Trading and PreTrading activity monitoring and reporting exceptions for Dodd Frank Rules and Volcker Controls.\nAnalyzed and defined business processes both “AS-IS” and “TO-BE”.\nWorking knowledge in creating Test Plans and Test Cases to ensure Quality Assurance and to test all the business requirements.\nCoordinated with Analysts, Managers, Developers and Testers for complex projects during the SDLC.\nWorked with the project team to determine appropriate Test/Deployment Plans, and supported the product launch."
+    },
+    {
+      "title": "Ability to prepare RTM (Requirements Traceability Matrix) and requirements analysis & design.",
+      "company": "Proficient in using UML for Business Process Modeling, Use Cases, Activity Diagrams, Sequence Diagrams, Data Flow Diagrams, Collaboration Diagrams and Class Diagrams, and document them using MS Visio.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Hands-on in conducting JAD sessions and interviews with Subject Matter Experts (SMEs) and Data Stewards to understand the business process, business rules, and data requirements.\nConducted Scope Analysis, Stakeholder Analysis, GAP Analysis, and Traceability Matrix, and used MS Visio for Business Process Modeling adopting UML standards.\nHighly skilled in transforming the needs of Business Users and Stakeholders to the Functional/Technical Requirements.\nExpert level experience in Derivative SWAP’S Post Trading and PreTrading activity monitoring and reporting exceptions for Dodd Frank Rules and Volcker Controls.\nAnalyzed and defined business processes both “AS-IS” and “TO-BE”.\nWorking knowledge in creating Test Plans and Test Cases to ensure Quality Assurance and to test all the business requirements.\nCoordinated with Analysts, Managers, Developers and Testers for complex projects during the SDLC.\nWorked with the project team to determine appropriate Test/Deployment Plans, and supported the product launch."
+    }
+  ],
+  "education": [
+    {
+      "degree": "ba",
+      "context": "January 2016 – Present\nThe project was based on updating the Risk Management System which is responsible for daily publishing of risk metrics"
+    },
+    {
+      "degree": "Ba",
+      "context": "sible for daily publishing of risk metrics which cover a wide range of systems (Trades & Positions, Balances, Counterparty Exposure, etc.) for Compliance, Regulatory and Business reasons. The global ris"
+    },
+    {
+      "degree": "ba",
+      "context": "ons, Balances, Counterparty Exposure, etc.) for Compliance, Regulatory and Business reasons. The global risk team comprises of business/technology partners that work on different aspects of these system"
+    },
+    {
+      "degree": "ba",
+      "context": "fferent aspects of these systems to ensure accurate and timely reporting of risk metrics across the bank.\nManaged business requirements for the project to move the credit reporting batch to publish coun"
+    },
+    {
+      "degree": "ba",
+      "context": "metrics across the bank.\nManaged business requirements for the project to move the credit reporting batch to publish counterparty exposure limits earlier as a part of an FSA compliance requirement.\nAssi"
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

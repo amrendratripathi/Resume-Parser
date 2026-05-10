@@ -1,0 +1,63 @@
+{
+  "full_name": "Avanthi Katta\nSr",
+  "email": "sam@vishconsultingservices.com",
+  "phone": "916-282-9259",
+  "location": "Clearquest",
+  "skills": [
+    "Unix",
+    "Excel",
+    "Mac",
+    "HTML",
+    "SQL",
+    "Java",
+    "Windows",
+    "Oracle",
+    "Salesforce",
+    "Agile",
+    "Linux",
+    "JIRA",
+    "ETL"
+  ],
+  "experiences": [
+    {
+      "title": "Organized Joint Application Development (JAD), workshops and interview sessions.",
+      "company": "Expertise in Documentation and Review of Software and Business/Technical Requirement Documents.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Managed complex business initiatives to balance requirements for functionality, efficiency and quality. \nExcellent knowledge of Health Insurance Portability and Accountability Act (HIPAA) transaction, code set rules such as EDI 837,270,271,276,277,834,835, NCPDP and ICD9-ICD10.\nExperienced with Rational tools like ReqPro, Clearquest, Clear Case, Rational soda, Rational Rose.\nExperienced working in Obama care, Medicare and Medicaid projects.\nExceptional Documentation Skills for writing Use Cases and Functional Requirement Documents.\nDesign and review of various documents including the Software Requirement Specifications (SRS), Business Requirements Document (BRD), Use Case Specifications, Functional Specifications (FSD), Systems Design Specification (SDS), Requirement Traceability Matrix (RTM) and testing documents.\nStrong experience with MS Visio for creating visual representation of Software/Data Architecture, Use Case diagrams (specially in an Agile environment), Sequence diagrams, Class diagrams, Business Process Flows and basic flowcharts. \nExtensive experience in configuring data mapping of files using Edifacs Specbuilder.\nThrough knowledge of various phases of Edifacs Specbuilder- Analyzer and Mapper.\nConducted JAD Sessions to develop an architectural solution that the application meets the business requirements, resolve open issues, and change requests. \nGood Knowledge of Test Plan, Test Scripts and Test Cases for Functional, System, Integration, UAT, and Regression Testing based on the Design Document for the Functional, Security, and Performance Testing. \nExcellent written and verbal communication. \nConsistently demonstrated ability to achieve tight deadlines."
+    },
+    {
+      "title": "Organized Joint Application Development (JAD), workshops and interview sessions.",
+      "company": "Expertise in Documentation and Review of Software and Business/Technical Requirement Documents.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Managed complex business initiatives to balance requirements for functionality, efficiency and quality. \nExcellent knowledge of Health Insurance Portability and Accountability Act (HIPAA) transaction, code set rules such as EDI 837,270,271,276,277,834,835, NCPDP and ICD9-ICD10.\nExperienced with Rational tools like ReqPro, Clearquest, Clear Case, Rational soda, Rational Rose.\nExperienced working in Obama care, Medicare and Medicaid projects.\nExceptional Documentation Skills for writing Use Cases and Functional Requirement Documents.\nDesign and review of various documents including the Software Requirement Specifications (SRS), Business Requirements Document (BRD), Use Case Specifications, Functional Specifications (FSD), Systems Design Specification (SDS), Requirement Traceability Matrix (RTM) and testing documents.\nStrong experience with MS Visio for creating visual representation of Software/Data Architecture, Use Case diagrams (specially in an Agile environment), Sequence diagrams, Class diagrams, Business Process Flows and basic flowcharts. \nExtensive experience in configuring data mapping of files using Edifacs Specbuilder.\nThrough knowledge of various phases of Edifacs Specbuilder- Analyzer and Mapper.\nConducted JAD Sessions to develop an architectural solution that the application meets the business requirements, resolve open issues, and change requests. \nGood Knowledge of Test Plan, Test Scripts and Test Cases for Functional, System, Integration, UAT, and Regression Testing based on the Design Document for the Functional, Security, and Performance Testing. \nExcellent written and verbal communication. \nConsistently demonstrated ability to achieve tight deadlines."
+    }
+  ],
+  "education": [
+    {
+      "degree": "ba",
+      "context": "of Software and Business/Technical Requirement Documents. \nManaged complex business initiatives to balance requirements for functionality, efficiency and quality. \nExcellent knowledge of Health Insuran"
+    },
+    {
+      "degree": "ba",
+      "context": "al tools like ReqPro, Clearquest, Clear Case, Rational soda, Rational Rose.\nExperienced working in Obama care, Medicare and Medicaid projects.\nExceptional Documentation Skills for writing Use Cases and"
+    },
+    {
+      "degree": "ba",
+      "context": "(specially in an Agile environment), Sequence diagrams, Class diagrams, Business Process Flows and basic flowcharts. \nExtensive experience in configuring data mapping of files using Edifacs Specbuilder"
+    },
+    {
+      "degree": "ba",
+      "context": "Plan, Test Scripts and Test Cases for Functional, System, Integration, UAT, and Regression Testing based on the Design Document for the Functional, Security, and Performance Testing. \nExcellent written"
+    },
+    {
+      "degree": "ba",
+      "context": "he Design Document for the Functional, Security, and Performance Testing. \nExcellent written and verbal communication. \nConsistently demonstrated ability to achieve tight deadlines. \nAREAS OF EXPERTISE"
+    }
+  ],
+  "certifications": [],
+  "total_experience_years": null
+}

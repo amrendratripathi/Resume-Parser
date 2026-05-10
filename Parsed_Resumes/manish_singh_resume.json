@@ -1,0 +1,52 @@
+{
+  "full_name": "Manish Singh",
+  "email": "msingh.bsa12@gmail.com",
+  "phone": "503-922-3601",
+  "location": "Tableau",
+  "skills": [
+    "Unix",
+    "Excel",
+    "HTML",
+    "CSS",
+    "SQL",
+    "Java",
+    "Go",
+    "Windows",
+    "Tableau",
+    "Scrum",
+    "Oracle",
+    "BI",
+    "OOP",
+    "Agile",
+    "Linux",
+    "JIRA",
+    "ETL"
+  ],
+  "experiences": [],
+  "education": [
+    {
+      "degree": "BA",
+      "context": "MBA from North Dakota State University- ND, USA- 2011\nB.Tech. (Engineering) from Indian Institute of Te"
+    },
+    {
+      "degree": "B.Tech",
+      "context": "MBA from North Dakota State University- ND, USA- 2011\nB.Tech. (Engineering) from Indian Institute of Technology- Roorkee (IIT-R), UT, India- 2003\nEPIC Certifica"
+    },
+    {
+      "degree": "ba",
+      "context": ", SharePoint, Visio), HP Suite (ALM Quality Center, Caliber RM, Octane), Edifecs, Facets, Adobe Acrobat, SQL Dev, Toad, Snagit, Informatica, Oracle ODI, SSIS, JIRA, ServiceNow, LifeRay, EXP Macess, VDR,"
+    },
+    {
+      "degree": "MBA",
+      "context": "MBA from North Dakota State University- ND, USA- 2011\nB.Tech. (Engineering) from Indian Institute of Te"
+    },
+    {
+      "degree": "ms",
+      "context": "ng) from Indian Institute of Technology- Roorkee (IIT-R), UT, India- 2003\nEPIC Certification in Claims and Contract\nEPIC Certification in Tapestry Core\nBUSINESS & TECHNICAL SKILLS\nSoftware Tools: \tRatio"
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": 12
+}

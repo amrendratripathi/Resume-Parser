@@ -1,0 +1,43 @@
+{
+  "full_name": "Product Demos",
+  "email": "adhigopalam@gmail.com",
+  "phone": "281-212-3592",
+  "location": "Pittsburgh",
+  "skills": [
+    "Excel",
+    "SAP",
+    "Confluence",
+    "Java",
+    "Windows",
+    "Scrum",
+    "Oracle",
+    "Salesforce",
+    "Agile",
+    "JIRA",
+    "CRM"
+  ],
+  "experiences": [],
+  "education": [
+    {
+      "degree": "BA",
+      "context": "MBA from Vinayaka Mission, Salem, Tamilnadu, India.\nPursuing MS in Security Systems from Southern New H"
+    },
+    {
+      "degree": "MBA",
+      "context": "MBA from Vinayaka Mission, Salem, Tamilnadu, India.\nPursuing MS in Security Systems from Southern New H"
+    },
+    {
+      "degree": "MS",
+      "context": "MBA from Vinayaka Mission, Salem, Tamilnadu, India.\nPursuing MS in Security Systems from Southern New Hampshire University, US"
+    },
+    {
+      "degree": "ms",
+      "context": "MBA from Vinayaka Mission, Salem, Tamilnadu, India.\nPursuing MS in Security Systems from Southern New Hampshire University, US"
+    }
+  ],
+  "certifications": [
+    "SCRUM",
+    "SAP"
+  ],
+  "total_experience_years": 12
+}

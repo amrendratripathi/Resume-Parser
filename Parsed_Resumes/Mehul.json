@@ -1,0 +1,63 @@
+{
+  "full_name": "Workflows",
+  "email": "Panchalprofessional@gmail.com",
+  "phone": "646-610-9085",
+  "location": "New York City",
+  "skills": [
+    "REST",
+    "Excel",
+    "SQL",
+    "Windows",
+    "MySQL",
+    "Scrum",
+    "Oracle",
+    "BI",
+    "Agile",
+    "JIRA",
+    "ETL"
+  ],
+  "experiences": [
+    {
+      "title": "Understanding, and transmitting the business requirements of the project into application functionality and detailed test plans.",
+      "company": "Skilled in Eliciting User Requirements, translating them into data, functional, quality, and usability requirements.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experienced in requirements management, controlling change and preparing RTM (Requirement Traceability Matrix).\nExtensively worked on Business Process Models with understanding of Business Process Modeling Notations (BPMN). Created new models and updated the existing models. Used tools like Rational Rose, MS Visio.\nStrong experience in preparing Business Requirements Document (BRD), Use Case Specifications, Functional Specifications.\nWell acquainted with Workflows and (UML) (Unified Modeling Language) diagrams such as, Use case diagrams, activity diagrams and Sequence diagrams.\nActively used Joint Requirement Planning (JRP), Joint Application Development (JAD) and Rapid Application Development (RAD) sessions for requirements gathering and brainstorming ideas.\nProven track record in analysis and evaluation of Information Systems issues, analytical problem solving, decision-making and technical writing.\nResearched on Best Industry Practices and explained the Business Users of the benefits and costs associated in implementing the same.\nExperience in end-to-end testing, UAT (User Acceptance Test) and user training for customers.\nFamiliar with SOX compliance standards. Exposure to QA Principles like CMM levels and Six Sigma.\nMulti-Tasking and Organizational Aptitudes, with proven experience in Development and Implementation of Strategies.\nHighly disciplined and yet flexible approach to software development. A sound understanding of the balance that must exist between customer satisfaction and technical excellence. Proficient at all levels and stages of the software development cycle, from conception to production and maintenance.\nSelf-motivated and objective driven, with the philosophy that “change is the only constant”. Expert in the development of adaptable software infrastructures and frameworks designed to support transformations and growth.\nExcellent communication and interpersonal skills, capable of communicating with highly technical engineering teams. Exceptional mediator between external and internal customers, capable of interpreting their needs and positions to ensure the coherence and success of the projects Proficient with tools such as MS Office, Visual Source Safe, CVS.\nStrong Analytical and Problem Solving skills."
+    },
+    {
+      "title": "Understanding, and transmitting the business requirements of the project into application functionality and detailed test plans.",
+      "company": "Skilled in Eliciting User Requirements, translating them into data, functional, quality, and usability requirements.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experienced in requirements management, controlling change and preparing RTM (Requirement Traceability Matrix).\nExtensively worked on Business Process Models with understanding of Business Process Modeling Notations (BPMN). Created new models and updated the existing models. Used tools like Rational Rose, MS Visio.\nStrong experience in preparing Business Requirements Document (BRD), Use Case Specifications, Functional Specifications.\nWell acquainted with Workflows and (UML) (Unified Modeling Language) diagrams such as, Use case diagrams, activity diagrams and Sequence diagrams.\nActively used Joint Requirement Planning (JRP), Joint Application Development (JAD) and Rapid Application Development (RAD) sessions for requirements gathering and brainstorming ideas.\nProven track record in analysis and evaluation of Information Systems issues, analytical problem solving, decision-making and technical writing.\nResearched on Best Industry Practices and explained the Business Users of the benefits and costs associated in implementing the same.\nExperience in end-to-end testing, UAT (User Acceptance Test) and user training for customers.\nFamiliar with SOX compliance standards. Exposure to QA Principles like CMM levels and Six Sigma.\nMulti-Tasking and Organizational Aptitudes, with proven experience in Development and Implementation of Strategies.\nHighly disciplined and yet flexible approach to software development. A sound understanding of the balance that must exist between customer satisfaction and technical excellence. Proficient at all levels and stages of the software development cycle, from conception to production and maintenance.\nSelf-motivated and objective driven, with the philosophy that “change is the only constant”. Expert in the development of adaptable software infrastructures and frameworks designed to support transformations and growth.\nExcellent communication and interpersonal skills, capable of communicating with highly technical engineering teams. Exceptional mediator between external and internal customers, capable of interpreting their needs and positions to ensure the coherence and success of the projects Proficient with tools such as MS Office, Visual Source Safe, CVS.\nStrong Analytical and Problem Solving skills."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "nal SCRUM Master (PSM) in agile methodology (2017)\nScrum.org\nMasters in Science \nSandiego State, CA\nBachelors in Science \nJNTU University Hyderabad, India"
+    },
+    {
+      "degree": "ba",
+      "context": "(2017)\nScrum.org\nMasters in Science \nSandiego State, CA\nBachelors in Science \nJNTU University Hyderabad, India"
+    },
+    {
+      "degree": "Master",
+      "context": "Professional SCRUM Master (PSM) in agile methodology (2017)\nScrum.org\nMasters in Science \nSandiego State, CA\nBachelors in Sci"
+    },
+    {
+      "degree": "m.org",
+      "context": "Professional SCRUM Master (PSM) in agile methodology (2017)\nScrum.org\nMasters in Science \nSandiego State, CA\nBachelors in Science \nJNTU University Hyderabad, India"
+    },
+    {
+      "degree": "Master",
+      "context": "Professional SCRUM Master (PSM) in agile methodology (2017)\nScrum.org\nMasters in Science \nSandiego State, CA\nBachelors in Science \nJNTU University Hyderabad, India"
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

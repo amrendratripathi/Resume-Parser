@@ -1,0 +1,45 @@
+{
+  "full_name": "Reddemma Lankipalle\nSoftware Test Engineer - Crozer-Keystone Health System\nNorristown",
+  "email": "reddemmaqa2_hr3@indeedemail.com",
+  "phone": "484-686-2294",
+  "location": "Client",
+  "skills": [
+    "TESTING",
+    "SQL",
+    "JAVA",
+    "HTML",
+    "ORACLE"
+  ],
+  "experiences": [
+    {
+      "title": "Extensive experience in designing Test Cases, Test Scenarios, Test Scripts and Test reports of manual and automated tests.",
+      "company": "Extensive experience in coordinating testing effort, responsible for test deliverables, status reporting to management and issue escalations.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experienced in complete Software Development Life Cycle (SDLC), Software Testing Life Cycle (STLC) and Bug Life Cycles\nExpertise on Black-Box testing techniques like BVA and ECP.\nExperienced in creating Requirement Traceability Matrix (RTM) to ensure comprehensive test coverage of requirements.\nExperienced in creating Test Summary Report for each sprint.\nInvolved in Testing in Agile Development Environment using TDD and ATDD approach.\nExperience in effectively coordinating with development team for any clarification on defects or reproducing the defects.\nExperienced in UI Automation Testing for Android/iOS Mobile Application using Appium.\nDeveloped Appium Scripts for Native Android/iOS Apps using Java.\nActively involved in peer review meetings, requirement analysis, defect reviews with the development team and training the team members\nWorking experience with defect tracking tools like Jira, Quality Center (QC) and Microsoft Test Manager (MTM).\nGood experience in database testing (SQL Server/Oracle) and SQL queries.\nExperience in web applications testing with Selenium IDE, Selenium RC, Selenium Grid and Selenium Web Driver, JUnit and TestNG, Maven, ANT, Jenkins.\nDeveloped framework using Cucumber, Junit, TestNG, Page Object Model, and Page Factory\nDeveloped BDD tests using Cucumber by writing behavior and step definitions & developed required Selenium support code in JAVA for Cucumber.\nGood experience in testing both SOAP and REST services using SOAP UI and Tested both XML and JSON formats.\nExcellent experience with source version control tools such as Subversion (SVN), TFS & Git.\nPerformed Automated Database testing using Selenium Web Driver and Microsoft JDBC API.\nExperience in doing performance testing of service using Headless Browser and JMeter.\nExcellent experience with Protractor, Java scripts to automate Angular JS application.\nExtensive experience in Functional Automation Testing tool Quick Test Professional ( QTP )\nExperienced in Test coordination between Onsite and Offshore team.\nWorked collaboratively and cross-functionally as part of a team as well as an independently.\nAbility to interact with end users, also quick learner and team player with good communication skills.\nExcellent analytical and problem solving skills with the ability to troubleshoot and strong oral and written communication skills."
+    },
+    {
+      "title": "Extensive experience in designing Test Cases, Test Scenarios, Test Scripts and Test reports of manual and automated tests.",
+      "company": "Extensive experience in coordinating testing effort, responsible for test deliverables, status reporting to management and issue escalations.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experienced in complete Software Development Life Cycle (SDLC), Software Testing Life Cycle (STLC) and Bug Life Cycles\nExpertise on Black-Box testing techniques like BVA and ECP.\nExperienced in creating Requirement Traceability Matrix (RTM) to ensure comprehensive test coverage of requirements.\nExperienced in creating Test Summary Report for each sprint.\nInvolved in Testing in Agile Development Environment using TDD and ATDD approach.\nExperience in effectively coordinating with development team for any clarification on defects or reproducing the defects.\nExperienced in UI Automation Testing for Android/iOS Mobile Application using Appium.\nDeveloped Appium Scripts for Native Android/iOS Apps using Java.\nActively involved in peer review meetings, requirement analysis, defect reviews with the development team and training the team members\nWorking experience with defect tracking tools like Jira, Quality Center (QC) and Microsoft Test Manager (MTM).\nGood experience in database testing (SQL Server/Oracle) and SQL queries.\nExperience in web applications testing with Selenium IDE, Selenium RC, Selenium Grid and Selenium Web Driver, JUnit and TestNG, Maven, ANT, Jenkins.\nDeveloped framework using Cucumber, Junit, TestNG, Page Object Model, and Page Factory\nDeveloped BDD tests using Cucumber by writing behavior and step definitions & developed required Selenium support code in JAVA for Cucumber.\nGood experience in testing both SOAP and REST services using SOAP UI and Tested both XML and JSON formats.\nExcellent experience with source version control tools such as Subversion (SVN), TFS & Git.\nPerformed Automated Database testing using Selenium Web Driver and Microsoft JDBC API.\nExperience in doing performance testing of service using Headless Browser and JMeter.\nExcellent experience with Protractor, Java scripts to automate Angular JS application.\nExtensive experience in Functional Automation Testing tool Quick Test Professional ( QTP )\nExperienced in Test coordination between Onsite and Offshore team.\nWorked collaboratively and cross-functionally as part of a team as well as an independently.\nAbility to interact with end users, also quick learner and team player with good communication skills.\nExcellent analytical and problem solving skills with the ability to troubleshoot and strong oral and written communication skills."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelors of Technology in Technology\nSVU University\n2007\nSKILLS\nTESTING, SQL, JAVA, HTML, ORACLE\nADDITIONAL"
+    },
+    {
+      "degree": "MA",
+      "context": "echnology in Technology\nSVU University\n2007\nSKILLS\nTESTING, SQL, JAVA, HTML, ORACLE\nADDITIONAL INFORMATION\nTECHNICAL SKILLS"
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

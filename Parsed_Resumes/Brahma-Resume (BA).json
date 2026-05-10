@@ -1,0 +1,71 @@
+{
+  "full_name": "MS Visio",
+  "email": "sam@vishconsultingservices.com",
+  "phone": "916-282-9259",
+  "location": "Client",
+  "skills": [
+    "REST",
+    "Unix",
+    "Excel",
+    "SAP",
+    "HTML",
+    "Confluence",
+    "Power BI",
+    "SQL",
+    "Java",
+    "Python",
+    "AWS",
+    "Windows",
+    "Tableau",
+    "Oracle",
+    "BI",
+    "Agile",
+    "JIRA",
+    "CRM"
+  ],
+  "experiences": [
+    {
+      "title": "Extensive experience in performing GAP analysis, SWOT analysis, Cost benefit analysis, Risk analysis.",
+      "company": "Hands on experience in analyzing and documenting Business Requirements Documents (BRD), Functional Requirements Documents, Use Cases and Requirements Traceability Matrix (RTM).",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Broad knowledge on Waterfall, RUP and Agile methodologies.\nIncomparable analytical skills in understanding the business process, understanding the functional requirements and translating them to system requirement specifications (SRS).\nInformation and understanding in conducting Joint Application Development (JAD) and Rapid Application Development (RAD) sessions. Conducted Requirement Gathering Sessions and interviewed Subject Matter Experts, gathered detailed functionality aspects of business process and updated the information to the requirements in an easily comprehensible format.\nBroad experience in creating business process flow diagrams, UML (Unified Modeling Language) tools to create Activity, Sequence and Collaboration diagrams.\nRobust experience in writing SQL queries for Data Analysis and QA report testing.\nBusiness Analysis, Supporting Strategy management, Client relations, Business modeling, CRM & Workflow, Test planning MS Office, MS Project, MS Visio, MS Excel.\nDevelop workflows that demonstrate current and proposed business requirements.\nKnowledge and expertise in system design and development required for business process.\nAptitude to construct process models including data dictionaries and volume estimates.\nExperienced in creating Data models, Data designs, data Integration and writing complex SQL queries.\nUnderstanding service objectives and capturing business requirements through active listening & questioning techniques.\nKeeping abreast of new legislation, company strategy and policy and being able to identify its impact on business projects.\nExperience in creating User Manuals and providing training to users.\nInventive and Aggressive person capable of forming and maintaining positive and productive team environments with integrative thinking skills.\nExceptional Problem Solving and Sound Decision Making capabilities, along with the ability to resolve difficult situations.\nCapable to prepare written proposals, requirements specifications, invitations to tender and solution specifications.\nAble to identify business & systems process improvements from Big Picture to detail level."
+    },
+    {
+      "title": "Extensive experience in performing GAP analysis, SWOT analysis, Cost benefit analysis, Risk analysis.",
+      "company": "Hands on experience in analyzing and documenting Business Requirements Documents (BRD), Functional Requirements Documents, Use Cases and Requirements Traceability Matrix (RTM).",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Broad knowledge on Waterfall, RUP and Agile methodologies.\nIncomparable analytical skills in understanding the business process, understanding the functional requirements and translating them to system requirement specifications (SRS).\nInformation and understanding in conducting Joint Application Development (JAD) and Rapid Application Development (RAD) sessions. Conducted Requirement Gathering Sessions and interviewed Subject Matter Experts, gathered detailed functionality aspects of business process and updated the information to the requirements in an easily comprehensible format.\nBroad experience in creating business process flow diagrams, UML (Unified Modeling Language) tools to create Activity, Sequence and Collaboration diagrams.\nRobust experience in writing SQL queries for Data Analysis and QA report testing.\nBusiness Analysis, Supporting Strategy management, Client relations, Business modeling, CRM & Workflow, Test planning MS Office, MS Project, MS Visio, MS Excel.\nDevelop workflows that demonstrate current and proposed business requirements.\nKnowledge and expertise in system design and development required for business process.\nAptitude to construct process models including data dictionaries and volume estimates.\nExperienced in creating Data models, Data designs, data Integration and writing complex SQL queries.\nUnderstanding service objectives and capturing business requirements through active listening & questioning techniques.\nKeeping abreast of new legislation, company strategy and policy and being able to identify its impact on business projects.\nExperience in creating User Manuals and providing training to users.\nInventive and Aggressive person capable of forming and maintaining positive and productive team environments with integrative thinking skills.\nExceptional Problem Solving and Sound Decision Making capabilities, along with the ability to resolve difficult situations.\nCapable to prepare written proposals, requirements specifications, invitations to tender and solution specifications.\nAble to identify business & systems process improvements from Big Picture to detail level."
+    }
+  ],
+  "education": [
+    {
+      "degree": "ba",
+      "context": "HCPC, ICD  9 code sets from Data Flat files to support configured benefit plan building.\nManaged global administration and support of the Documented based Regulatory Electronic Document Information Syst"
+    },
+    {
+      "degree": "ba",
+      "context": "pport configured benefit plan building.\nManaged global administration and support of the Documented based Regulatory Electronic Document Information System (EDMS).\nFacilitated Electronic Data Interchang"
+    },
+    {
+      "degree": "ba",
+      "context": "defined in test results logged in RQM.\nDeveloped Test Cases to test the functionality of the system based on the test conditions.\nExtensively used Rational Quality Manager to monitor the progress of ass"
+    },
+    {
+      "degree": "Ba",
+      "context": "ucted user interviews, gathered requirements, analyzed and documented business requirements in BRD \nBalanced competing project constraints such as scope, quality, schedule, budget, resources, and risks."
+    },
+    {
+      "degree": "ba",
+      "context": "rooming using CA Rally.\nWorked with contract manager to develop and modify project plans on routine basis and jointly provided weekly high-level briefings on status of individual projects to senior Stat"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SAP"
+  ],
+  "total_experience_years": null
+}

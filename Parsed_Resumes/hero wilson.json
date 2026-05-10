@@ -1,0 +1,54 @@
+{
+  "full_name": "Hiro Wilson",
+  "email": "Hiro.Wilson@example.com",
+  "phone": "555-555-5555",
+  "location": "Houston",
+  "skills": [
+    "3D Modeling",
+    "CAD Software",
+    "Mechanical Systems",
+    "Prototyping",
+    "Technical Analysis",
+    "Project Management",
+    "Material Optimization",
+    "Team Collaboration",
+    "Languages"],
+    "languages": [
+      "Spanish – Beginner (A1)",
+      "German – Intermediate (B1)",
+      "Japanese – Beginner (A1)"
+    ],
+    
+  "experiences": [
+    {
+      "job_title": "Engineering Technician",
+      "company": "TechCraft Solutions",
+      "location": "Houston, TX",
+      "dates": "June 2015 – May 2018"
+    },
+    {
+      "job_title": "Mechanical Design Intern",
+      "company": "Precision Dynamics Inc.",
+      "location": "Pinehill, TX",
+      "dates": "June 2018 – May 2023"
+    },
+    {
+      "job_title": "Engineering Student",
+      "company": "Innovate Tech Institute",
+      "location": "Austin, TX",
+      "dates": "June 2023 – August 2025"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Master of Science Mechanical Engineering\nStanford University Stanford, California\nJune 2015\nBachelor of Science Mechanical Engineering\nUniversity of California, Berkeley Berkeley, California\nJune 2013"
+    },
+    {
+      "degree": "Master",
+      "context": "Master of Science Mechanical Engineering\nStanford University Stanford, California\nJune 2015\nBachelor of Sc"
+    }
+  ],
+  "certifications": [],
+  "total_experience_years": null
+}

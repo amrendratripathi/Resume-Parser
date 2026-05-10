@@ -1,0 +1,96 @@
+{
+  "full_name": "Lead Java J2EE Developer",
+  "email": "PierreJohn14@yahoo.com",
+  "phone": null,
+  "location": "Mission",
+  "skills": [
+    "Apache",
+    "Java",
+    "Django",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "Flask",
+    "Angular",
+    "Kafka",
+    "REST",
+    "Hadoop",
+    "HTML",
+    "CSS",
+    "Scrum",
+    "Node.js",
+    "Elasticsearch",
+    "Spring",
+    "SOA",
+    "JPA",
+    "PHP",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "Unix",
+    "SAP",
+    "Express",
+    "MongoDB",
+    "SQL",
+    "NoSQL",
+    "Spark",
+    "Python",
+    "Azure",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Ruby",
+    "Design Patterns",
+    "PostgreSQL",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Strong experience with Web services development (SOAP & Rest).",
+      "company": "Familiar with Design Patterns like Singleton, Factory Design, MVC, Data Access Objects etc.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Adapt in server side development skills using Apache and good knowledge of database connectivity (Data Source) for databases like Oracle, MySQL, and NoSQL like Mongo DB. \nExperience in designing, developing and deploying J2EE applications on IBM Web Sphere/Web Logic Application Servers, Tomcat and JBOSS. \nExperience in all phases of SDLC and Agile Methodology. \nDeveloped applications with Spring framework using technologies like AOP (Aspect Oriented Programming), IOC (Inversion of Control), DAO (Data Access Object), MVC (Model View Controller) and JDBC. \nExperience in using persistence frameworks like Hibernate for Object Relational Mapping (ORM). \nExperience in writing applications using Java/J2EE & related technologies such as Servlets, JSP, JDBC, Java Beans, XML, HTML, SQL, PL/SQL. \nExpertise in developing GUIs using JSP, HTML and XSL, CSS and JQuery. \nExtensive development experience on different IDE's like Eclipse, My Eclipse, NetBeans. \nExperience in Web Services Technologies like SOAP, WSDL, UDDI and Restful. \nExperience in various Agile methodologies like Test Driven Development, SCRUM, and Pair Programming. \nExperience in developing Unit testing & Integration testing with unit testing frameworks like JUnit, Easy Mock, Mockito, DbUnit and Power Mocks. \nWorked on Automated Functional Testing using Spock Framework in Groovy. \nExperience with major databases such as Oracle, DB2, MYSQL, MS Access and MS SQL Server. \nStrong knowledge in implementing Singleton, Service Locator, Model View Controller (MVC) Session Facade, Business Delegate and DAOJava/J2EE design patterns in the projects. \nExtensive use of Open Source Software such as Jenkins Enterprise; Web/Application Servers like Apache Tomcat 6.0 and Apache Struts, LOG4J for logging information and exceptions, Apache ANT for making build scripts, VSS, SVN, CVS, Eclipse 3.x, Net Beans 6.x IDE. \nUsed Swagger for API documentation. \nArtifactory repository manager; dependency manager. \nExperience in Eclipse Debugging and Defect fixing and used Edit Plus and Text Pad. \nProficient in Apache Wicket and Struts and Spring, Hibernate. \nExperienced in generating logging by Log4j to identify the errors in production test environment and experienced in Ant Tool. \nCreate OpenStack Instance servers. \nDatabase password encryption within Chef-Vault using Encrypted Data Bags. \nJenkins Enterprise open source Continuous Integration software. \nProvide designing to Low Level and High Level multiple modules and design documents. \nQuick learner and display good people skill when interacting with Business users, Functional and Technical team to meet the project deadlines. \nCommitted to enhancement of software reliability, performance and adherence to coding standards while contributing to the technical code documentation. \nExpertise in Database testing, Front-end, Functional testing, System testing, GUI applications testing, Back End testing, Stand alone and web-based applications in different domains.\nCERTIFICATIONS:\nSun Certified Java Programmer\nEDUCATION: \nMaster of Science from New York University."
+    },
+    {
+      "title": "Strong experience with Web services development (SOAP & Rest).",
+      "company": "Familiar with Design Patterns like Singleton, Factory Design, MVC, Data Access Objects etc.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Adapt in server side development skills using Apache and good knowledge of database connectivity (Data Source) for databases like Oracle, MySQL, and NoSQL like Mongo DB. \nExperience in designing, developing and deploying J2EE applications on IBM Web Sphere/Web Logic Application Servers, Tomcat and JBOSS. \nExperience in all phases of SDLC and Agile Methodology. \nDeveloped applications with Spring framework using technologies like AOP (Aspect Oriented Programming), IOC (Inversion of Control), DAO (Data Access Object), MVC (Model View Controller) and JDBC. \nExperience in using persistence frameworks like Hibernate for Object Relational Mapping (ORM). \nExperience in writing applications using Java/J2EE & related technologies such as Servlets, JSP, JDBC, Java Beans, XML, HTML, SQL, PL/SQL. \nExpertise in developing GUIs using JSP, HTML and XSL, CSS and JQuery. \nExtensive development experience on different IDE's like Eclipse, My Eclipse, NetBeans. \nExperience in Web Services Technologies like SOAP, WSDL, UDDI and Restful. \nExperience in various Agile methodologies like Test Driven Development, SCRUM, and Pair Programming. \nExperience in developing Unit testing & Integration testing with unit testing frameworks like JUnit, Easy Mock, Mockito, DbUnit and Power Mocks. \nWorked on Automated Functional Testing using Spock Framework in Groovy. \nExperience with major databases such as Oracle, DB2, MYSQL, MS Access and MS SQL Server. \nStrong knowledge in implementing Singleton, Service Locator, Model View Controller (MVC) Session Facade, Business Delegate and DAOJava/J2EE design patterns in the projects. \nExtensive use of Open Source Software such as Jenkins Enterprise; Web/Application Servers like Apache Tomcat 6.0 and Apache Struts, LOG4J for logging information and exceptions, Apache ANT for making build scripts, VSS, SVN, CVS, Eclipse 3.x, Net Beans 6.x IDE. \nUsed Swagger for API documentation. \nArtifactory repository manager; dependency manager. \nExperience in Eclipse Debugging and Defect fixing and used Edit Plus and Text Pad. \nProficient in Apache Wicket and Struts and Spring, Hibernate. \nExperienced in generating logging by Log4j to identify the errors in production test environment and experienced in Ant Tool. \nCreate OpenStack Instance servers. \nDatabase password encryption within Chef-Vault using Encrypted Data Bags. \nJenkins Enterprise open source Continuous Integration software. \nProvide designing to Low Level and High Level multiple modules and design documents. \nQuick learner and display good people skill when interacting with Business users, Functional and Technical team to meet the project deadlines. \nCommitted to enhancement of software reliability, performance and adherence to coding standards while contributing to the technical code documentation. \nExpertise in Database testing, Front-end, Functional testing, System testing, GUI applications testing, Back End testing, Stand alone and web-based applications in different domains.\nCERTIFICATIONS:\nSun Certified Java Programmer\nEDUCATION: \nMaster of Science from New York University."
+    }
+  ],
+  "education": [
+    {
+      "degree": "bs",
+      "context": "Lead Java J2EE Developer\nHelping to design, implement, and maintain multiple e-commerce/internal websites catering to customers and business users using a multi-tiered architecture. Said external and i"
+    },
+    {
+      "degree": "bs",
+      "context": "ing to customers and business users using a multi-tiered architecture. Said external and internal websites facilitate the ability for customers/business users to book and purchase products using complex"
+    },
+    {
+      "degree": "ba",
+      "context": "p sailing dates, existing Brochures, various pricing models, taxes, commissions, etc. All sites are based on a model-view-controller Struts architecture where JSPs hold presentation features, java beans"
+    },
+    {
+      "degree": "ba",
+      "context": "ures, java beans and core java classes hold business logic, view controls, and stored procedure database calls. \nRESPONSIBILITIES:\nDeveloped the Web Based Rich Internet Application (RIA) using J2EE (Spr"
+    },
+    {
+      "degree": "Ba",
+      "context": "ess logic, view controls, and stored procedure database calls. \nRESPONSIBILITIES:\nDeveloped the Web Based Rich Internet Application (RIA) using J2EE (Spring framework) and Macromedia/Adobe Flex."
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "Azure",
+    "SCRUM",
+    "SAP"
+  ],
+  "total_experience_years": null
+}

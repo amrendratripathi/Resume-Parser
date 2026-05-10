@@ -1,0 +1,84 @@
+{
+  "full_name": "JAVA",
+  "email": null,
+  "phone": null,
+  "location": "Singleton",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "Angular",
+    "Git",
+    "Kafka",
+    "REST",
+    "HTML",
+    "CSS",
+    "Scrum",
+    "Node.js",
+    "Spring",
+    "SOA",
+    "JPA",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "OOP",
+    "Unix",
+    "MongoDB",
+    "SQL",
+    "NoSQL",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Design Patterns",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Proficient in UI design, developed Front End using HTML, CSS, JavaScript, JQuery, Ajax, Angular JS, Bootstrap like Node JS and Backbone JS.",
+      "company": "Expertise in DOM manipulation using JavaScript and Angular JS.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience in Core Java concepts such as OOP Concepts, Collections Framework, Exception Handling, I/O System, Multi-Threading, JDBC.\nWorked with Web Sphere Application Server, Oracle Web Logic application server, JBoss Fuse and Apache Tomcat Application Server.\nHighly experience with Java IDE’s like Eclipse, STS, RAD, IntelliJ, NetBeans.\nDesign and Develop reference implementation on jBPM for multiple teams. \nCheck images are forwarded to the appropriate channel partner based on the rules set using Drools rule engine. \nExperience in developing with various open source frameworks such as Java Server Faces (JSF), Spring  (Core, IOC, AOP, Batch, Security, Boot) Framework, Struts Framework, Tiles Frameworks and ORM Tools like Hibernate and IBatis.\nExpertise in implementing various J2EE design patterns like Singleton, Session Facade, Data Access Objects (DAO), Factory, Data Transfer Object (DTO) and Business. \nDeveloped app monitoring framework using Drools/Kafka \nExperience in working with XML technologies like XML, XSL, XSD, DTD, XSLT and parsing XML with SAX & DOM parsers. \nDesigned, developed, tested, integrated, and deployed large numbers of complex rules in rule flows, Drools Fusion and Drools CEP.\nDesigning and implementing BPM services for various domains within using tools like Apache camel\nExpertise in developing web services using SOAP, WSDL, RESTful, JAX-WS, JAX-RS, JAX-RPC.\nWorked on translation of diameter protocol for Reinvent client. Manually translated the source code of RF Server module from C, C++ to Java. Manually converted source code in C++ for Client Profile Server to C so that it can be converted to Java using the \"C to Java Translation Tool\".\nStrong skills in RDBMS implementation and development using Oracle, IBM DB2 Database Servers and hands on experience with SQL, PL/SQL.\nHands on work experience on various Enterprise Integration frameworks like Apache Camel\nGood understanding on NoSQL databases like Mongo DB.\nExperience with MOCKITO, JUnit, Log4j in developing test cases and determining application functionality.\nSubversion SVN, CVS, GIT, RTC and Visual Source Safe as versioning software tools. \nHands on experience in building tools like ANT, Maven, Gradle.\nInvolved in issue tracking and agile project management using JIRA.\nExperience in developing applications on Windows, UNIX and Linux platforms.\nHaving Experience on UNIX commands and Deployment of Applications in Server.\nDomain knowledge and business expertise in Banking, finance, Insurance, Healthcare."
+    },
+    {
+      "title": "Proficient in UI design, developed Front End using HTML, CSS, JavaScript, JQuery, Ajax, Angular JS, Bootstrap like Node JS and Backbone JS.",
+      "company": "Expertise in DOM manipulation using JavaScript and Angular JS.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience in Core Java concepts such as OOP Concepts, Collections Framework, Exception Handling, I/O System, Multi-Threading, JDBC.\nWorked with Web Sphere Application Server, Oracle Web Logic application server, JBoss Fuse and Apache Tomcat Application Server.\nHighly experience with Java IDE’s like Eclipse, STS, RAD, IntelliJ, NetBeans.\nDesign and Develop reference implementation on jBPM for multiple teams. \nCheck images are forwarded to the appropriate channel partner based on the rules set using Drools rule engine. \nExperience in developing with various open source frameworks such as Java Server Faces (JSF), Spring  (Core, IOC, AOP, Batch, Security, Boot) Framework, Struts Framework, Tiles Frameworks and ORM Tools like Hibernate and IBatis.\nExpertise in implementing various J2EE design patterns like Singleton, Session Facade, Data Access Objects (DAO), Factory, Data Transfer Object (DTO) and Business. \nDeveloped app monitoring framework using Drools/Kafka \nExperience in working with XML technologies like XML, XSL, XSD, DTD, XSLT and parsing XML with SAX & DOM parsers. \nDesigned, developed, tested, integrated, and deployed large numbers of complex rules in rule flows, Drools Fusion and Drools CEP.\nDesigning and implementing BPM services for various domains within using tools like Apache camel\nExpertise in developing web services using SOAP, WSDL, RESTful, JAX-WS, JAX-RS, JAX-RPC.\nWorked on translation of diameter protocol for Reinvent client. Manually translated the source code of RF Server module from C, C++ to Java. Manually converted source code in C++ for Client Profile Server to C so that it can be converted to Java using the \"C to Java Translation Tool\".\nStrong skills in RDBMS implementation and development using Oracle, IBM DB2 Database Servers and hands on experience with SQL, PL/SQL.\nHands on work experience on various Enterprise Integration frameworks like Apache Camel\nGood understanding on NoSQL databases like Mongo DB.\nExperience with MOCKITO, JUnit, Log4j in developing test cases and determining application functionality.\nSubversion SVN, CVS, GIT, RTC and Visual Source Safe as versioning software tools. \nHands on experience in building tools like ANT, Maven, Gradle.\nInvolved in issue tracking and agile project management using JIRA.\nExperience in developing applications on Windows, UNIX and Linux platforms.\nHaving Experience on UNIX commands and Deployment of Applications in Server.\nDomain knowledge and business expertise in Banking, finance, Insurance, Healthcare."
+    }
+  ],
+  "education": [
+    {
+      "degree": "BACHELOR",
+      "context": "BACHELOR OF TECHNOLOGY COMPUTER SCIENECE  ​from VBCE , India.\nPROFESSIONAL PORTFOLIO\nClient:  Volkswagen Gro"
+    },
+    {
+      "degree": "ba",
+      "context": "CCCA (Customer Care Capacity Assistance): The purpose of this project is to provide a Customer web based application which will simplify case communication with customer care team and customers, provid"
+    },
+    {
+      "degree": "Ma",
+      "context": "Role: Full Stack Java Developer\nDuration:  May 2017 – till date\nProject: \n TDI Court Settlement, CCCA (Customer Care Capacity Assistance): The pu"
+    },
+    {
+      "degree": "ma",
+      "context": "mplify case communication with customer care team and customers, provide online process status, automate email communications throughout process, and enable customers to upload required documents."
+    },
+    {
+      "degree": "ma",
+      "context": "case communication with customer care team and customers, provide online process status, automate email communications throughout process, and enable customers to upload required documents."
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

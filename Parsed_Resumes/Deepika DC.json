@@ -1,0 +1,57 @@
+{
+  "full_name": "Deepika",
+  "email": "chintalapatideepika@gmail.com",
+  "phone": "518-805-9569",
+  "location": "Metalink",
+  "skills": [
+    "SQL",
+    "Agile",
+    "Oracle",
+    "SAP"
+  ],
+  "experiences": [
+    {
+      "title": "Good at managing Oracle DBA , SQL DBA and Golden gate .",
+      "company": "Installed and configured Golden Gate 11.2.0.4",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Used PL/SQL to create stored procedures with the help of tokens to replicate data across multiple databases.\nTECHNICAL SKILL SUMMARY: -"
+    },
+    {
+      "title": "Good at managing Oracle DBA , SQL DBA and Golden gate .",
+      "company": "Installed and configured Golden Gate 11.2.0.4",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Used PL/SQL to create stored procedures with the help of tokens to replicate data across multiple databases.\nTECHNICAL SKILL SUMMARY: -"
+    }
+  ],
+  "education": [
+    {
+      "degree": "ba",
+      "context": "ika@gmail.com\nSUMMARY OF QUALIFICATIONS: -\nDeepika is an experienced Project Manager and Oracle database Administrator –which includes PMP, ITILV3 and OCP Certifications in Health Care, Brewing, and Oil"
+    },
+    {
+      "degree": "ba",
+      "context": "d Oil Industries. \nEnsured project delivered and met client expectations. Excelled at gathering feedback and requirements; communicating needed changes to development team; and overseeing seamless, high"
+    },
+    {
+      "degree": "ba",
+      "context": "f financial and statistical data. Anticipated and managed change effectively in rapidly evolving global business environments.\nDefined processes and tools best suited to each project. Moved between agil"
+    },
+    {
+      "degree": "ba",
+      "context": "d client companies.\nEnsured products met or exceeded client expectations. Excelled at gathering feedback and requirements; communicating needed changes to development team; and overseeing seamless, high"
+    },
+    {
+      "degree": "ba",
+      "context": "on-time and on-budget conclusion.\nHaving very good Knowledge on Micro Soft Office Product.\nScored a band of 7.5 in IELTS for communications.\nHandled Change management , Incident and Problem Management\nG"
+    }
+  ],
+  "certifications": [
+    "PMP",
+    "SAP"
+  ],
+  "total_experience_years": null
+}

@@ -1,0 +1,85 @@
+{
+  "full_name": "Java Lead /Developer\n",
+  "email": "rashmitha.java134@gmail.com",
+  "phone": "469-443-4710",
+  "location": "Heroku",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "React",
+    "Angular",
+    "Git",
+    "Microservices",
+    "Kafka",
+    "REST",
+    "HTML",
+    "CSS",
+    "Scrum",
+    "Spring",
+    "SOA",
+    "JPA",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "Unix",
+    "MongoDB",
+    "SQL",
+    "NoSQL",
+    "Spark",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Design Patterns",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Experience in writing SQL queries, PL/SQL. Joins, Stored Procedures and Database Triggers.",
+      "company": "Experience in using Ant, Maven build tools and performing unit test by writing Junit test cases using Junit Frameworks like Mockito, JMock.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience in generating logging by Log4j to identify the errors in production test environment and experienced in Ant, Maven and Gradle tools.\nVery good experience with multiple servers like IBM WebSphere, IBM WebSphere ESB (Enterprise Service Bus), WebLogic Server, Apache Tomcat, Jboss.\nExpertise in implementing Service Oriented Architecture by using SOAP and RESTful web services.\nImplemented SOAP based web services by using various API like Axis 2, Apache CXF, JAX-WS Strong knowledge in using WSDL and UDDI. \nWorked with Jersey, CXF API to implement RESTful web services, strong knowledge on JAX-RS annotations.\nExperience in using DOM4J, JAXB, JAXP parsing and XML Bean to process, validate, parse and extract data from XML files.\nWorking Knowledge and practice in Amazon Web Services (AWS).\nExperience in designing and developing use cases, class diagrams and sequence diagrams using UML, Rational Rose.\nExperience in versioning tools like GitHub, Clear case, SVN and CVS.\nExperienced in creative and effective front-end development using JSP, JavaScirpt, JQuery, D3 Js, Angular Js, Node JS, Backbone Js, Bootstrap, Ext Js, React JS, Ajax, CSS& CSS 3.\nExperienced in using Messaging Services like JMS, MQ Series.\nExperienced in Unix and Shell Scripting.\nExperienced in Programming with Big Data Frameworks: Apache SPARK, Lambda architecture, leveraging Apache Kafka. \nFamiliarity with Rules Management System (e.g. Drools, IBM Lombardi).\nTECHNICAL SKILLS:"
+    },
+    {
+      "title": "Experience in writing SQL queries, PL/SQL. Joins, Stored Procedures and Database Triggers.",
+      "company": "Experience in using Ant, Maven build tools and performing unit test by writing Junit test cases using Junit Frameworks like Mockito, JMock.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience in generating logging by Log4j to identify the errors in production test environment and experienced in Ant, Maven and Gradle tools.\nVery good experience with multiple servers like IBM WebSphere, IBM WebSphere ESB (Enterprise Service Bus), WebLogic Server, Apache Tomcat, Jboss.\nExpertise in implementing Service Oriented Architecture by using SOAP and RESTful web services.\nImplemented SOAP based web services by using various API like Axis 2, Apache CXF, JAX-WS Strong knowledge in using WSDL and UDDI. \nWorked with Jersey, CXF API to implement RESTful web services, strong knowledge on JAX-RS annotations.\nExperience in using DOM4J, JAXB, JAXP parsing and XML Bean to process, validate, parse and extract data from XML files.\nWorking Knowledge and practice in Amazon Web Services (AWS).\nExperience in designing and developing use cases, class diagrams and sequence diagrams using UML, Rational Rose.\nExperience in versioning tools like GitHub, Clear case, SVN and CVS.\nExperienced in creative and effective front-end development using JSP, JavaScirpt, JQuery, D3 Js, Angular Js, Node JS, Backbone Js, Bootstrap, Ext Js, React JS, Ajax, CSS& CSS 3.\nExperienced in using Messaging Services like JMS, MQ Series.\nExperienced in Unix and Shell Scripting.\nExperienced in Programming with Big Data Frameworks: Apache SPARK, Lambda architecture, leveraging Apache Kafka. \nFamiliarity with Rules Management System (e.g. Drools, IBM Lombardi).\nTECHNICAL SKILLS:"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelor of Technology – Bachelors in computer science \nUniversity - Osmania University \nPassing year - 2009"
+    },
+    {
+      "degree": "Bachelor",
+      "context": "Bachelor of Technology – Bachelors in computer science \nUniversity - Osmania University \nPassing year - 2009\nPROFESSIONAL EXPERIENCE:"
+    },
+    {
+      "degree": "ba",
+      "context": "Sep 2016 - Dec 2017\nRole: Java/J2EE IT - Technology Lead ( Full Stack Developer)\nThis is a web-based unified commerce application which enables customers and partners to create estimates/quotes for"
+    },
+    {
+      "degree": "bs",
+      "context": "ich enables customers and partners to create estimates/quotes for the renewal of current software subscriptions and technical services. This application provides rich interface to Cisco partners/custome"
+    },
+    {
+      "degree": "ma",
+      "context": "Bachelor of Technology – Bachelors in computer science \nUniversity - Osmania University \nPassing year - 2009\nPROFESSIONAL EXPERIENCE:\nCisco Systems ,SanJose,CA\t\t\t\t\t\tSep 2016"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

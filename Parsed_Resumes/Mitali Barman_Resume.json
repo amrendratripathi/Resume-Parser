@@ -1,0 +1,56 @@
+{
+  "full_name": "JerseySTEM",
+  "email": "Mail-prasannak@suntechpros.com",
+  "phone": "281-657-7941",
+  "location": "Columbus",
+  "skills": [
+    "Salesforce",
+    "SQL",
+    "Scrum",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "In depth experience of  Test Documents preparation and Smoke Testing,Sanity Testing,Regression testing,Retesting and UAT testing.",
+      "company": "Attended training on Heath care domain and prepared some projects on implementation of new health care reform act like updating from ICD9 to ICD10 as well as supporting existing project like EDI transaction queries.Good understanding of Claim adjudication system,EDI file transaction .",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": ""
+    },
+    {
+      "title": "In depth experience of  Test Documents preparation and Smoke Testing,Sanity Testing,Regression testing,Retesting and UAT testing.",
+      "company": "Attended training on Heath care domain and prepared some projects on implementation of new health care reform act like updating from ICD9 to ICD10 as well as supporting existing project like EDI transaction queries.Good understanding of Claim adjudication system,EDI file transaction .",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": ""
+    }
+  ],
+  "education": [
+    {
+      "degree": "B. Sc ",
+      "context": "ma in management \nPost Graduate programme in Finance from Indira School of Career studies , India .\nB. Sc (Hons) Statistics – Guwahati University,India"
+    },
+    {
+      "degree": "Ma",
+      "context": "raduate Certification in International Business Practice,New York ,USA validated and awarded by St. Mary`s University College,Twickenham,London\nDiploma in management \nPost Graduate programme in Finance"
+    },
+    {
+      "degree": "ma",
+      "context": "ractice,New York ,USA validated and awarded by St. Mary`s University College,Twickenham,London\nDiploma in management \nPost Graduate programme in Finance from Indira School of Career studies , India .\nB."
+    },
+    {
+      "degree": "ma",
+      "context": "e,New York ,USA validated and awarded by St. Mary`s University College,Twickenham,London\nDiploma in management \nPost Graduate programme in Finance from Indira School of Career studies , India .\nB. Sc (H"
+    },
+    {
+      "degree": "Diploma",
+      "context": "ess Practice,New York ,USA validated and awarded by St. Mary`s University College,Twickenham,London\nDiploma in management \nPost Graduate programme in Finance from Indira School of Career studies , India .\nB."
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

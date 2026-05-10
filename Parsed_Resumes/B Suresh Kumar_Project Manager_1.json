@@ -1,0 +1,77 @@
+{
+  "full_name": "Java",
+  "email": null,
+  "phone": null,
+  "location": "UNIX",
+  "skills": [
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Kafka",
+    "Hadoop",
+    "HTML",
+    "CSS",
+    "Scrum",
+    "Jenkins",
+    "Agile",
+    "Linux",
+    "Unix",
+    "Confluence",
+    "SQL",
+    "Spark",
+    "Python",
+    "Azure",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "JIRA",
+    "ETL"
+  ],
+  "experiences": [
+    {
+      "title": "Client: British Telecom, UK, Japan, India   (TCS)\t\t\t\t                     Jan 2010 – June 2014",
+      "company": "Project: NetSim (Network Simulator) – lON",
+      "start": "Jan 2010",
+      "end": "June 2014",
+      "duration_months": 53,
+      "description": "Technologies: Hadoop (MAPR), HDFS, Spark, YARN, Map Reduce, Hive, Teradata SQL, PL/SQL, Pig, ETL (Informatica), Kafka, Sqoop, Oozie, HBase, DB2, Java, Python, UNIX Shell Scripting, Teradata, Amazon Web Services, GitHub, Oracle, Maven\nRole: Delivery Manager\nResponsibilities:\nRequirement review meetings\nVisiting client places for new feature discussions\nResponsible for Stakeholder discussions when needed\nPlanning and scheduling the requirements\nParticipating in Stakeholder meetings and pushing the priorities depends on capacity\nEscalation handling\nRCA Handling\nTeam Management\nDaily status tracking and updating to customer\nF2F meeting with Customer with current status and improvement plans\nResponsible to eliminate impediments and facilitate the team optimum performance  \nRemoving obstacles that affect the team\nEnsuring project delivery with 100% compliance\nDriving Continuous Integration implementation\nDriving improvements suggested by team and client\nVisiting Client place for regular OSG meetings\nCoordination with multi-geo located team\nManaged 32 member team\nClient: Ericsson, Sweden, Hungary, Ireland & India   (TCS)\t\t\t        Oct 2005 – Dec 2009\nProject: Cellular Network Administrator (CNA) , \nTechnologies: Java, C++, JavaScript, XML, XSLT, SQL, PL/SQL, JUnit, Log4j, Windows XP, Red Hat LINUX,\n                           Clearcase, JIRA\nRole: Java Technical Lead, Onsite Coordinator, Scrum Master\nResponsibilities:\nJava Technical Lead  \nParticipating in Requirement review meetings\nCreating HDD, LDD documents\nDevelopment and delivery activities\nCode review activities\nDocument review activities\nResponsible for Team competency\nOnsite Co-ordinator\nCoordinating activities between Client and Offshore team\nDelivery activities\nDocument version control activities from Onsite\nRunning test activities on customer servers\nParticipating in customer issue discussions\nDeveloper activities\nScrum Master\nTech Lead activities\nAgile coach activities\nSprint delivery activities\nAttending product backlog grooming sessions\nConducting Sprint planning meetings\nCreating tasks in JIRA tool\nConducting daily stand up meetings\nResponsible to eliminate impediments and facilitate the team optimum performance\nConducting Sprint demo to PO and Customer\nConducting Retrospective meetings\nHelping the team from interruptions during sprint\nRemoving obstacles that affect the team\nBurn down chart discussions with Customer when required\nClient: Lucent Technologies, USA   (Datacore Technologies)\t\t                    July 2004 -  Sept 2005\nProject: NMS (Network Management Systems), Offshore\nTechnologies: Java, Unix, Tuxedo, Sablime, Clearcase, JavaScript, JUnit & Sybase\nRole: Technical Lead \nResponsibilities:\nReviewed the functional, design, source code and test specifications\nInvolved in developing the complete front end development using Java Swing\nAuthor for Functional, Design and Test Specifications.\nImplemented the presentation layer with HTML, XHTML and JavaScript\nUsed JDBC for database access\nWritten and executed the Test Scripts using JUNIT\nParticipated in System Testing activities\nPrepared the Installation, Customer guide and Configuration document which were delivered to the customer along with the product\nParticipated in Code Review activities\nParticipated in Bug fixing activities\nClient: Broadcom, USA    (Deccanet Designs)  \t\t\t\t                    Feb 2002 – June 2004\nProject: MST (MUI System Testing), Offshore\nTechnologies: Java, JavaScript, HTML, CSS, JDK, JDBC, Oracle, XML, XSL, Solaris and UML\nRole: Developer \nResponsibilities:\nParticipated as a observer in Requirement discussions\nDeveloping JUnit Test cases\nTesting on Simulator\nParticipation in Test Case and Test Spec documentation\nManual testing of NEC Handsets"
+    },
+    {
+      "title": "Client: British Telecom, UK, Japan, India   (TCS)\t\t\t\t                     Jan 2010 – June 2014",
+      "company": "Project: NetSim (Network Simulator) – lON",
+      "start": "Jan 2010",
+      "end": "June 2014",
+      "duration_months": 53,
+      "description": "Technologies: Hadoop (MAPR), HDFS, Spark, YARN, Map Reduce, Hive, Teradata SQL, PL/SQL, Pig, ETL (Informatica), Kafka, Sqoop, Oozie, HBase, DB2, Java, Python, UNIX Shell Scripting, Teradata, Amazon Web Services, GitHub, Oracle, Maven\nRole: Delivery Manager\nResponsibilities:\nRequirement review meetings\nVisiting client places for new feature discussions\nResponsible for Stakeholder discussions when needed\nPlanning and scheduling the requirements\nParticipating in Stakeholder meetings and pushing the priorities depends on capacity\nEscalation handling\nRCA Handling\nTeam Management\nDaily status tracking and updating to customer\nF2F meeting with Customer with current status and improvement plans\nResponsible to eliminate impediments and facilitate the team optimum performance  \nRemoving obstacles that affect the team\nEnsuring project delivery with 100% compliance\nDriving Continuous Integration implementation\nDriving improvements suggested by team and client\nVisiting Client place for regular OSG meetings\nCoordination with multi-geo located team\nManaged 32 member team\nClient: Ericsson, Sweden, Hungary, Ireland & India   (TCS)\t\t\t        Oct 2005 – Dec 2009\nProject: Cellular Network Administrator (CNA) , \nTechnologies: Java, C++, JavaScript, XML, XSLT, SQL, PL/SQL, JUnit, Log4j, Windows XP, Red Hat LINUX,\n                           Clearcase, JIRA\nRole: Java Technical Lead, Onsite Coordinator, Scrum Master\nResponsibilities:\nJava Technical Lead  \nParticipating in Requirement review meetings\nCreating HDD, LDD documents\nDevelopment and delivery activities\nCode review activities\nDocument review activities\nResponsible for Team competency\nOnsite Co-ordinator\nCoordinating activities between Client and Offshore team\nDelivery activities\nDocument version control activities from Onsite\nRunning test activities on customer servers\nParticipating in customer issue discussions\nDeveloper activities\nScrum Master\nTech Lead activities\nAgile coach activities\nSprint delivery activities\nAttending product backlog grooming sessions\nConducting Sprint planning meetings\nCreating tasks in JIRA tool\nConducting daily stand up meetings\nResponsible to eliminate impediments and facilitate the team optimum performance\nConducting Sprint demo to PO and Customer\nConducting Retrospective meetings\nHelping the team from interruptions during sprint\nRemoving obstacles that affect the team\nBurn down chart discussions with Customer when required\nClient: Lucent Technologies, USA   (Datacore Technologies)\t\t                    July 2004 -  Sept 2005\nProject: NMS (Network Management Systems), Offshore\nTechnologies: Java, Unix, Tuxedo, Sablime, Clearcase, JavaScript, JUnit & Sybase\nRole: Technical Lead \nResponsibilities:\nReviewed the functional, design, source code and test specifications\nInvolved in developing the complete front end development using Java Swing\nAuthor for Functional, Design and Test Specifications.\nImplemented the presentation layer with HTML, XHTML and JavaScript\nUsed JDBC for database access\nWritten and executed the Test Scripts using JUNIT\nParticipated in System Testing activities\nPrepared the Installation, Customer guide and Configuration document which were delivered to the customer along with the product\nParticipated in Code Review activities\nParticipated in Bug fixing activities\nClient: Broadcom, USA    (Deccanet Designs)  \t\t\t\t                    Feb 2002 – June 2004\nProject: MST (MUI System Testing), Offshore\nTechnologies: Java, JavaScript, HTML, CSS, JDK, JDBC, Oracle, XML, XSL, Solaris and UML\nRole: Developer \nResponsibilities:\nParticipated as a observer in Requirement discussions\nDeveloping JUnit Test cases\nTesting on Simulator\nParticipation in Test Case and Test Spec documentation\nManual testing of NEC Handsets"
+    }
+  ],
+  "education": [
+    {
+      "degree": "ba",
+      "context": "Technologies: Mulesoft, Cloudhub, Java, Springboot, SOAPUI, Jenkins, GitHub, Webhooks, Terraform, Kibana,  AWS S3, Elastic Search, Jira, Confluence\nRole: Agile Project Manager (Scrum of Scrums)\nResponsi"
+    },
+    {
+      "degree": "Master",
+      "context": "Master of Computer Applications (MCA) from Osmania University with Distinction - 2001\nPROJECTS EXPERIENCE"
+    },
+    {
+      "degree": "ma",
+      "context": "Master of Computer Applications (MCA) from Osmania University with Distinction - 2001\nPROJECTS EXPERIENCE\nClient: McDonald's, Oak Brook, IL   (HCL"
+    },
+    {
+      "degree": "Ma",
+      "context": "GitHub, Webhooks, Terraform, Kibana,  AWS S3, Elastic Search, Jira, Confluence\nRole: Agile Project Manager (Scrum of Scrums)\nResponsibilities:"
+    },
+    {
+      "degree": "ms",
+      "context": "raform, Kibana,  AWS S3, Elastic Search, Jira, Confluence\nRole: Agile Project Manager (Scrum of Scrums)\nResponsibilities:"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "Azure",
+    "CSM",
+    "SCRUM"
+  ],
+  "total_experience_years": 8.83
+}

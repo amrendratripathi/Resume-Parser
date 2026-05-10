@@ -1,0 +1,85 @@
+{
+  "full_name": "Hibernate",
+  "email": "Harish.ui87@gmail.com",
+  "phone": "980-285-3958",
+  "location": "PostgreSQL",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "React",
+    "Angular",
+    "Git",
+    "REST",
+    "HTML",
+    "CSS",
+    "Docker",
+    "Scrum",
+    "Node.js",
+    "Spring",
+    "SOA",
+    "JPA",
+    "PHP",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "OOP",
+    "MongoDB",
+    "SQL",
+    "NoSQL",
+    "Spark",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Ruby",
+    "PostgreSQL"
+  ],
+  "experiences": [
+    {
+      "title": "Extensively worked on core java concepts like Multi-threading, Abstraction, Encapsulation, polymorphism, Exception handling and collection Framework.",
+      "company": "Debug the application using Firebug to traverse the documents and manipulated the Nodes using DOM and DOM Functions.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience in developing client-side scalable Single Page Applications (SPA) with MVC architecture using AngularJS framework and Search Engine Optimization (SEO) techniques.\nResponsible for requirement gathering, designing, implementation of application and client interaction. \nImplemented several popular J2EE patterns like Business Delegate, Session Facade, Transfer Objects, Business Objects, DAO and Front Controller are used to decouple Model View and Controller components. \nImplemented Authentication and Authorization Components for Service Components using Spring Security.\nImplemented Model View Controller (MVC) Design Pattern using AngularJS 1.x.\nExperience working on Docker Hub, creating Docker images and handling multiple images primarily for middleware installations and Domain configuration.\nImplemented Micro-Services Architecture for various components using Spring Boot and Apache Tomcat 8.\nExperience with application servers like Web Logic, JBOSS, Apache Tomcat and IBM Web Sphere. \nInvolved in developing Web Services and invoking them by using XML, SOAP and WSDL for creating proxy classes.\nHighly motivated, reliable analytical problem solver and trouble-shooter with strong attention to detail.\nDemonstrated ability to complete projects in deadline oriented environments.\nExperience in writing Build Scripts using Shell Scripts, ANT, MAVEN and using CI (Continuation Integration) tools like Continuum, Jenkins and Hudson.\nExposure in development using Agile Methodology and SCRUM and Experience in Agile Process such as TDD (Test Driven Development).\nHighly organized with the ability to prioritize work load, manage multiple projects and meet project deadlines by following project standards and procedures as per client specifications.\nStandardized unit test plans for Web Control Program (WCP) written as Java Swing applets for all 3 product lines under my responsibility. \nImplemented the persistence layer using Hibernate and configured Hibernate with Spring to interact with the Database from the DAO. \n.Developed unit testing with Jasmine by using karma and E2E tests with protractor.\nPerformed Efficient Manual Testing of web applications. Executed Test Plan, written Test Cases and Test Case Scenarios for testing the applications. Hands on experience on test management solutions like Quick Test professional (QTP)."
+    },
+    {
+      "title": "Extensively worked on core java concepts like Multi-threading, Abstraction, Encapsulation, polymorphism, Exception handling and collection Framework.",
+      "company": "Debug the application using Firebug to traverse the documents and manipulated the Nodes using DOM and DOM Functions.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience in developing client-side scalable Single Page Applications (SPA) with MVC architecture using AngularJS framework and Search Engine Optimization (SEO) techniques.\nResponsible for requirement gathering, designing, implementation of application and client interaction. \nImplemented several popular J2EE patterns like Business Delegate, Session Facade, Transfer Objects, Business Objects, DAO and Front Controller are used to decouple Model View and Controller components. \nImplemented Authentication and Authorization Components for Service Components using Spring Security.\nImplemented Model View Controller (MVC) Design Pattern using AngularJS 1.x.\nExperience working on Docker Hub, creating Docker images and handling multiple images primarily for middleware installations and Domain configuration.\nImplemented Micro-Services Architecture for various components using Spring Boot and Apache Tomcat 8.\nExperience with application servers like Web Logic, JBOSS, Apache Tomcat and IBM Web Sphere. \nInvolved in developing Web Services and invoking them by using XML, SOAP and WSDL for creating proxy classes.\nHighly motivated, reliable analytical problem solver and trouble-shooter with strong attention to detail.\nDemonstrated ability to complete projects in deadline oriented environments.\nExperience in writing Build Scripts using Shell Scripts, ANT, MAVEN and using CI (Continuation Integration) tools like Continuum, Jenkins and Hudson.\nExposure in development using Agile Methodology and SCRUM and Experience in Agile Process such as TDD (Test Driven Development).\nHighly organized with the ability to prioritize work load, manage multiple projects and meet project deadlines by following project standards and procedures as per client specifications.\nStandardized unit test plans for Web Control Program (WCP) written as Java Swing applets for all 3 product lines under my responsibility. \nImplemented the persistence layer using Hibernate and configured Hibernate with Spring to interact with the Database from the DAO. \n.Developed unit testing with Jasmine by using karma and E2E tests with protractor.\nPerformed Efficient Manual Testing of web applications. Executed Test Plan, written Test Cases and Test Case Scenarios for testing the applications. Hands on experience on test management solutions like Quick Test professional (QTP)."
+    }
+  ],
+  "education": [
+    {
+      "degree": "ba",
+      "context": "HTML 4/5, CSS (2/3), JavaScript, jQuery, Angular.JS and Bootstrap.\nHave been working on diverse Database Servers like Oracle 9i/10g/11g, MySQL 5.0 and experienced in working with the No SQL databases li"
+    },
+    {
+      "degree": "ba",
+      "context": "e Database Servers like Oracle 9i/10g/11g, MySQL 5.0 and experienced in working with the No SQL databases like Mongo DB, PostgreSQL and Cassandra.\nExperience in various open source framework like Struts"
+    },
+    {
+      "degree": "bs",
+      "context": "mework with modules like Hibernate.\nExtensively worked on core java concepts like Multi-threading, Abstraction, Encapsulation, polymorphism, Exception handling and collection Framework.\nDebug the applic"
+    },
+    {
+      "degree": "ba",
+      "context": "the persistence layer using Hibernate and configured Hibernate with Spring to interact with the Database from the DAO. \n.Developed unit testing with Jasmine by using karma and E2E tests with protractor."
+    },
+    {
+      "degree": "ba",
+      "context": "done using JavaScript and some server-side validations with Java code.\nElaborated on the Use Cases based on business requirements and was responsible for creation of class diagrams, sequence diagrams t"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

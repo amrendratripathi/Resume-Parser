@@ -1,0 +1,88 @@
+{
+  "full_name": "Rao",
+  "email": "raojavadev7@gmail.com",
+  "phone": "201-701-3757",
+  "location": "Lambda",
+  "skills": [
+    "Apache",
+    "Kubernetes",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "Angular",
+    "Git",
+    "Kafka",
+    "REST",
+    "HTML",
+    "CSS",
+    "Docker",
+    "Scrum",
+    "Node.js",
+    "Spring",
+    "SOA",
+    "JPA",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "OOP",
+    "Unix",
+    "Express",
+    "MongoDB",
+    "SQL",
+    "NoSQL",
+    "Spark",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Design Patterns",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Experience in implementation of Web-based and Stand alone applications using concepts of Object Oriented Design (OOD), Object Oriented Analysis (OOA),Object Oriented Programming (OOP).",
+      "company": "Hands on experience with various application design patterns like MVC, MVVC, MVP and GWT.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Designed and developed software applications using Java, Multithreading, Servlet, AngularJS, Bootstrap 3, JSP, JSTL, HTML, JavaScript, Ext JS, Groovy, Grails, EJB, JMS, XML, XSL, JSF, Ajax, JQuery, Adobe Flex 3, GWT, ADF etc.\nUsed Angular 2, TypeScript, Webpack, ES6 Features to develop the application. \nTurn mockups and design into pages complete with HTML/HTML5, CSS/CSS3, JavaScript and Angular2.\nExperience with Java 1.8 features such as Lambda Expressions for making anonymous inline function calls by using functional Interfaces which makes code readable and concise. \nWorked with Java 1.8 Streams API and parallel Streams API for enabling parallel processing of collections in distributed environment.\nHands on Experience in developing and designing the Micro Services using REST framework and Spring Boot. \nHands on Experience in designing and implementing AWS Solutions using EC2, S3, EBS, Elastic Load balancer (ELB), VPC, Lambda. \nUtilized AWS EC2 instances for application installation and preferred S3 buckets for the storage.\nExpertise in developing the Web-Based application by implementation of frameworks like Struts (Struts, Tag Libraries and Struts custom validation rules, Tiles), Spring (Spring MVC, Spring Web Flow, Spring IOC, Spring AOP, Spring Security, Spring Boot, Spring Data, Spring Batch), AJAX frameworks (Rich Faces, My Faces) and ORM frameworks like Hibernate and Mybatis.\nExpertise in implementing Web Services, related technologies & frame works: WSDL, SOAP, REST, JAX-WS, JAXB, JAX-RPC, AXIS and Jersey, SOAP UI and producing client utilizing Eclipse for Web Services consumption.\nDiverse experience utilizing tools in N-tier and Micro services architecture applications using Spring Boot, Spring Cloud config, Netflix OSS components(Eureka, Zuul, Hystrix), Pivotal Cloud Foundry, AWS, Rabbitmq, Kafka, Zookeeper, Cassandra, MySQL, Restful Web Services.\nHands on Experience in core java concepts like Collection Framework, Multi-threading, Generics, Annotations, Serialization, Thread pools, JavaBeans, Externalization\nExperienced in XML technologies like DTD, XSD, XSLT and parses like DOM, SAX and JAXB.\nHands on Experience at writing composite SQL queries, procedures, Triggers and stored procedures in various databases such as MySQL, Oracle and Cassandra.\nMade the integration of data in several applications in favor JSON documents with dynamic schemas using MongoDB (NoSQL) database. \nWorked on Node.js and MongoDB data store procedures to satisfy various business requirements of the application.\nExperienced in Middleware persistence framework like Hibernate/JPA for mapping Java classes with database and utilizing Hibernate Query Language (HQL).\nInstallation and configuration of Active MQ, Open MQ, IBM MQ Series and caching software like Oracle Coherence, Redis, Memcached and IBM ExtremeScale.\nExperienced in managing the security part of the application using technologies related to SSO.\nSingle sign-on (SSO) and multi-factor authentication with this property a user logs in with a single ID and password to gain access to a connected system or systems without using different usernames or passwords, or in some configurations seamlessly sign on at each system.\nInvolved in Authorization, Authentications & SSO using LDAP & AD.\nExperience in configuring and deploying the applications on application servers like WebSphere, Weblogic, JBoss and Glassfish.\nExpertise in performing the unit testing using JUnit, integration and deploying the applications using tools such as ANT and Maven, debugging through log4j.\nExperienced in developing Automation Scripts using Selenium Web-driver\nExperienced in JMS over messaging to exchange the information in more reliable and asynchronous way in enterprise Applications. Used Apache Active MQ and Apache Camel providers.\nActively involved in the DevOps streamlining process through Jenkins CI and CD Release Automation.\nStrong working experience in Cloud technologies like Pivotal Cloud Foundry (PCF), spring boot, Spring Cloud Config Server (SCCS), Jersey in spring boot, Service Registry (Eureka) on new development project as well as migration to traditional project on Cloud.\nExperience in implementing security models OAUTH2 and SAML for authentication/authorization using Spring Security and IAM Cloud Security. \nExperience in deploying the Application into Docker container and made easily accessible at runtime using Cloud Foundry and other cloud services like AWS, Netflix Eureka.\n Strong technical, administration, &mentoring knowledge in Apache Spark and Datastax Cassandra.\nExperienced in using streaming software like: Apache Storm, Kafka, Spark, RabbitMQ and integrating with APIs [Restful] with APIGEE and Layer7 \nExperienced in designing and developing asynchronous event based framework based on messaging infrastructure to process huge volume of messages using Solace queues, Apache Kafka, Storm and Zookeeper. Knowledge and experience in job work-flow scheduling and monitoring tools like Oozie and Zookeeper.\nKnowledge in testing web application vulnerabilities, OWASP is used as a guide in this review and testing process.\nExperienced in using JSON as the data exchange format and Swagger to provide the contracts between UI and middleware.\nExperience in writing shell scripting for deployment process and expertise in sharing files between Linux boxes and windows using the WinSCP, a secure FTP, SCP client for Microsoft Windows\nExperience in developing unit testing frameworks using JUnit, JMeter, DB Unit, Mockito and Groovy Spock based on test first or test driven methodology.\nExperienced in designing and implementing sw business rules using DROOLS framework. \nExperience in handling HP Fortify issues, Sonar, PMD.\nExtensive experience with Java complaint IDE’s like IBM RAD , IBM WSAD, Eclipse, Spring  STS and Intellij IDEA.\nWorked on production 0 for the client and business user application. Also supported critical business applications as L2 production support engineer."
+    },
+    {
+      "title": "Experience in implementation of Web-based and Stand alone applications using concepts of Object Oriented Design (OOD), Object Oriented Analysis (OOA),Object Oriented Programming (OOP).",
+      "company": "Hands on experience with various application design patterns like MVC, MVVC, MVP and GWT.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Designed and developed software applications using Java, Multithreading, Servlet, AngularJS, Bootstrap 3, JSP, JSTL, HTML, JavaScript, Ext JS, Groovy, Grails, EJB, JMS, XML, XSL, JSF, Ajax, JQuery, Adobe Flex 3, GWT, ADF etc.\nUsed Angular 2, TypeScript, Webpack, ES6 Features to develop the application. \nTurn mockups and design into pages complete with HTML/HTML5, CSS/CSS3, JavaScript and Angular2.\nExperience with Java 1.8 features such as Lambda Expressions for making anonymous inline function calls by using functional Interfaces which makes code readable and concise. \nWorked with Java 1.8 Streams API and parallel Streams API for enabling parallel processing of collections in distributed environment.\nHands on Experience in developing and designing the Micro Services using REST framework and Spring Boot. \nHands on Experience in designing and implementing AWS Solutions using EC2, S3, EBS, Elastic Load balancer (ELB), VPC, Lambda. \nUtilized AWS EC2 instances for application installation and preferred S3 buckets for the storage.\nExpertise in developing the Web-Based application by implementation of frameworks like Struts (Struts, Tag Libraries and Struts custom validation rules, Tiles), Spring (Spring MVC, Spring Web Flow, Spring IOC, Spring AOP, Spring Security, Spring Boot, Spring Data, Spring Batch), AJAX frameworks (Rich Faces, My Faces) and ORM frameworks like Hibernate and Mybatis.\nExpertise in implementing Web Services, related technologies & frame works: WSDL, SOAP, REST, JAX-WS, JAXB, JAX-RPC, AXIS and Jersey, SOAP UI and producing client utilizing Eclipse for Web Services consumption.\nDiverse experience utilizing tools in N-tier and Micro services architecture applications using Spring Boot, Spring Cloud config, Netflix OSS components(Eureka, Zuul, Hystrix), Pivotal Cloud Foundry, AWS, Rabbitmq, Kafka, Zookeeper, Cassandra, MySQL, Restful Web Services.\nHands on Experience in core java concepts like Collection Framework, Multi-threading, Generics, Annotations, Serialization, Thread pools, JavaBeans, Externalization\nExperienced in XML technologies like DTD, XSD, XSLT and parses like DOM, SAX and JAXB.\nHands on Experience at writing composite SQL queries, procedures, Triggers and stored procedures in various databases such as MySQL, Oracle and Cassandra.\nMade the integration of data in several applications in favor JSON documents with dynamic schemas using MongoDB (NoSQL) database. \nWorked on Node.js and MongoDB data store procedures to satisfy various business requirements of the application.\nExperienced in Middleware persistence framework like Hibernate/JPA for mapping Java classes with database and utilizing Hibernate Query Language (HQL).\nInstallation and configuration of Active MQ, Open MQ, IBM MQ Series and caching software like Oracle Coherence, Redis, Memcached and IBM ExtremeScale.\nExperienced in managing the security part of the application using technologies related to SSO.\nSingle sign-on (SSO) and multi-factor authentication with this property a user logs in with a single ID and password to gain access to a connected system or systems without using different usernames or passwords, or in some configurations seamlessly sign on at each system.\nInvolved in Authorization, Authentications & SSO using LDAP & AD.\nExperience in configuring and deploying the applications on application servers like WebSphere, Weblogic, JBoss and Glassfish.\nExpertise in performing the unit testing using JUnit, integration and deploying the applications using tools such as ANT and Maven, debugging through log4j.\nExperienced in developing Automation Scripts using Selenium Web-driver\nExperienced in JMS over messaging to exchange the information in more reliable and asynchronous way in enterprise Applications. Used Apache Active MQ and Apache Camel providers.\nActively involved in the DevOps streamlining process through Jenkins CI and CD Release Automation.\nStrong working experience in Cloud technologies like Pivotal Cloud Foundry (PCF), spring boot, Spring Cloud Config Server (SCCS), Jersey in spring boot, Service Registry (Eureka) on new development project as well as migration to traditional project on Cloud.\nExperience in implementing security models OAUTH2 and SAML for authentication/authorization using Spring Security and IAM Cloud Security. \nExperience in deploying the Application into Docker container and made easily accessible at runtime using Cloud Foundry and other cloud services like AWS, Netflix Eureka.\n Strong technical, administration, &mentoring knowledge in Apache Spark and Datastax Cassandra.\nExperienced in using streaming software like: Apache Storm, Kafka, Spark, RabbitMQ and integrating with APIs [Restful] with APIGEE and Layer7 \nExperienced in designing and developing asynchronous event based framework based on messaging infrastructure to process huge volume of messages using Solace queues, Apache Kafka, Storm and Zookeeper. Knowledge and experience in job work-flow scheduling and monitoring tools like Oozie and Zookeeper.\nKnowledge in testing web application vulnerabilities, OWASP is used as a guide in this review and testing process.\nExperienced in using JSON as the data exchange format and Swagger to provide the contracts between UI and middleware.\nExperience in writing shell scripting for deployment process and expertise in sharing files between Linux boxes and windows using the WinSCP, a secure FTP, SCP client for Microsoft Windows\nExperience in developing unit testing frameworks using JUnit, JMeter, DB Unit, Mockito and Groovy Spock based on test first or test driven methodology.\nExperienced in designing and implementing sw business rules using DROOLS framework. \nExperience in handling HP Fortify issues, Sonar, PMD.\nExtensive experience with Java complaint IDE’s like IBM RAD , IBM WSAD, Eclipse, Spring  STS and Intellij IDEA.\nWorked on production 0 for the client and business user application. Also supported critical business applications as L2 production support engineer."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Ba",
+      "context": "ife Cycle (SDLC) such as Planning, Analysis, Design, Implementation, Testing and Maintenance of Web Based, Client-Server, Dev-ops tools, Software Configuration and Build/Release Management and N-tier Ar"
+    },
+    {
+      "degree": "ba",
+      "context": "business applications in development, designing, testing, building frameworks and implementing web-based Client-Server and Middleware multi-tier distributed environments using Java, J2EE.\nExperience in"
+    },
+    {
+      "degree": "ba",
+      "context": "iddleware multi-tier distributed environments using Java, J2EE.\nExperience in implementation of Web-based and Stand alone applications using concepts of Object Oriented Design (OOD), Object Oriented Ana"
+    },
+    {
+      "degree": "BS",
+      "context": "k and Spring Boot. \nHands on Experience in designing and implementing AWS Solutions using EC2, S3, EBS, Elastic Load balancer (ELB), VPC, Lambda. \nUtilized AWS EC2 instances for application installation"
+    },
+    {
+      "degree": "ba",
+      "context": ". \nHands on Experience in designing and implementing AWS Solutions using EC2, S3, EBS, Elastic Load balancer (ELB), VPC, Lambda. \nUtilized AWS EC2 instances for application installation and preferred S3"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

@@ -1,0 +1,83 @@
+{
+  "full_name": "Front Controller",
+  "email": "naveen.snr87@gmail.com",
+  "phone": "347-921-1618",
+  "location": "Singleton",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "Angular",
+    "Git",
+    "REST",
+    "HTML",
+    "CSS",
+    "Docker",
+    "Scrum",
+    "Node.js",
+    "Spring",
+    "SOA",
+    "JPA",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "Unix",
+    "SQL",
+    "Python",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Design Patterns",
+    "Salesforce",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Expertise in developing UI using JSP, HTML5, CSS3, Java Script, Bootstrap, jQuery, Ajax, Angular JS and Node.js.",
+      "company": "Hands on experience with different Spring framework modules like Spring Core, Spring AOP, Spring MVC, s, Spring Security, Spring Data and Spring Boot.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience with Java 8 features such as lambda expressions, Streams and Parallel Operations.\nExperience in developing the application with Service Oriented Architecture (SOA) and Micro Services Architecture and Test-Driven Development.\nHands-on experience on various AWS Cloud services like EC2, optRoute53, EBS, Auto Scaling, VPC, Cloud      Formation, S3, RDS, Amazon Elastic Load Balancing, IAM, Cloud Watch and other services of the AWS infrastructure like Dynamo DB, SQS and EMR focusing on high-availability, fault tolerance and auto-scaling.\nHaving Good experience in developing and migrating existing application into cloud-based platforms like Amazon Web Services (AWS) and Pivotal Cloud Foundry. \nExpert in Core Java with strong understanding of Garbage Collector, Collections, Multithreading, Event Handling, Exception Handling and Generics.\nDeveloped Web-based enterprise applications using Java/J2EE, Core Java, Servlets, JDBC, Hibernate, Web Services (SOAP and REST) and MVC Framework (Struts, Spring MVC).\nStrong experience in developing and consuming SOAP and RESTful based Web Services.\nExpertise in XML technologies like DTD, XSD, XSLT and various parsers like DOM, SAX and JAXB.  \nExperience using persistence framework like Hibernate, JPA for mapping java classes with Database and using HQL (Hibernate Query Language).\nExtensive knowledge in developing java persistence API (JPA) layer using Mybatis.\nExperienced in implementation of JMS to exchange information over reliable channel in an asynchronous way by using Active MQ, Rabbit MQ as a message queue.\nExperience in developing XML based Web Services (SOAP/UDDI/WSDL) using Top Down and Bottom Up approach and REST based services with JAX-RS, Jersey and Spring Integration.\nStrong experience in database design using PL/SQL to write tables, Stored Procedures, Functions, Triggers, Indexers and proficiency in writing complex queries to retrieve data.\nExpertise in using JDBC and Hibernate for connection and access to databases.\nGood experience with Relational databases like Oracle, My SQL, MS SQL Server, IBM DB2 and No SQL databases like Mongo DB, Cassandra and Dynamo DB.\nExperience with application servers like Web Logic, JBOSS, Apache Tomcat and IBM Web Sphere.\nExpertise in using various IDE tools like Spring Tool Suite, RAD, Eclipse and IntelliJ.\nProficient in Continuous Integration and Continuous Deployment tools like Jenkins.\nExperience with JUnit and Mockito in developing test cases and Log4J in determining application functionality.\nHaving Experience on UNIX, LINUX, Python Shell Scripting and Deployment of Applications in Server.\nExperience working with version control tools like Git Hub, Subversion(SVN) and CVS. \nExperience with build automation tools like Gradle, ANT and Maven for builds and deployments to different environments.\nStrong interpersonal and communication skills and self-motivated individual showing ability to learn and use new technologies and frameworks in considerably less time.\nTechnical Skills:"
+    },
+    {
+      "title": "Expertise in developing UI using JSP, HTML5, CSS3, Java Script, Bootstrap, jQuery, Ajax, Angular JS and Node.js.",
+      "company": "Hands on experience with different Spring framework modules like Spring Core, Spring AOP, Spring MVC, s, Spring Security, Spring Data and Spring Boot.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience with Java 8 features such as lambda expressions, Streams and Parallel Operations.\nExperience in developing the application with Service Oriented Architecture (SOA) and Micro Services Architecture and Test-Driven Development.\nHands-on experience on various AWS Cloud services like EC2, optRoute53, EBS, Auto Scaling, VPC, Cloud      Formation, S3, RDS, Amazon Elastic Load Balancing, IAM, Cloud Watch and other services of the AWS infrastructure like Dynamo DB, SQS and EMR focusing on high-availability, fault tolerance and auto-scaling.\nHaving Good experience in developing and migrating existing application into cloud-based platforms like Amazon Web Services (AWS) and Pivotal Cloud Foundry. \nExpert in Core Java with strong understanding of Garbage Collector, Collections, Multithreading, Event Handling, Exception Handling and Generics.\nDeveloped Web-based enterprise applications using Java/J2EE, Core Java, Servlets, JDBC, Hibernate, Web Services (SOAP and REST) and MVC Framework (Struts, Spring MVC).\nStrong experience in developing and consuming SOAP and RESTful based Web Services.\nExpertise in XML technologies like DTD, XSD, XSLT and various parsers like DOM, SAX and JAXB.  \nExperience using persistence framework like Hibernate, JPA for mapping java classes with Database and using HQL (Hibernate Query Language).\nExtensive knowledge in developing java persistence API (JPA) layer using Mybatis.\nExperienced in implementation of JMS to exchange information over reliable channel in an asynchronous way by using Active MQ, Rabbit MQ as a message queue.\nExperience in developing XML based Web Services (SOAP/UDDI/WSDL) using Top Down and Bottom Up approach and REST based services with JAX-RS, Jersey and Spring Integration.\nStrong experience in database design using PL/SQL to write tables, Stored Procedures, Functions, Triggers, Indexers and proficiency in writing complex queries to retrieve data.\nExpertise in using JDBC and Hibernate for connection and access to databases.\nGood experience with Relational databases like Oracle, My SQL, MS SQL Server, IBM DB2 and No SQL databases like Mongo DB, Cassandra and Dynamo DB.\nExperience with application servers like Web Logic, JBOSS, Apache Tomcat and IBM Web Sphere.\nExpertise in using various IDE tools like Spring Tool Suite, RAD, Eclipse and IntelliJ.\nProficient in Continuous Integration and Continuous Deployment tools like Jenkins.\nExperience with JUnit and Mockito in developing test cases and Log4J in determining application functionality.\nHaving Experience on UNIX, LINUX, Python Shell Scripting and Deployment of Applications in Server.\nExperience working with version control tools like Git Hub, Subversion(SVN) and CVS. \nExperience with build automation tools like Gradle, ANT and Maven for builds and deployments to different environments.\nStrong interpersonal and communication skills and self-motivated individual showing ability to learn and use new technologies and frameworks in considerably less time.\nTechnical Skills:"
+    }
+  ],
+  "education": [
+    {
+      "degree": "bs",
+      "context": "best opportunity for further development of my abilities, skills and knowledge in an established substantial firm with long term career growth possibilities. I strongly believe that I will highly contr"
+    },
+    {
+      "degree": "bs",
+      "context": "ns like Singleton, Factory Pattern, Prototype, Business Delegate, Session Facade, Service locator, Observer, Decorator, Front Controller and DAO pattern.\nExpertise in developing UI using JSP, HTML5, CSS"
+    },
+    {
+      "degree": "BS",
+      "context": "d Test-Driven Development.\nHands-on experience on various AWS Cloud services like EC2, optRoute53, EBS, Auto Scaling, VPC, Cloud      Formation, S3, RDS, Amazon Elastic Load Balancing, IAM, Cloud Watch"
+    },
+    {
+      "degree": "Ba",
+      "context": "es like EC2, optRoute53, EBS, Auto Scaling, VPC, Cloud      Formation, S3, RDS, Amazon Elastic Load Balancing, IAM, Cloud Watch and other services of the AWS infrastructure like Dynamo DB, SQS and EMR f"
+    },
+    {
+      "degree": "ba",
+      "context": "nd auto-scaling.\nHaving Good experience in developing and migrating existing application into cloud-based platforms like Amazon Web Services (AWS) and Pivotal Cloud Foundry. \nExpert in Core Java with st"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

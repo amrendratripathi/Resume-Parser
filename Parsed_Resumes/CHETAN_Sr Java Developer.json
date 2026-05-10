@@ -1,0 +1,80 @@
+{
+  "full_name": "Java Developer",
+  "email": "booram.chai@gmail.com",
+  "phone": "405-896-0512",
+  "location": "Jenkins",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "Angular",
+    "Git",
+    "Microservices",
+    "REST",
+    "HTML",
+    "CSS",
+    "Scrum",
+    "Node.js",
+    "Spring",
+    "SOA",
+    "JPA",
+    "Jenkins",
+    "Agile",
+    "Linux",
+    "Unix",
+    "MongoDB",
+    "SQL",
+    "NoSQL",
+    "AWS",
+    "JavaScript",
+    "Design Patterns",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Experience in applying best-practice design patterns and strategies to enterprise applications to reduce tight coupling, maximize performance, and reduce maintenance/extensibility risks.",
+      "company": "Implemented microservices using Spring Boot, spring based microservices, and enabled discovery using eureka server.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience in working with various Web and Application servers including Apache Tomcat, IBM Web Sphere, JBoss and Web logic.\nKnowledge on different databases like Oracle, My SQL, Ms-Access, SQL Servers and writing PL/SQL packages, procedures, Functions, triggers using SQL Plus.\nWorked on various operating systems like Solaris, Linux. \nKnowledge in migration of systems, upgraded many projects to higher java versions as well as migrating applications from application servers.\nCreation and managing Data Source, Database Connection Pools, Virtual Hosts, etc.\nFollow product architecture guidelines to deliver best product performance and maintainability.\nCode review and suggest improvements for better performance and standard coding practice.\nInvolved in the development of software architecture documentation like Technical Design Document.\nDesigned Architectural diagrams based up on the client requirements for their application hosting in the AWS Cloud Environments.\nParticipated in research of new technologies or tools as necessary to enhance or develop products.\nTechnical Skills:"
+    },
+    {
+      "title": "Experience in applying best-practice design patterns and strategies to enterprise applications to reduce tight coupling, maximize performance, and reduce maintenance/extensibility risks.",
+      "company": "Implemented microservices using Spring Boot, spring based microservices, and enabled discovery using eureka server.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience in working with various Web and Application servers including Apache Tomcat, IBM Web Sphere, JBoss and Web logic.\nKnowledge on different databases like Oracle, My SQL, Ms-Access, SQL Servers and writing PL/SQL packages, procedures, Functions, triggers using SQL Plus.\nWorked on various operating systems like Solaris, Linux. \nKnowledge in migration of systems, upgraded many projects to higher java versions as well as migrating applications from application servers.\nCreation and managing Data Source, Database Connection Pools, Virtual Hosts, etc.\nFollow product architecture guidelines to deliver best product performance and maintainability.\nCode review and suggest improvements for better performance and standard coding practice.\nInvolved in the development of software architecture documentation like Technical Design Document.\nDesigned Architectural diagrams based up on the client requirements for their application hosting in the AWS Cloud Environments.\nParticipated in research of new technologies or tools as necessary to enhance or develop products.\nTechnical Skills:"
+    }
+  ],
+  "education": [
+    {
+      "degree": "BA",
+      "context": "CHETAN BABU \nMobile: 405-896-0512\nEmail: booram.chai@gmail.com\nProfessional Summary:\nJava Developer with arou"
+    },
+    {
+      "degree": "bs",
+      "context": "te systems.\nCreated continuous delivery pipeline for CDT Directory to run the war, Ami and deploy jobs in Jenkins brew master instance, which reduces the time for the deployment of Microservices.\nExpert"
+    },
+    {
+      "degree": "ba",
+      "context": "nnotations to reduce time at the configuration level.\nExperienced in implementation of Web services based on Service Oriented Architecture (SOA) using SOAP, JAX-WS, WSDL using Apache AXIS and Cloud tech"
+    },
+    {
+      "degree": "ba",
+      "context": "ce, and reduce maintenance/extensibility risks.\nImplemented microservices using Spring Boot, spring based microservices, and enabled discovery using eureka server.\nExperience in working with various Web"
+    },
+    {
+      "degree": "ba",
+      "context": "on servers including Apache Tomcat, IBM Web Sphere, JBoss and Web logic.\nKnowledge on different databases like Oracle, My SQL, Ms-Access, SQL Servers and writing PL/SQL packages, procedures, Functions,"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

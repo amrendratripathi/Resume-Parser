@@ -1,0 +1,66 @@
+{
+  "full_name": "Equities",
+  "email": null,
+  "phone": null,
+  "location": "Mclean",
+  "skills": [
+    "Unix",
+    "Excel",
+    "HTML",
+    "SQL",
+    "Java",
+    "AWS",
+    "Tableau",
+    "Scrum",
+    "Oracle",
+    "Salesforce",
+    "Agile",
+    "JIRA",
+    "ETL"
+  ],
+  "experiences": [
+    {
+      "title": "Executed test cases for the Mutual fund team and Retail trading, Equities and brokerage.",
+      "company": "Worked as Business Analyst on Regulatory compliance projects for automation on reports to the regulator.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Business Analyst for project regarding trading of commodities using Market Data System (MDS) as a global data provider in market prices, futures & options, brokerage and Equities including assisting Front Office Operations division. \nWorked on FX and Mortgage servicing involving Brokerage services platform integration and design. \nWorked on Agile and Waterfall methodologies on compliance projects. \nExperienced in evaluation of Trading systems for Mutual funds and brokerage\nCreated business process models via workflow diagrams and system modeling using UML diagrams and data flow diagrams. \nExperienced in SDLC and Project management for projects with medium complexity.\nAnalyzed “As Is” and “To Be” business processes and experience in converting these requirements into technical specifications. \nPerformed data analysis with SQL queries for retrieving, maintaining and organizing data.  \nConducted User Acceptance Testing (UAT). Performing preliminary investigation for early analysis of existing systems.\nExpert in designing detail system use cases, user stories, developing business test cases and working with QA teams during testing phase thereby facilitating acceptance testing with stakeholders and business users"
+    },
+    {
+      "title": "Executed test cases for the Mutual fund team and Retail trading, Equities and brokerage.",
+      "company": "Worked as Business Analyst on Regulatory compliance projects for automation on reports to the regulator.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Business Analyst for project regarding trading of commodities using Market Data System (MDS) as a global data provider in market prices, futures & options, brokerage and Equities including assisting Front Office Operations division. \nWorked on FX and Mortgage servicing involving Brokerage services platform integration and design. \nWorked on Agile and Waterfall methodologies on compliance projects. \nExperienced in evaluation of Trading systems for Mutual funds and brokerage\nCreated business process models via workflow diagrams and system modeling using UML diagrams and data flow diagrams. \nExperienced in SDLC and Project management for projects with medium complexity.\nAnalyzed “As Is” and “To Be” business processes and experience in converting these requirements into technical specifications. \nPerformed data analysis with SQL queries for retrieving, maintaining and organizing data.  \nConducted User Acceptance Testing (UAT). Performing preliminary investigation for early analysis of existing systems.\nExpert in designing detail system use cases, user stories, developing business test cases and working with QA teams during testing phase thereby facilitating acceptance testing with stakeholders and business users"
+    }
+  ],
+  "education": [
+    {
+      "degree": "ba",
+      "context": "ng system for Retail trading and mutual funds data and asset conversions for branch offices for Citibank, Capital One and Wells Fargo.\nBusiness Analyst/Project Manager/Data Analyst with over 11 years of"
+    },
+    {
+      "degree": "ba",
+      "context": "usiness Analyst for project regarding trading of commodities using Market Data System (MDS) as a global data provider in market prices, futures & options, brokerage and Equities including assisting Fron"
+    },
+    {
+      "degree": "ba",
+      "context": "n MBR reported to Senior Management and Stakeholders in the Mortgage, Loan and deposit sides of the bank. Branch and national level reporting were key highlights of this project. It also consisted of Da"
+    },
+    {
+      "degree": "Ba",
+      "context": "securities workflow for reporting.\nProvided Anti-Money Laundering review of State Street/Investors Bank and Trust clients.\nPerformed the Backend integration testing to ensure data consistency on front-"
+    },
+    {
+      "degree": "Ba",
+      "context": "ovided Anti-Money Laundering review of State Street/Investors Bank and Trust clients.\nPerformed the Backend integration testing to ensure data consistency on front-end by writing and executing SQL queri"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

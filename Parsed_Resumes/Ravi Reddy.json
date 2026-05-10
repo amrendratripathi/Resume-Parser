@@ -1,0 +1,87 @@
+{
+  "full_name": "Ravi Reddy\nSR",
+  "email": "rvk.reddy240@gmail.com",
+  "phone": "402-500-0041",
+  "location": "Hospitality",
+  "skills": [
+    "Apache",
+    "Java",
+    "Django",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "Angular",
+    "Git",
+    "Microservices",
+    "HTML",
+    "CSS",
+    "Scrum",
+    "Node.js",
+    "Elasticsearch",
+    "Spring",
+    "SOA",
+    "JPA",
+    "PHP",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "Unix",
+    "Confluence",
+    "SQL",
+    "NoSQL",
+    "Python",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Design Patterns",
+    "JIRA",
+    "ETL"
+  ],
+  "experiences": [
+    {
+      "title": "Working knowledge of Agile Scrum, Waterfall, and Rational Unified Process (RUP) methodologies.",
+      "company": "Excellent skills in debugging and bug-tracing.  Hands on Experience with Web Sphere MQ.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Build ETL processes utilizing SSIS and DTS, including FTP data from remote location, transform it, mart it to data warehouse and provide proper error handling and alerting.\nInstalled, Configured Cognos8.4/10 and Talend ETL on single and multi-server environments.\nExperience in Ant and Maven build tools for project development and deployment.\nExperience in configuration, Integration and Development with AWS (EC2, S3, and Cloud Front).\nExperience in writing and executing unit test cases using J Unit Testing Framework.\nDeployed applications using various Application/Webservers like IBM Web Sphere Application Server, JBoss, BEA Web Logic and Apache Tomcat.\nProficiency in NoSQL databases Cassandra and relational data modeling, object-relational integration (ORM), physical design/tuning. Experience in Preparation and execution of Test Cases.\nExtensively worked with Oracle, SQL Server, MySQL, Sybase, and DB2relational database management systems (RDBMS).\nStrong knowledge in designing and coding stored procedures, Triggers and Functions using PL/SQL and also fine-tuning the SQL queries. \nExperience in using configuration management build management tools like CVS, Mercurial, Subversion (SVN) and Rational Clear Case.\nExtensively worked on Windows, UNIX, AIX, Solaris and Red Hat Linux operating systems.\nPerformed lead, supportive and sharing roles with strong communicative and interpersonal skills in team-tasks."
+    },
+    {
+      "title": "Working knowledge of Agile Scrum, Waterfall, and Rational Unified Process (RUP) methodologies.",
+      "company": "Excellent skills in debugging and bug-tracing.  Hands on Experience with Web Sphere MQ.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Build ETL processes utilizing SSIS and DTS, including FTP data from remote location, transform it, mart it to data warehouse and provide proper error handling and alerting.\nInstalled, Configured Cognos8.4/10 and Talend ETL on single and multi-server environments.\nExperience in Ant and Maven build tools for project development and deployment.\nExperience in configuration, Integration and Development with AWS (EC2, S3, and Cloud Front).\nExperience in writing and executing unit test cases using J Unit Testing Framework.\nDeployed applications using various Application/Webservers like IBM Web Sphere Application Server, JBoss, BEA Web Logic and Apache Tomcat.\nProficiency in NoSQL databases Cassandra and relational data modeling, object-relational integration (ORM), physical design/tuning. Experience in Preparation and execution of Test Cases.\nExtensively worked with Oracle, SQL Server, MySQL, Sybase, and DB2relational database management systems (RDBMS).\nStrong knowledge in designing and coding stored procedures, Triggers and Functions using PL/SQL and also fine-tuning the SQL queries. \nExperience in using configuration management build management tools like CVS, Mercurial, Subversion (SVN) and Rational Clear Case.\nExtensively worked on Windows, UNIX, AIX, Solaris and Red Hat Linux operating systems.\nPerformed lead, supportive and sharing roles with strong communicative and interpersonal skills in team-tasks."
+    }
+  ],
+  "education": [
+    {
+      "degree": "bs",
+      "context": "g unit test cases using J Unit Testing Framework.\nDeployed applications using various Application/Webservers like IBM Web Sphere Application Server, JBoss, BEA Web Logic and Apache Tomcat.\nProficiency i"
+    },
+    {
+      "degree": "ba",
+      "context": "IBM Web Sphere Application Server, JBoss, BEA Web Logic and Apache Tomcat.\nProficiency in NoSQL databases Cassandra and relational data modeling, object-relational integration (ORM), physical design/tun"
+    },
+    {
+      "degree": "ba",
+      "context": "ce in Preparation and execution of Test Cases.\nExtensively worked with Oracle, SQL Server, MySQL, Sybase, and DB2relational database management systems (RDBMS).\nStrong knowledge in designing and coding"
+    },
+    {
+      "degree": "ba",
+      "context": "ion of Test Cases.\nExtensively worked with Oracle, SQL Server, MySQL, Sybase, and DB2relational database management systems (RDBMS).\nStrong knowledge in designing and coding stored procedures, Triggers"
+    },
+    {
+      "degree": "ba",
+      "context": "OFESSIONAL EXPERIENCE\nDescription: Reinsurance Group of America, Incorporated is a leader in the global life reinsurance industry .This project aims at Risk and Insurance management and deals with life"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

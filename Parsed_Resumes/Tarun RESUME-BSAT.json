@@ -1,0 +1,71 @@
+{
+  "full_name": "Breakdown Structure",
+  "email": null,
+  "phone": "335-476-8850",
+  "location": "Banking",
+  "skills": [
+    "Apache",
+    "Power BI",
+    "Oracle",
+    "Kafka",
+    "REST",
+    "Hadoop",
+    "HTML",
+    "Tableau",
+    "Scrum",
+    "Excel",
+    "SOA",
+    "BI",
+    "API",
+    "Agile",
+    "Confluence",
+    "SQL",
+    "Spark",
+    "JIRA",
+    "ETL"
+  ],
+  "experiences": [
+    {
+      "title": "Proficient in Requirement Traceability Matrix (RTM), Data Mapping Document, RACI Matrix, Test Plans, Test Scenarios, Test Cases, Test Procedures and Test Reports.",
+      "company": "Deft in prototyping wireframes, mock-ups and illustrating diagrams i.e. UML Use Case diagrams, Activity diagrams, Sequence diagrams, business process flowcharts and Data Modeling diagrams such as Conceptual, Logical, Physical, and Entity Relationship diagrams.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Expertise in performing GAP Analysis, SWOT Analysis, Cost Benefit Analysis, Risk Analysis, Feasibility Study, Fishbone Analysis, Tree Hypothesis, Benchmarking and Root-Cause Analysis \nAdept at creating User Stories and slicing Epics into Features and using Horizontal and Vertical slices based on business value and mentored best practices of TDD, BDD and ATDD. \nProficient in the writing user stories according to INVEST criteria and sub tasks by following SMART criterion, Acceptance criteria, Definition of Done , and Definition of Ready in Scrum \nFacilitated Sprint ceremonies for each sprint in Scrum Methodology as the Scrum Master and maintained Scrum artifacts such as impediments list, sprint burn-down, sprint burn-up charts.\nExperienced in Estimation techniques such as Planning poker, Bucket system, Relative Mass Valuation, T-shirt sizing; and Retrospective techniques such as Sail Boat, Star Fish, Glad Sad Mad \nAdept in writing and executing CRUD operations and complex SQL queries including complex joins, unions, grouping, aggregation, nested sub queries, triggers & stored procedures\nKnowledge of Data Warehouse architectures - Hub and spoke, federated, independent, centralized, along with ETL process, Star/Snowflake Schema, Facts, Dimensions, OLAP, MOLAP,  HOLAP\nAdept in analytics & reporting tools like Power BI, Tableau, and IBM Cognos for OLAP\nIn-depth knowledge of Hadoop Ecosystem including HDFS, YARN and libraries such as Hive, Pig, Spark, Impala, Sqoop, Flume, Storm, Oozie, Ambari, Mahout, and Kafka. \nIn-depth knowledge of SOA architecture , web services, APIs - SOAP, REST, XML, and JSON.\nExperienced in supervising Black-box Testing, System Testing and User Acceptance Testing (UAT).\nKnowledge of various regulatory acts such as PCIDSS, PCISSC, PA-DSS, Bank Secrecy Act, Dodd Frank wall Street Reform and Consumer Act, Sarbanes Oxley Act, Basel I,II,III FINCEN, OFAC.\nKnowledge of Credit card Transaction Life Cycle, Card Member Management Life Cycle, Credit Card Dispute Resolution Process, Anti Money Laundering process and various AML modules such as KYC, SAR, and CTR."
+    },
+    {
+      "title": "Proficient in Requirement Traceability Matrix (RTM), Data Mapping Document, RACI Matrix, Test Plans, Test Scenarios, Test Cases, Test Procedures and Test Reports.",
+      "company": "Deft in prototyping wireframes, mock-ups and illustrating diagrams i.e. UML Use Case diagrams, Activity diagrams, Sequence diagrams, business process flowcharts and Data Modeling diagrams such as Conceptual, Logical, Physical, and Entity Relationship diagrams.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Expertise in performing GAP Analysis, SWOT Analysis, Cost Benefit Analysis, Risk Analysis, Feasibility Study, Fishbone Analysis, Tree Hypothesis, Benchmarking and Root-Cause Analysis \nAdept at creating User Stories and slicing Epics into Features and using Horizontal and Vertical slices based on business value and mentored best practices of TDD, BDD and ATDD. \nProficient in the writing user stories according to INVEST criteria and sub tasks by following SMART criterion, Acceptance criteria, Definition of Done , and Definition of Ready in Scrum \nFacilitated Sprint ceremonies for each sprint in Scrum Methodology as the Scrum Master and maintained Scrum artifacts such as impediments list, sprint burn-down, sprint burn-up charts.\nExperienced in Estimation techniques such as Planning poker, Bucket system, Relative Mass Valuation, T-shirt sizing; and Retrospective techniques such as Sail Boat, Star Fish, Glad Sad Mad \nAdept in writing and executing CRUD operations and complex SQL queries including complex joins, unions, grouping, aggregation, nested sub queries, triggers & stored procedures\nKnowledge of Data Warehouse architectures - Hub and spoke, federated, independent, centralized, along with ETL process, Star/Snowflake Schema, Facts, Dimensions, OLAP, MOLAP,  HOLAP\nAdept in analytics & reporting tools like Power BI, Tableau, and IBM Cognos for OLAP\nIn-depth knowledge of Hadoop Ecosystem including HDFS, YARN and libraries such as Hive, Pig, Spark, Impala, Sqoop, Flume, Storm, Oozie, Ambari, Mahout, and Kafka. \nIn-depth knowledge of SOA architecture , web services, APIs - SOAP, REST, XML, and JSON.\nExperienced in supervising Black-box Testing, System Testing and User Acceptance Testing (UAT).\nKnowledge of various regulatory acts such as PCIDSS, PCISSC, PA-DSS, Bank Secrecy Act, Dodd Frank wall Street Reform and Consumer Act, Sarbanes Oxley Act, Basel I,II,III FINCEN, OFAC.\nKnowledge of Credit card Transaction Life Cycle, Card Member Management Life Cycle, Credit Card Dispute Resolution Process, Anti Money Laundering process and various AML modules such as KYC, SAR, and CTR."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Ba",
+      "context": "8 years working in the IT industry as business analyst and business system analyst, specializing in Banking, Financial Services and Investment sectors.\nA thorough understanding of the various SDLC metho"
+    },
+    {
+      "degree": "ba",
+      "context": "of the various SDLC methodologies and hands on experience working in Waterfall, Waterfall/Scrum/Kanban Hybrid and Agile-Scrum Framework with an in-depth knowledge of other industry standard SDLC method"
+    },
+    {
+      "degree": "ba",
+      "context": "ramework with an in-depth knowledge of other industry standard SDLC methodologies such as Scrum, Kanban and SAFe 4.0. \nPossess core leadership skills including communication, decision making, problem so"
+    },
+    {
+      "degree": "ba",
+      "context": "t at creating User Stories and slicing Epics into Features and using Horizontal and Vertical slices based on business value and mentored best practices of TDD, BDD and ATDD. \nProficient in the writing u"
+    },
+    {
+      "degree": "ba",
+      "context": "including HDFS, YARN and libraries such as Hive, Pig, Spark, Impala, Sqoop, Flume, Storm, Oozie, Ambari, Mahout, and Kafka. \nIn-depth knowledge of SOA architecture , web services, APIs - SOAP, REST, XM"
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

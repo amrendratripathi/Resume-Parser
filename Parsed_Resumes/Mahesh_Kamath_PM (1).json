@@ -1,0 +1,63 @@
+{
+  "full_name": "Bangalore",
+  "email": "asmith@nichesoftsolutions.com",
+  "phone": "832-775-8735",
+  "location": "Defining",
+  "skills": [
+    "Unix",
+    "SAP",
+    "SQL",
+    "Java",
+    "Go",
+    "Windows",
+    "Scrum",
+    "Oracle",
+    "Agile",
+    "Linux"
+  ],
+  "experiences": [
+    {
+      "title": "Experience in Leading Manual, Automation & Performance testing projects",
+      "company": "Experience in Defining and Implementing Quality Assurance Processes",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Expertise conducting analysis of the various paths a software program can go and develop a software testing strategy that addresses all possibilities \nHands on Experience in Coordinating between cross functional teams across the globe\nInvolved in all phases of SDLC and good knowledge in Agile Methodologies like SCRUM and Test-Driven development etc.\nExperienced in complete project life cycle development including Analysis, Design, Coding, Unit Testing, Integration Testing, System Testing, UAT & Maintenance.\nHighly proficient in using the defect-tracking tools like HP Quality Center, HP ALM and Rational Clear Quest\nInvolved in creating Project Software Process Handbook, Risk Plan, Task Tracking, Project Status reports (Daily, Weekly and Monthly), Training Plan, Resource Plan and Project Metrics.\nStrong problem solving, judgment and decision making skills\nExperience in Documentation of testing procedures using \nExcellent organizational skills, ability to prioritize and work independently on multiple ongoing tasks"
+    },
+    {
+      "title": "Experience in Leading Manual, Automation & Performance testing projects",
+      "company": "Experience in Defining and Implementing Quality Assurance Processes",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Expertise conducting analysis of the various paths a software program can go and develop a software testing strategy that addresses all possibilities \nHands on Experience in Coordinating between cross functional teams across the globe\nInvolved in all phases of SDLC and good knowledge in Agile Methodologies like SCRUM and Test-Driven development etc.\nExperienced in complete project life cycle development including Analysis, Design, Coding, Unit Testing, Integration Testing, System Testing, UAT & Maintenance.\nHighly proficient in using the defect-tracking tools like HP Quality Center, HP ALM and Rational Clear Quest\nInvolved in creating Project Software Process Handbook, Risk Plan, Task Tracking, Project Status reports (Daily, Weekly and Monthly), Training Plan, Resource Plan and Project Metrics.\nStrong problem solving, judgment and decision making skills\nExperience in Documentation of testing procedures using \nExcellent organizational skills, ability to prioritize and work independently on multiple ongoing tasks"
+    }
+  ],
+  "education": [
+    {
+      "degree": "ba",
+      "context": "functional specifications and designing customized solutions for the same\nCreating& monitoring database backups and ensuring smooth operations \nExpertise:\nGood knowledge in Configuration and Change Man"
+    },
+    {
+      "degree": "ba",
+      "context": "tional specifications and designing customized solutions for the same\nCreating& monitoring database backups and ensuring smooth operations \nExpertise:\nGood knowledge in Configuration and Change Manageme"
+    },
+    {
+      "degree": "Ba",
+      "context": "e\tNICHE Software Solutions INC. Texas USA\nMay’10 – Mar’17\tHewlett Packard Software India Pvt. Ltd., Bangalore as QA Manager (Project, Program and People) @ USA\nOct’05 – May’10\tIBM India Pvt. Ltd. (ISL),"
+    },
+    {
+      "degree": "Ba",
+      "context": "galore as QA Manager (Project, Program and People) @ USA\nOct’05 – May’10\tIBM India Pvt. Ltd. (ISL), Bangalore\nGrowth Path:\nOct’05 – Apr’08\tQA Lead\nApr’08 – May’10\tQA Manager (People & Project) \nJul’01 –"
+    },
+    {
+      "degree": "ba",
+      "context": "re Inc., Lenexa, U.S.A. as Software Engineer\nNov’99 – Jan’01\t\tINFORMIX Software India Pvt. Ltd., Bombay as Software Engineer \nKey Result Areas:\nPerformed functional testing of the new features of DB2\nHa"
+    }
+  ],
+  "certifications": [
+    "SCRUM",
+    "SAP"
+  ],
+  "total_experience_years": null
+}

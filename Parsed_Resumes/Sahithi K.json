@@ -1,0 +1,79 @@
+{
+  "full_name": "Java",
+  "email": "sahithi.javadev8@gmail.com",
+  "phone": null,
+  "location": "IO",
+  "skills": [
+    "Apache",
+    "Java",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "Angular",
+    "Git",
+    "Microservices",
+    "REST",
+    "HTML",
+    "CSS",
+    "Scrum",
+    "Spring",
+    "SOA",
+    "JPA",
+    "Jenkins",
+    "Agile",
+    "Linux",
+    "Unix",
+    "MongoDB",
+    "SQL",
+    "AWS",
+    "JavaScript",
+    "Windows",
+    "Design Patterns",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Extensive experience using JSF, Servlets, JSP, JDBC, JMS, JSTL and JNDI.",
+      "company": "SDLC: Software development experience in object oriented programming, design and development of Multi-Tier distributed, Enterprise applications.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experienced with hands on development in various Spring components like Spring MVC, AOP, Spring IOC, Spring JDBC, Spring JPA, Spring Securities and Spring Batch, Spring Boot, Spring Microservices, and swagger apis.\nExpertise in IDEs for software development like NetBeans, Eclipse, Eclipse STS, RAD, and JDeveloper.\nExperience in working with various Application Servers like IBM Web Sphere, Web Logic, JBoss and Apache Tomcat Servers.\nExpert in frontend technologies such as HTML,HTML5, CSS, JavaScript, JQuery, Angular JS, AJAX, JSTL and JSON.\nExpertise in XML and related technologies like XSL, XSLT and parsers like JAXP (SAX, DOM) and JAXB.\nPossess work experience with middleware technologies like MQ-Series, Oracle Fusion (BPEL and OSB), Apache CAMEL.\nExperience in NodeJS, implementing NodeJS callbacks, NodeJS web server, NodeJS Restful apis.\nExperience in defining integration using Apache Camel routes and Message channels.\nExperience in defining CAMEL content based switches for flow deviation.\nProficient in OOAD Technologies developing Use Cases, Activity diagrams, Sequence Diagrams and Class diagrams using case tools like Microsoft Visio and Rational Rose.\nGood experience in working with Spring Boot, Spring Microservice,  discovery server like Netflix Eureka Server.\nExperience in Database Design, Creation and management of Schemas, writing Stored Procedures, functions, Triggers, DDL, DML SQL queries. Experience in writing SQL and PL/SQL programming.\nInvolved in building and deploying Apache ANT/ MAVEN scripts, debugging through logging frameworks like log4j, automated build tool with Jenkins.\nExpert in Various Agile methodologies like SCRUM, Test Driven Development, Incremental & Iteration methodology and Pair Programming as well as implementing Waterfall model. To track the progress of Agile process used JIRA.\nExperience in web services technologies like REST, SOAP, WSDL, JMS and Service Oriented Architecture (SOA).\nExperience in developing web application using test driven methodologies (TDD) and Junit as a testing framework..\nExperience in writing test cases using Mockito, PowerMock. Used MockMVC to write integration test cases.\nExperience in working with AWS (Amazon Web Services), EC2, RDS, Dynamo DB, S3, Cloud Formation Templates.\nExperience in dealing with CI/CD tools like Jenkins, Git Stash, Ansible, Chef, Dockers.\nExperienced in working with different operating systems Windows, UNIX, and LINUX.\nExpertise in various version control tools such as SVN, CVS, Git and Clear Case.\nExperienced in performance dealing and server scaling using tools like Wily Interscope, JProfiler, JMeter, VisualVM."
+    },
+    {
+      "title": "Extensive experience using JSF, Servlets, JSP, JDBC, JMS, JSTL and JNDI.",
+      "company": "SDLC: Software development experience in object oriented programming, design and development of Multi-Tier distributed, Enterprise applications.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experienced with hands on development in various Spring components like Spring MVC, AOP, Spring IOC, Spring JDBC, Spring JPA, Spring Securities and Spring Batch, Spring Boot, Spring Microservices, and swagger apis.\nExpertise in IDEs for software development like NetBeans, Eclipse, Eclipse STS, RAD, and JDeveloper.\nExperience in working with various Application Servers like IBM Web Sphere, Web Logic, JBoss and Apache Tomcat Servers.\nExpert in frontend technologies such as HTML,HTML5, CSS, JavaScript, JQuery, Angular JS, AJAX, JSTL and JSON.\nExpertise in XML and related technologies like XSL, XSLT and parsers like JAXP (SAX, DOM) and JAXB.\nPossess work experience with middleware technologies like MQ-Series, Oracle Fusion (BPEL and OSB), Apache CAMEL.\nExperience in NodeJS, implementing NodeJS callbacks, NodeJS web server, NodeJS Restful apis.\nExperience in defining integration using Apache Camel routes and Message channels.\nExperience in defining CAMEL content based switches for flow deviation.\nProficient in OOAD Technologies developing Use Cases, Activity diagrams, Sequence Diagrams and Class diagrams using case tools like Microsoft Visio and Rational Rose.\nGood experience in working with Spring Boot, Spring Microservice,  discovery server like Netflix Eureka Server.\nExperience in Database Design, Creation and management of Schemas, writing Stored Procedures, functions, Triggers, DDL, DML SQL queries. Experience in writing SQL and PL/SQL programming.\nInvolved in building and deploying Apache ANT/ MAVEN scripts, debugging through logging frameworks like log4j, automated build tool with Jenkins.\nExpert in Various Agile methodologies like SCRUM, Test Driven Development, Incremental & Iteration methodology and Pair Programming as well as implementing Waterfall model. To track the progress of Agile process used JIRA.\nExperience in web services technologies like REST, SOAP, WSDL, JMS and Service Oriented Architecture (SOA).\nExperience in developing web application using test driven methodologies (TDD) and Junit as a testing framework..\nExperience in writing test cases using Mockito, PowerMock. Used MockMVC to write integration test cases.\nExperience in working with AWS (Amazon Web Services), EC2, RDS, Dynamo DB, S3, Cloud Formation Templates.\nExperience in dealing with CI/CD tools like Jenkins, Git Stash, Ansible, Chef, Dockers.\nExperienced in working with different operating systems Windows, UNIX, and LINUX.\nExpertise in various version control tools such as SVN, CVS, Git and Clear Case.\nExperienced in performance dealing and server scaling using tools like Wily Interscope, JProfiler, JMeter, VisualVM."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelor of Technology in Computer Science, JNTU, India.\nPROFESSIONAL EXPERIENCE\nWFS, FL"
+    },
+    {
+      "degree": "ba",
+      "context": "Aug 2015 – Present\nSenior Java Fullstack Developer\nWorld Fuel Service is a leading global fuel logistics company, principally engaged in the marketing, sale and distribution of Aviation, M"
+    },
+    {
+      "degree": "ba",
+      "context": "ale and distribution of Aviation, Marine and Land fuel products and related services on a worldwide basis. Customers value its competitive fuel prices, trade credit availability, fuel price risk managem"
+    },
+    {
+      "degree": "ma",
+      "context": "Developer\nWorld Fuel Service is a leading global fuel logistics company, principally engaged in the marketing, sale and distribution of Aviation, Marine and Land fuel products and related services on a"
+    },
+    {
+      "degree": "Ma",
+      "context": "al fuel logistics company, principally engaged in the marketing, sale and distribution of Aviation, Marine and Land fuel products and related services on a worldwide basis. Customers value its competiti"
+    }
+  ],
+  "certifications": [
+    "AWS",
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

@@ -1,0 +1,83 @@
+{
+  "full_name": "Hibernate",
+  "email": null,
+  "phone": null,
+  "location": "JSON",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "React",
+    "Angular",
+    "Git",
+    "Microservices",
+    "REST",
+    "HTML",
+    "CSS",
+    "Scrum",
+    "ERP",
+    "Spring",
+    "SOA",
+    "JPA",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "Unix",
+    "Confluence",
+    "MongoDB",
+    "SQL",
+    "NoSQL",
+    "JavaScript",
+    "Windows",
+    "Design Patterns",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Experience in using DOM4J, JAXB, JAXP parsing and XML Bean to process, validate, parse and extract data from XML files.",
+      "company": "Familiar in working with application servers and web servers like Web Sphere, Web Logic, Jboss and Apache Tomcat.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Worked with different IDE’s like Eclipse, Net Beans, JDeveloper, Data studio, Spring Tool Suite, IntelliJ and RAD.\nExtensive experience in working with different databases of RDBMS such as Oracle 9i/10g/11g, IBM DB2, SQL Server, MySQL, PL/SQL and NoSQL such as Cassandra, MongoDB. Writing Stored Procedures, Functions and Triggers for different Data Models.\nExperience with Core Java fundamentals such as Multithreading, Collections, Generics and Annotations.\nExtensive in-depth knowledge in OOAD concepts of Use Cases, Activity Diagrams, Sequence Diagrams and Class Diagrams using UML.\nExpertise in working with Windows, LINUX and UNIX, Shell Scripting and version control tools like CVS, SVN, GitHub.\nGood Experience in developing test cases with Junit, Groovy, Mockito and logging with Log4j. Used JIRA for bug tracking and issue tracking.\nHighly motivated team player with strong communication, analytical, documentation and organizational skills.\nMajor strengths are familiarity with multiple software systems, ability to learn quickly new technologies, adapt to new environments."
+    },
+    {
+      "title": "Experience in using DOM4J, JAXB, JAXP parsing and XML Bean to process, validate, parse and extract data from XML files.",
+      "company": "Familiar in working with application servers and web servers like Web Sphere, Web Logic, Jboss and Apache Tomcat.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Worked with different IDE’s like Eclipse, Net Beans, JDeveloper, Data studio, Spring Tool Suite, IntelliJ and RAD.\nExtensive experience in working with different databases of RDBMS such as Oracle 9i/10g/11g, IBM DB2, SQL Server, MySQL, PL/SQL and NoSQL such as Cassandra, MongoDB. Writing Stored Procedures, Functions and Triggers for different Data Models.\nExperience with Core Java fundamentals such as Multithreading, Collections, Generics and Annotations.\nExtensive in-depth knowledge in OOAD concepts of Use Cases, Activity Diagrams, Sequence Diagrams and Class Diagrams using UML.\nExpertise in working with Windows, LINUX and UNIX, Shell Scripting and version control tools like CVS, SVN, GitHub.\nGood Experience in developing test cases with Junit, Groovy, Mockito and logging with Log4j. Used JIRA for bug tracking and issue tracking.\nHighly motivated team player with strong communication, analytical, documentation and organizational skills.\nMajor strengths are familiarity with multiple software systems, ability to learn quickly new technologies, adapt to new environments."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelor of Technology in Computer Science and Engineering - JNTUH, India.\nPROFESSIONAL EXPERIENCE:\nClient:"
+    },
+    {
+      "degree": "ma",
+      "context": "Glenview, IL\t\t\t\t\t\t     Jan 2017 – Present\nRole: Sr. Java/UI Developer\nDescription: My role in Information Services (IS Dept) is to analyze & resolve requirements for Order Entry (OE), Order Management"
+    },
+    {
+      "degree": "Ma",
+      "context": "in Information Services (IS Dept) is to analyze & resolve requirements for Order Entry (OE), Order Management (OM) and Store Front System. OE, OM & Store Front application is to help & guide sales team"
+    },
+    {
+      "degree": "m. OE,",
+      "context": "to analyze & resolve requirements for Order Entry (OE), Order Management (OM) and Store Front System. OE, OM & Store Front application is to help & guide sales team to serve Anixter clients for cable parts"
+    },
+    {
+      "degree": "ma",
+      "context": "dup meetings to keep track of project status and used JIRA/Confluence to communicate status and estimates."
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

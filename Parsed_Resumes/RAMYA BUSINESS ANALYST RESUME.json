@@ -1,0 +1,67 @@
+{
+  "full_name": "Sequence",
+  "email": "Ramya003.m@gmail.com",
+  "phone": "732-844-0463",
+  "location": "Planning",
+  "skills": [
+    "Unix",
+    "Excel",
+    "HTML",
+    "CSS",
+    "SQL",
+    "Java",
+    "JavaScript",
+    "Windows",
+    "Scrum",
+    "Oracle",
+    "Tableau",
+    "Agile",
+    "Linux",
+    "JIRA",
+    "ETL"
+  ],
+  "experiences": [
+    {
+      "title": "Good knowledge of designing Sequence and Activity diagrams using Rational Rose.",
+      "company": "Excellent knowledge of project management – MS Project 2003, experience in Planning, Scheduling, Task Allocation.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience in writing test plans, defining test cases, developing and maintaining test scripts.\nKnowledge of testing the functional and technical requirements. Functional, Regression Testing and Integration Testing for Web based and Client/Server applications.\nExperience with Data Analysis using Oracle as a backend and using SQL Queries.\nExperience in Defect Tracking Process-Test director for executing and reporting bugs to the QA team and UAT.\nWorking Knowledge of Reporting tools such as Business Objects.\nExcellent problem solving, team building, judgment and decision making skills.\nStrong communication and time management skills, proven ability to work under Pressure and team-oriented environment.  \nExcellent analytical, interpersonal, collaborative, diplomatic, and documenting skills."
+    },
+    {
+      "title": "Good knowledge of designing Sequence and Activity diagrams using Rational Rose.",
+      "company": "Excellent knowledge of project management – MS Project 2003, experience in Planning, Scheduling, Task Allocation.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Experience in writing test plans, defining test cases, developing and maintaining test scripts.\nKnowledge of testing the functional and technical requirements. Functional, Regression Testing and Integration Testing for Web based and Client/Server applications.\nExperience with Data Analysis using Oracle as a backend and using SQL Queries.\nExperience in Defect Tracking Process-Test director for executing and reporting bugs to the QA team and UAT.\nWorking Knowledge of Reporting tools such as Business Objects.\nExcellent problem solving, team building, judgment and decision making skills.\nStrong communication and time management skills, proven ability to work under Pressure and team-oriented environment.  \nExcellent analytical, interpersonal, collaborative, diplomatic, and documenting skills."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Ba",
+      "context": "AL\nSUMMARY:\nSeven years of Business Systems Analyst experience in the field of Financial Services & Banking and Capital Markets.\nIntensive experience writing Business Requirement Documents (BRD), Functi"
+    },
+    {
+      "degree": "ba",
+      "context": "nctional and technical requirements. Functional, Regression Testing and Integration Testing for Web based and Client/Server applications.\nExperience with Data Analysis using Oracle as a backend and usin"
+    },
+    {
+      "degree": "ba",
+      "context": "sting for Web based and Client/Server applications.\nExperience with Data Analysis using Oracle as a backend and using SQL Queries.\nExperience in Defect Tracking Process-Test director for executing and r"
+    },
+    {
+      "degree": "ba",
+      "context": "ck the weekly status and report the same to the project manager.\nFormulated comprehensive test plan based on requirements and develop test scenarios based on use cases.\nPerformed regression, functional"
+    },
+    {
+      "degree": "ba",
+      "context": "roject manager.\nFormulated comprehensive test plan based on requirements and develop test scenarios based on use cases.\nPerformed regression, functional testing, stress testing, performance testing, use"
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

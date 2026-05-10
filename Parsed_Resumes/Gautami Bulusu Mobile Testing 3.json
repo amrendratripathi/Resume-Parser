@@ -1,0 +1,54 @@
+{
+  "full_name": "Gautami Bulusu",
+  "email": "krish@egrovesys.com",
+  "phone": "732-753-2829",
+  "location": "Automated",
+  "skills": [
+    "REST",
+    "Express",
+    "SQL",
+    "Java",
+    "Windows",
+    "Scrum",
+    "Oracle",
+    "SVN",
+    "iOS",
+    "API",
+    "Agile",
+    "Android",
+    "Linux",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Well-Versed in using Functional automation tool Selenium WebDriver /RC/IDE.",
+      "company": "Qualified to Degree level in Electronics and Communication Engineering, strong in analytically solving complex problems and logical questioning.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Received Out-standing performance awards multiple times for my contribution in the team.\nSUMMARY:\nOver 4 years of professional experience in Manual and Automated Functional and Regression Testing, and exposure to Unit Testing, Sanity Testing, System Testing and User-Acceptance Testing.\nOver a year of experience in Manual and Automated Mobile Testing.\nISTQB Certified Tester -Foundation Level.\nExcellent knowledge in testing methodologies like Waterfall, V- model and Agile (Scrum).\nExposure to software development life cycle (SDLC), Software Testing Life Cycle (STLC), IEEE standards in software development process and documentation. \nExpertise in in all phases of QA Life cycle and documentation, which includes Design, Development, and Implementation of Test-plans, Test-cases, defect tracking and reporting, and preparing RTM and Test-reports.\nStrong Experience in Automating Web Application Testing using Selenium WebDriver using Java along with TestNG framework and Maven (Build configuration). \nExperience in Automating mobile testing using Appium with Selenium WebDriver/Java\nExperienced in handling elements and performing Data-driven testing and Cross-Browser Testing using Selenium WebDriver.\nExperience testing REST/SOAP API web services using SOAP UI and POSTMAN.\nAnalyzing XML files and identifying web elements using various element locators including x-path.\nWorked using various bug-tracking tools (Jira, Bugzilla), project management tools (HP QC/ALM, Open Project) and source-code management tools(Tortoise-SVN).\nExperienced in understanding Test Requirements and preparing test data, testing scenarios and testing strategy.\nInteracted efficiently with clients, coordinated with developers and stakeholders, thus ensuring the delivery of a quality product.\nKnowledge on HP QTP/UFT.\nTECHNICAL SKILLS:\nCore Skills:\nAutomation tools and frameworks: Selenium WebDriver, TestNG, Maven, Appium, SOAP UI, PostMan, Bugzilla, Jira, Open Project, HP ALM.\nProgramming: Java, C, C++, J2EE \nOperating Systems: Windows XP/Vista/7/10, Macintosh\nTools & Utilities: MS-Office, Outlook Express.\nExposure to: \nHP UFT, VB Scripting and Linux.\nEDUCATION & CERTIFICATIONS:\nISTQB Certified Tester-Foundation Level (ASTQB board certification)\nBachelor of Technology, Electronics and communication engineering, June 2013\nBandari Srinivas Institute of technology, JNT University, Hyderabad\nAggregate: 78.2 % (First Class with Distinction)\nWORK EXPERIENCE_______________________________________________ ___________ _____\neGrove Systems Corporation \t\t\t\t\t\t         Jan’18-Till date\nRole: Software QA Test Engineer\nEMC 3.0\nProject: The project involves the development and testing of eCommerce applications and their corresponding Web based Admin Interface applications. This includes Mobile Testing of front end apps and Automated software API testing of Admin Interface.\nResponsibilities:\nDevelop Test-Plans and Test-cases for Manual and Automated Mobile Testing using Appium with Java.\nDevelop Test-Plans and Test-cases for API testing for REST services using POSTMAN.\nWorked in cohesion with Developers and other teams right from the initial stages of Testing to ensure the delivery of a defect-free Application.\nUsed Open Project for Creation, Execution and Managing Test Cases, raising and managing Defects.\nDeveloped test cases using work flows and API responses.\nInvolved in Training and providing Knowledge for new Team Members.\nEnvironment: AGILE, Appium(Selenium) with Java, PostMan, Java, Windows 10, iOS, Android, Open Project, MS Office Suite\nYiiPack:\nProject: The project involves the development and testing of a Web Based application called “YiiPack” which is an application that enables a person to either send a package to any part of the world at his price or a person who is travelling to transport a package and get paid.\nResponsibilities:\nDeveloped Test-plans and Test-cases for Manual and Automated Functional and Regression Testing using Selenium with Java.\nDeveloped Test cases from business use cases and work flows and prepared Test data and Selenium Test Scripts.\nConducted 80% of testing using Chrome Browser, remaining was achieved through cross-browser testing using Chrome browser (using x-path element locator), Firefox and IE. \nCo-ordinated with developers and other teams regarding defects results and worked together for the development of a reliable and highly efficient software.\nDeveloped test cases using work flows and use cases.\nUsed Open Project for Creating, managing and executing the Test Cases.\nProvided Training and Knowledge transfer for new team members\nEnvironment: AGILE, Selenium WebDriver 3.0, JAVA, TestNG, Maven, Windows 2008, Windows 10, Web applications, Open Project, MS Office suite\nGenpact, India.                                                                                                                          Jul ’16-Dec’17\nClient: Nationwide Insurance\nRole: Software QA Test Engineer\nProject: This project involved the development of a Mobile application for customers to access complete account information, view the status of the claimed insurance and manage his/her policies. \nResponsibilities:\nWorked in a highly dynamic Agile environment.\nDeveloped Test-plans and Test-cases for Automated Functional and Regression Testing using Appium with Java.\nUsed Jira for defect tracking and reporting.\nPerformed Failure Analysis and fixed issues using automation test reports.\nInvolved in Mobile app testing using Appium (Selenium WebDriver) and API testing using SOAP UI.\nCoordinated with manual testers and developers for providing quick updates on automation test results either for pre-release testing or updating results after version release.\nProviding knowledge transfer and support for new team members\nEnvironment: AGILE, Appium Selenium WebDriver, JAVA, SOAP UI, Windows 2008, Macintosh, Web applications, Jira, MS Office suite\nGenpact Hyderabad                                                                                                          Apr’ 15 – Jun’ 16\nClient: Penske Corporation                                                      \nRole: Quality Assurance Tester\nProject: This project involved the development of a Web based application for logistics team to log-in, access and manage complete information of IT department. \nResponsibilities:\nCreated, executed and maintained Test-Cases in Selenium WebDriver using Java through HP- QC/ALM for Functional and Regression Testing.\nAnalyzed business requirements to better understand business logic and process flow and was involved in documentation.\nInvolved in developing Automation Framework from scratch and test cases for the project using SELENIUM WebDriver 3.0, TestNG and Maven.\nWas involved in Unit, Integration and Acceptance test phases.\nDeveloped Test cases from business use cases, Test data and Selenium scripts for UI testing.\nUsed Selenium WebDriver and TestNG for automating Cross-Browser testing and Parallel testing on Chrome, Firefox, Safari and IE.\nAutomated about 65% of Test-Cases on Firefox browser. Used Firebug and Fire-Path plugins to locate elements.\nPrepared Traceability Matrix and reported defects/results to the team using Bugzilla.\nPerforming Back end testing with extensive use of SQL Queries. \nInteraction with client in deploying the Application and explaining the functionalities of the Product to client to make him familiar with the Product.\nWorked effectively with Developers, AGILE Team and Project Management to achieve Selenium automation, high quality, release deadlines and QA processes improvements.\nAchievements:  Received “Best- Performance Award” for contributing to around 40% of Test-Cases, identifying problems in internal QA process, suggesting and implementing improvements.\nEnvironment: AGILE, Selenium WebDriver, JAVA, TestNG, Maven, Windows 2008, Windows 7, Web applications, Bugzilla, MS Office suite\nGenpact Hyderabad                                                                                                         July’ 13– Mar’ 15\nClient: GE GRC- Niskayuna and Bangalore\nRole:  Quality Assurance Tester\nProject: Develop a web application which enables the end-user and the IT team to log and manage IT tickets.\nResponsibilities:\nWorked closely with Business Analysts and Developers to gather Application Requirements and Business Processes to formulate the test plan.\nExtensively involved in the Manual and Automation Testing of the applications.\nConducted Functional Testing, Integration Testing on a Developed Regression Test Suite for the Application Under Test\nActively conducted defect resolution meetings, QA status meetings. Also participated in Knowledge transfer sessions.\nDeveloped Test data and Test-cases for positive and negative test scenarios using Decision Table and BVA for functional testing as documented in the test plan.\nEnvironment: HP Quality Center 10.0, J2EE, Oracle WebLogic 10g, Windows server 2008, Windows XP/Vista"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "ISTQB Certified Tester-Foundation Level (ASTQB board certification)\nBachelor of Technology, Electronics and communication engineering, June 2013\nBandari Srinivas Institute of t"
+    },
+    {
+      "degree": "Ba",
+      "context": "B board certification)\nBachelor of Technology, Electronics and communication engineering, June 2013\nBandari Srinivas Institute of technology, JNT University, Hyderabad\nAggregate: 78.2 % (First Class wit"
+    },
+    {
+      "degree": "ba",
+      "context": "ommunication engineering, June 2013\nBandari Srinivas Institute of technology, JNT University, Hyderabad\nAggregate: 78.2 % (First Class with Distinction)\nWORK EXPERIENCE__________________________________"
+    },
+    {
+      "degree": "ms",
+      "context": "ction)\nWORK EXPERIENCE_______________________________________________ ___________ _____\neGrove Systems Corporation \t\t\t\t\t\t         Jan’18-Till date\nRole: Software QA Test Engineer"
+    }
+  ],
+  "certifications": [
+    "SCRUM"
+  ],
+  "total_experience_years": null
+}

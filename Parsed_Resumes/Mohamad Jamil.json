@@ -1,0 +1,49 @@
+{
+  "full_name": "Jamil M",
+  "email": null,
+  "phone": null,
+  "location": "Fremont",
+  "skills": [
+    "Unix",
+    "Agile",
+    "Oracle",
+    "Scrum"
+  ],
+  "experiences": [
+    {
+      "title": "ORACLE AMERICA INC., Santa Clara, CA, USA",
+      "company": "Principal Software Engineer/Program Manager",
+      "start": "USA\n2010",
+      "end": "2017",
+      "duration_months": 84,
+      "description": "Principal Software Engineer/Program Manager\nCreated innovative organizational strategies toward fulfillment of corporate target goal. Worked with cross-functional teams to establish project management plan, execute, monitor and close the release. Worked with cross-functional teams and eliminated white space issues across teams. Built positive working relationships with teams to develop and implement Scope, Schedule, Quality, Communication, Risk and Stakeholder management plans. Gained comprehensive experience in data mining techniques to determine possible quality issues from product development through release. Delivered informative presentations to the vice president on release quality, and release readiness status. Experienced working with Technical, Management teams and working simultaneously on multiple projects. \nOversaw many successful release campaigns, released high-quality products to customers within project schedule timeline and worked with Waterfall and Agile development teams.\nReduced customer escalations approximately 25% by performing periodic reviews of customer issues and taking corrective actions, catching early during development cycle. \nSlashed number of Dead on Arrival (DOA) builds by implementing process changes to identify issues early in development cycle and taking corrective actions.\nDrove all efforts to conduct Lessons Learned review consisting members of Test, Development, and Product teams after each release which identified future improvements. \nUtilized business intelligence to mine data and identify problem areas, keeping schedule variance and quality under control through effective use of Cause-and-effect diagrams, Checksheets and control charts. \nProvided effective leadership while working with teams spread in Asia, Europe, United States and completed projects on time.\nIntroduced process changes, minimizing software build stability issues while actively working with various stakeholders. \nSpearheaded efforts in conducting periodic quality reviews, identifying potential quality concerns and propose innovative solutions.\nSUN MICROSYSTEMS, Menlo Park, CA, USA\n2002 – 2010\nSenior Software Engineer\nProvided effective leadership in a group responsible for developing test plans, test strategy, test development, execution and providing Solaris certification on customer platforms. Developed Schedule, Quality, Communications, Risk and Stakeholder management plans for effective execution of the projects. Mentored junior test engineers in resolving product, test issues and complete the project on time. Prepared and submitted test reports to customers after completion of each test build during the certification process. \nOrchestrated Solaris Certification activities while managing Solaris Certification testing and implementation, including System Level, Load / Stress, UNIX Conformance, and Specific Customer Features testing and delivered projects on time.\nProvided development and regular update of test schedules for all Solaris Standard and updated release testing on 3rd party hardware for certification.\nPlayed integral role in the test development process, ensuring new features were integrated into product, as well as required continuous updates to existing test suites.\nProvided effective communication among development, release, test, sustaining teams and external customers for smooth execution and completion of project on time.\nManaged communication with various external hardware partners including Fujitsu, IBM, Intel, Cisco, etc. to organize certification tests and address escalations during certification process\nDeveloped positive working relationships with BugCourts, Product and Development teams to actively respond and resolve issues. Managed bug waivers and get-well plans.\nEducation\nMaster of Business Administration (MBA)\nBachelor of Engineering (BE), Electronics and Communication\nProfessional Development\nCertified Professional Scrum Master (PSM)\nCertified Project Management Professional (PMP)\nAgile Project Management\nCyber Security with Cloud Computing\nCertified Solaris 10 System Administrator\nTechnical Acumen"
+    }
+  ],
+  "education": [
+    {
+      "degree": "BA",
+      "context": "Master of Business Administration (MBA)\nBachelor of Engineering (BE), Electronics and Communication\nProfessional Development\nCertified Pro"
+    },
+    {
+      "degree": "Bachelor",
+      "context": "Master of Business Administration (MBA)\nBachelor of Engineering (BE), Electronics and Communication\nProfessional Development\nCertified Professional"
+    },
+    {
+      "degree": "Master",
+      "context": "Master of Business Administration (MBA)\nBachelor of Engineering (BE), Electronics and Communication\nProfes"
+    },
+    {
+      "degree": "MBA",
+      "context": "Master of Business Administration (MBA)\nBachelor of Engineering (BE), Electronics and Communication\nProfessional Development\nCertified Pro"
+    },
+    {
+      "degree": "Master",
+      "context": "gineering (BE), Electronics and Communication\nProfessional Development\nCertified Professional Scrum Master (PSM)\nCertified Project Management Professional (PMP)\nAgile Project Management\nCyber Security with"
+    }
+  ],
+  "certifications": [
+    "PMP",
+    "SCRUM"
+  ],
+  "total_experience_years": 7.0
+}

@@ -1,0 +1,92 @@
+{
+  "full_name": "Derik Howarth\t\nSr",
+  "email": "derik.howarth@gmail.com",
+  "phone": null,
+  "location": "Seattle",
+  "skills": [
+    "Apache",
+    "Java",
+    "MySQL",
+    "Oracle",
+    "Hibernate",
+    "SVN",
+    "React",
+    "IIS",
+    "Angular",
+    "Git",
+    "REST",
+    "Hadoop",
+    "HTML",
+    "CSS",
+    "Scrum",
+    "Excel",
+    "Node.js",
+    "Spring",
+    "SOA",
+    "JPA",
+    "PHP",
+    "Jenkins",
+    "API",
+    "Agile",
+    "Linux",
+    "OOP",
+    "CRM",
+    "Unix",
+    "SAP",
+    "SQL",
+    "Python",
+    "Azure",
+    "JavaScript",
+    "Windows",
+    "Ruby",
+    "Design Patterns",
+    "PostgreSQL",
+    "JIRA"
+  ],
+  "experiences": [
+    {
+      "title": "Developed applications using build tools like ANT,MAVEN",
+      "company": "Used RDBMS databases systems like Oracle 10g/9i, SQL Server, MS Access and My SQL.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Used tools like Toad, PLSQL Developer and Squirrel for performing database operations.\nWorked on Report generation module using tool like iReports.\nHave good experience of all testing phases such as Unit testing, Integration testing and System testing.\nHave good experience in managing project files by using version control tools like Concurrent Version System (CVS), SVN and PVCS and bug tracking tools like Jira.\nInteraction with customers for solving their issues and Bug Fixing.\nExperience in AJAX, XML, XSLT, XPATH, and Web Services with SOAP to design, deploy, develop and implement the internet / Intranet applications.\nWell versed in the complete SDLC starting from requirements gathering, use cases, design, development and testing."
+    },
+    {
+      "title": "Developed applications using build tools like ANT,MAVEN",
+      "company": "Used RDBMS databases systems like Oracle 10g/9i, SQL Server, MS Access and My SQL.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Used tools like Toad, PLSQL Developer and Squirrel for performing database operations.\nWorked on Report generation module using tool like iReports.\nHave good experience of all testing phases such as Unit testing, Integration testing and System testing.\nHave good experience in managing project files by using version control tools like Concurrent Version System (CVS), SVN and PVCS and bug tracking tools like Jira.\nInteraction with customers for solving their issues and Bug Fixing.\nExperience in AJAX, XML, XSLT, XPATH, and Web Services with SOAP to design, deploy, develop and implement the internet / Intranet applications.\nWell versed in the complete SDLC starting from requirements gathering, use cases, design, development and testing."
+    }
+  ],
+  "education": [
+    {
+      "degree": "bs",
+      "context": "such as Creational, Structural and Behavioral design patterns Singleton, Factory, Facade, Builder, Observer, DAO, Value/Data Transfer etc.\nGood understanding of Object Oriented Analysis and Design and U"
+    },
+    {
+      "degree": "ba",
+      "context": "g the XSD schema generation.\nDeveloped applications using build tools like ANT,MAVEN\nUsed RDBMS databases systems like Oracle 10g/9i, SQL Server, MS Access and My SQL.\nUsed tools like Toad, PLSQL Develo"
+    },
+    {
+      "degree": "ba",
+      "context": "Server, MS Access and My SQL.\nUsed tools like Toad, PLSQL Developer and Squirrel for performing database operations.\nWorked on Report generation module using tool like iReports.\nHave good experience of"
+    },
+    {
+      "degree": "Ba",
+      "context": "mer (SMCP)\nQUALIFICATION\nMasters in Computer Application \nTECHNICAL SKILLS\nPROFESSIONAL EXPERIENCE\nEBay, \t    Seattle, WA (REMOTE)\tSr. Java Developer\tAug’14 To Present \nDescription: StubHub.com is a pro"
+    },
+    {
+      "degree": "b.com",
+      "context": "EXPERIENCE\nEBay, \t    Seattle, WA (REMOTE)\tSr. Java Developer\tAug’14 To Present \nDescription: StubHub.com is a product company building a ticketing platform which sells tickets for concerts, events etc. My"
+    }
+  ],
+  "certifications": [
+    "Azure",
+    "SCRUM",
+    "SAP"
+  ],
+  "total_experience_years": null
+}

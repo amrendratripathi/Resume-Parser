@@ -1,0 +1,42 @@
+{
+  "full_name": "Waterfall",
+  "email": "sutejaswis@gmail.com",
+  "phone": "703-743-0795",
+  "location": "US",
+  "skills": [
+    "Oracle",
+    "SQL",
+    "Agile",
+    "Java"
+  ],
+  "experiences": [
+    {
+      "title": "Experienced in various SDLC methodologies – Agile, Waterfall and RUP",
+      "company": "Capable of managing multiple projects simultaneously.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Exceptional problem solving and sound decision making capabilities. \nExperience in writing queries/scripts for data analysis ad QA report testing.\nExcellent data analysis skills.\nExtensive experience in gathering Business/Functional user requirements, creating Use Cases as per user requirements, developing/designing diagrams such as Activity, Class, and or Sequence diagrams, and in addition to creating Business Requirements Document (BRD).\nOrganized, goal-oriented, self-starter, and ability to master new technologies, manage multiple tasks while following through from start to completion. \nFlexibility in adaption to a wide range of work environments.\nExperienced in requirement gathering including Joint Application Development (JAD) and requirement analysis.\nAbility to inculcate new relevant skills with ease in a time sensitive frame.\nExperience in writing Use cases and Functional Requirement Document. \nKnowledge of ISO, Six Sigma and CMM standards.\nExperience in working with SMEs and interacting across the hierarchy from architects, to data modelers, underwriters and risk analysts to gather requirements. \nExperience in creating User Interface wireframes mock up’s.\nStrong knowledge in importing/exporting data across various database platforms to perform analyses."
+    },
+    {
+      "title": "Experienced in various SDLC methodologies – Agile, Waterfall and RUP",
+      "company": "Capable of managing multiple projects simultaneously.",
+      "start": null,
+      "end": null,
+      "duration_months": 0,
+      "description": "Exceptional problem solving and sound decision making capabilities. \nExperience in writing queries/scripts for data analysis ad QA report testing.\nExcellent data analysis skills.\nExtensive experience in gathering Business/Functional user requirements, creating Use Cases as per user requirements, developing/designing diagrams such as Activity, Class, and or Sequence diagrams, and in addition to creating Business Requirements Document (BRD).\nOrganized, goal-oriented, self-starter, and ability to master new technologies, manage multiple tasks while following through from start to completion. \nFlexibility in adaption to a wide range of work environments.\nExperienced in requirement gathering including Joint Application Development (JAD) and requirement analysis.\nAbility to inculcate new relevant skills with ease in a time sensitive frame.\nExperience in writing Use cases and Functional Requirement Document. \nKnowledge of ISO, Six Sigma and CMM standards.\nExperience in working with SMEs and interacting across the hierarchy from architects, to data modelers, underwriters and risk analysts to gather requirements. \nExperience in creating User Interface wireframes mock up’s.\nStrong knowledge in importing/exporting data across various database platforms to perform analyses."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor",
+      "context": "Bachelors in Management, State University of New York, NY, 2010"
+    },
+    {
+      "degree": "Ma",
+      "context": "Bachelors in Management, State University of New York, NY, 2010"
+    }
+  ],
+  "certifications": [],
+  "total_experience_years": null
+}
